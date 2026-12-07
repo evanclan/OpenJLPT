@@ -6,7 +6,7 @@
 
 **The JLPT N5–N1 word, kanji and grammar lists: cleaned, cross-checked against JMdict, and free to use.**
 
-<!-- counts:line -->7,811 words · 2,383 kanji · 526 grammar points · example sentences with furigana for 93% of words<!-- /counts:line -->
+<!-- counts:line -->7,810 words · 2,383 kanji · 526 grammar points · example sentences with furigana for 93% of words<!-- /counts:line -->
 
 [![CI](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml/badge.svg)](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/openjlpt?color=cb3837&label=npm)](https://www.npmjs.com/package/openjlpt)
@@ -56,9 +56,9 @@ example sentences, and unclear licensing. OpenJLPT fixes the data and makes it e
 | **N5** | 674 | 84 | 81 | Beginner |
 | **N4** | 630 | 169 | 98 | Elementary |
 | **N3** | 1,659 | 387 | 101 | Intermediate |
-| **N2** | 1,778 | 398 | 123 | Upper intermediate |
+| **N2** | 1,777 | 398 | 123 | Upper intermediate |
 | **N1** | 3,070 | 1,345 | 123 | Advanced |
-| **Total** | **7,811** | **2,383** | **526** | |
+| **Total** | **7,810** | **2,383** | **526** | |
 <!-- /counts:table -->
 
 Each word appears once, at the easiest level that lists it. The counts come from

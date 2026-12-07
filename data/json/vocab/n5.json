@@ -1635,12 +1635,12 @@
     "reading": "いちにち",
     "romaji": "ichinichi",
     "meanings": [
-      "one day",
-      "first of month"
+      "one day"
     ],
     "level": "N5",
     "pos": [
-      "n"
+      "n",
+      "adv"
     ],
     "jmdict_id": 1576260,
     "examples": [
@@ -9332,16 +9332,13 @@
     "reading": "せっけん",
     "romaji": "sekken",
     "meanings": [
-      "economy"
+      "soap"
     ],
     "level": "N5",
     "pos": [
-      "n",
-      "vs",
-      "vt",
-      "vi"
+      "n"
     ],
-    "jmdict_id": 1386220,
+    "jmdict_id": 1382590,
     "examples": [
       {
         "ja": "せっけんだらけの手で私にさわらないで。",
@@ -9354,6 +9351,9 @@
         "en": "I washed my hands with soap.",
         "tatoeba_id": 10899704
       }
+    ],
+    "other_forms": [
+      "石鹸"
     ]
   },
   {
@@ -16289,8 +16289,8 @@
   {
     "id": "771fbe6b4d",
     "word": "毎月",
-    "reading": "まいげつ",
-    "romaji": "maigetsu",
+    "reading": "まいつき",
+    "romaji": "maitsuki",
     "meanings": [
       "every month"
     ],
@@ -16301,7 +16301,7 @@
     ],
     "jmdict_id": 1584350,
     "other_readings": [
-      "まいつき"
+      "まいげつ"
     ],
     "examples": [
       {
@@ -18259,7 +18259,7 @@
     "romaji": "yokka",
     "meanings": [
       "four days",
-      "fouth day of the month"
+      "fourth day of the month"
     ],
     "level": "N5",
     "pos": [

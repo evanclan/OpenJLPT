@@ -47,7 +47,7 @@ cf69ef2274,一生懸命,いっしょうけんめい,isshoukenmei,with utmost eff
 bc25dff617,いらっしゃる,いらっしゃる,irassharu,(respectful) to be; to come or to go,N4,v5aru; vi,1000940,,,
 833af5347e,植える,うえる,ueru,to plant; to grow,N4,v1; vt,1357250,,私は庭にバラを植えた。,I planted roses in the garden.
 bf69a1d9f2,うかがう,うかがう,ukagau,to visit,N4,v5u; vt,1305700,伺う,体重をおうかがいしてもよろしいですか。,May I ask you what your weight is?
-4bdd43130b,受付,うけつけ,uketsuke,receipt,N4,n; vs; vt; vi,1588060,,受付で入院の手続きをしてください。,You have to fill out an application for admission to the hospital at the front desk.
+4bdd43130b,受付,うけつけ,uketsuke,reception (desk); receptionist,N4,n,1588060,,受付で入院の手続きをしてください。,You have to fill out an application for admission to the hospital at the front desk.
 20989c0cb5,受ける,うける,ukeru,to take a lesson or test,N4,v1; vt,1329590,,病気なので試験が受けられません。,I can't sit for the examination because I am ill.
 e54d4fef93,動く,うごく,ugoku,to move,N4,v5k; vi,1451210,,まだ動くうちに売ってしまわなきゃ。,I should sell it while it still runs.
 da1a2f9721,うそ,うそ,uso,a lie,N4,n; adj-no,1172400,嘘,えっ嘘でしょ。,"Oh my God, I can't believe this."
@@ -343,8 +343,8 @@ da94019cdd,線,せん,sen,line,N4,n; n-suf,1391780,,この線の終点はどこ�
 ba20bc66d0,ぜんぜん,ぜんぜん,zenzen,not entirely (used in a negative sentence),N4,adv,1395620,全然,私はビールはぜんぜん飲みません。,I never touch beer.
 8c83cac81c,戦争,せんそう,sensou,war,N4,n; vs; vi,1390360,,戦争が起こらなければいいと思う。,I hope war doesn't break out.
 9b3ce398bd,先輩,せんぱい,senpai,senior,N4,n; suf,1388410,,彼は仕事の上では私の先輩だ。,He has more experience on the job than I.
-554ab81272,そう,そう,sou,really,N4,aux; adj-na,1006610,,まもなく雨が降りそうだ。,It is going to rain soon.
-aa663833e4,相談,そうだん,soudan,to discuss,N4,n; vs; vt,1401210,,あなたに相談したいことがあるの。,I have something to talk over with you.
+554ab81272,そう,そう,sou,so; like that,N4,aux; adj-na,1006610,,まもなく雨が降りそうだ。,It is going to rain soon.
+aa663833e4,相談,そうだん,soudan,consultation; discussion,N4,n; vs; vt,1401210,,あなたに相談したいことがあるの。,I have something to talk over with you.
 ec43853e0f,育てる,そだてる,sodateru,to rear; to bring up,N4,v1; vt,1160570,,クッキーはケイトによって育てられた。,Cookie was raised by Kate.
 6a89d1feee,卒業,そつぎょう,sotsugyou,graduation,N4,n; vs; vi,1405890,,私はポップ・ミュージックはそろそろ卒業しようと思っているの。,I feel I'm growing out of pop music.
 14363682cb,祖父,そふ,sofu,grandfather,N4,n,1396840,,祖父はステッキがないと歩けない。,My grandfather cannot walk without a stick.

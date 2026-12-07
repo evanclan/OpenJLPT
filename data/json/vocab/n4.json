@@ -1369,14 +1369,12 @@
     "reading": "うけつけ",
     "romaji": "uketsuke",
     "meanings": [
-      "receipt"
+      "reception (desk)",
+      "receptionist"
     ],
     "level": "N4",
     "pos": [
-      "n",
-      "vs",
-      "vt",
-      "vi"
+      "n"
     ],
     "jmdict_id": 1588060,
     "examples": [
@@ -9861,7 +9859,8 @@
     "reading": "そう",
     "romaji": "sou",
     "meanings": [
-      "really"
+      "so",
+      "like that"
     ],
     "level": "N4",
     "pos": [
@@ -9890,7 +9889,8 @@
     "reading": "そうだん",
     "romaji": "soudan",
     "meanings": [
-      "to discuss"
+      "consultation",
+      "discussion"
     ],
     "level": "N4",
     "pos": [
