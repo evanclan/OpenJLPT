@@ -6,7 +6,7 @@
 
 **JLPT（日本語能力試験）N5〜N1 の学習用リストにある語彙・漢字・文法を、JMdict で検証して整えた無料のオープンデータ**
 
-<!-- counts:line -->語彙 7,811 語 · 漢字 2,383 字 · 文法 526 項目 · 語彙の 93% にふりがなつき例文<!-- /counts:line --><br>
+<!-- counts:line -->語彙 7,810 語 · 漢字 2,383 字 · 文法 526 項目 · 語彙の 93% にふりがなつき例文<!-- /counts:line --><br>
 **JSON**・**CSV**・**SQLite**・**Anki デッキ**・**Yomitan** 辞書、**npm** / **PyPI** パッケージで提供しています。
 
 [![CI](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml/badge.svg)](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml)
@@ -46,9 +46,9 @@
 | **N5** | 674 | 84 | 81 |
 | **N4** | 630 | 169 | 98 |
 | **N3** | 1,659 | 387 | 101 |
-| **N2** | 1,778 | 398 | 123 |
+| **N2** | 1,777 | 398 | 123 |
 | **N1** | 3,070 | 1,345 | 123 |
-| **合計** | **7,811** | **2,383** | **526** |
+| **合計** | **7,810** | **2,383** | **526** |
 <!-- /counts:table -->
 
 ## 使い方

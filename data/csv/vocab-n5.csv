@@ -56,7 +56,7 @@ cd1bcc2b1b,忙しい,いそがしい,isogashii,busy; irritated,N5,adj-i,1519290,
 4dae367794,痛い,いたい,itai,painful,N5,adj-i,1432680,,ほかに痛いところはありますか。,Do you feel pain in any other part of your body?
 eac7a22620,いただきます,いただきます,itadakimasu,expression of gratitude before meals,N5,exp,1410800,頂きます,８ドル５０セントいただきます。,"$8.50, please."
 9d8f862791,一,いち,ichi,one,N5,num; pref,1160790,,これは東京一のインドレストランです。,This is the best Indian restaurant anywhere in Tokyo.
-1cfccd0cdd,一日,いちにち,ichinichi,one day; first of month,N5,n,1576260,,一日で５００ドルつかってしまった。,I've spent $500 a day.
+1cfccd0cdd,一日,いちにち,ichinichi,one day,N5,n; adv,1576260,,一日で５００ドルつかってしまった。,I've spent $500 a day.
 cb96f363df,いちばん,いちばん,ichiban,best; first,N5,n; adj-no,1165970,一番,このリンゴがいちばんおいしい。,This is the most delicious apple.
 fac6fc0838,いつ,いつ,itsu,when,N5,pn,1188760,何時,いつ旅行においでになりますか。,When will you go on a journey?
 2a7c4baf86,五日,いつか,itsuka,five days; fifth day,N5,n,1268570,,１月５日から１月１５日までおねがいします。,"From the 5th to the 15th of January, please."
@@ -326,7 +326,7 @@ c9a15e8777,座る,すわる,suwaru,to sit,N5,v5r; vi,1291800,,父と母は木の
 898b067287,背,せ,se,height; stature,N5,n,2147990,,トムはジャックと背が同じくらいだ。,Tom is as tall as Jack.
 af7459ef1e,生徒,せいと,seito,pupil,N5,n,1379380,,この学校はたくさんの生徒がいます。,This school has many students.
 4b0b49a42d,セーター,セーター,seetaa,sweater; jumper,N5,n,1074270,,このセーターは気に入らない。,I don't like this sweater.
-b48d0c99d4,せっけん,せっけん,sekken,economy,N5,n; vs; vt; vi,1386220,,せっけんだらけの手で私にさわらないで。,Don't touch me with your soapy hands.
+b48d0c99d4,せっけん,せっけん,sekken,soap,N5,n,1382590,石鹸,せっけんだらけの手で私にさわらないで。,Don't touch me with your soapy hands.
 9d432ac114,背広,せびろ,sebiro,business suit,N5,n,1472740,,私は新しい背広を買った。,I bought a new suit of clothes.
 d12ee2e932,狭い,せまい,semai,narrow,N5,adj-i,1237680,,オランダは狭い国です。,The Netherlands is a small country.
 434707d737,ゼロ,ゼロ,zero,zero,N5,n,2839962,,私たちは商売をゼロから始めなければならなかった。,We had to start our business from zero.
@@ -572,7 +572,7 @@ ab9f2792c4,ポケット,ポケット,poketto,pocket,N5,n,1124970,,ポケット�
 3839786bac,本棚,ほんだな,hondana,bookshelves,N5,n,1522980,,私は本棚の本をすべて読んだわけではない。,I haven't read all the books on the shelves.
 849baaf2c3,ほんとう,ほんとう,hontou,truth,N5,n; adj-no; adj-na,1523060,本当,本当のマンションではありません。,It isn't a real apartment.
 a59ba12bc5,毎朝,まいあさ,maiasa,every morning,N5,n; adv,1524700,,毎朝ジョギングすることにした。,I've decided to jog every morning.
-771fbe6b4d,毎月,まいげつ,maigetsu,every month,N5,adv; n,1584350,,毎月のガス代はいくらですか。,How much is your monthly gas bill?
+771fbe6b4d,毎月,まいつき,maitsuki,every month,N5,adv; n,1584350,,毎月のガス代はいくらですか。,How much is your monthly gas bill?
 fd1c93832f,毎週,まいしゅう,maishuu,every week,N5,n; adv,1524690,,父は毎週日曜日にゴルフをします。,My father plays golf every Sunday.
 039a696225,毎日,まいにち,mainichi,every day,N5,n; adv,1524720,,毎日うっとうしくていやですね。,Don't you just hate this weather?
 83700909d4,毎年,まいねん,mainen,every year,N5,adv; n,1584360,,毎年ここに来なきゃ。,I'll have to come here every year.
@@ -641,7 +641,7 @@ d980cb1531,ゆっくりと,ゆっくりと,yukkurito,slowly,N5,adv; adv-to; vs,1
 1907b6fc38,洋服,ようふく,youfuku,western-style clothes,N5,n,1546020,,お前に新しい洋服を作ってあげよう。,I will make a new suit for you.
 19db29fbbb,よく,よく,yoku,often; well,N5,adv,1605870,,ジャック、よく来てくれたね。,"You are welcome, Jack!"
 4cb7c969c4,横,よこ,yoko,beside; side; width,N5,n,1180570,,母親は赤ん坊をベッドに横にした。,The mother laid her baby on the bed.
-222ae96df7,四日,よっか,yokka,four days; fouth day of the month,N5,n,1307320,,長くても４日しか待てませんよ。,I can wait four days at the longest.
+222ae96df7,四日,よっか,yokka,four days; fourth day of the month,N5,n,1307320,,長くても４日しか待てませんよ。,I can wait four days at the longest.
 1000ee441a,四つ,よっつ,yottsu,four,N5,num,1307040,,その紙を四つ折りにしなさい。,Fold the paper in four.
 76f05a0739,呼ぶ,よぶ,yobu,to call out; to invite,N5,v5b; vt,1266440,,あなたをケパと呼ぶことにします。,You will be called Cephas.
 eb7e675902,読む,よむ,yomu,to read,N5,v5m; vt,1456360,,本を読む時間がほとんどないんだ。,I have little time to read.

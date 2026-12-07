@@ -24598,32 +24598,6 @@
     ]
   },
   {
-    "id": "018b71a3e2",
-    "word": "石鹸",
-    "reading": "せっけん",
-    "romaji": "sekken",
-    "meanings": [
-      "soap"
-    ],
-    "level": "N2",
-    "pos": [
-      "n"
-    ],
-    "jmdict_id": 1382590,
-    "examples": [
-      {
-        "ja": "ひげをそる前に石けんをつける。",
-        "en": "I lather my face before shaving.",
-        "tatoeba_id": 197617
-      },
-      {
-        "ja": "石けんは泥を落とすのに役立つ。",
-        "en": "Soap helps remove the dirt.",
-        "tatoeba_id": 142356
-      }
-    ]
-  },
-  {
     "id": "dbfcfa67f5",
     "word": "接する",
     "reading": "せっする",
