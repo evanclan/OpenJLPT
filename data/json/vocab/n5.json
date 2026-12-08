@@ -622,8 +622,6 @@
     "reading": "あつい",
     "romaji": "atsui",
     "meanings": [
-      "kind",
-      "deep",
       "thick"
     ],
     "level": "N5",
@@ -1521,8 +1519,7 @@
     "reading": "いそがしい",
     "romaji": "isogashii",
     "meanings": [
-      "busy",
-      "irritated"
+      "busy"
     ],
     "level": "N5",
     "pos": [
@@ -3885,7 +3882,7 @@
   },
   {
     "id": "d7960dc78d",
-    "word": "終る",
+    "word": "終わる",
     "reading": "おわる",
     "romaji": "owaru",
     "meanings": [
@@ -3898,7 +3895,7 @@
     ],
     "jmdict_id": 1589600,
     "other_forms": [
-      "終わる"
+      "終る"
     ],
     "examples": [
       {
@@ -5592,7 +5589,8 @@
     "reading": "きらい",
     "romaji": "kirai",
     "meanings": [
-      "hate"
+      "dislike",
+      "disliked"
     ],
     "level": "N5",
     "pos": [
@@ -6055,6 +6053,7 @@
     "reading": "くらい",
     "romaji": "kurai",
     "meanings": [
+      "dark",
       "gloomy"
     ],
     "level": "N5",
@@ -6854,7 +6853,8 @@
     "reading": "ごちそうさま",
     "romaji": "gochisousama",
     "meanings": [
-      "feast"
+      "thank you for the meal",
+      "that was a delicious meal (said after eating)"
     ],
     "level": "N5",
     "pos": [
@@ -7126,7 +7126,8 @@
     "reading": "こまる",
     "romaji": "komaru",
     "meanings": [
-      "to be worried"
+      "to be troubled",
+      "to be at a loss"
     ],
     "level": "N5",
     "pos": [
@@ -7304,7 +7305,7 @@
     "romaji": "konnichiwa",
     "meanings": [
       "hello",
-      "good day (daytime greeting, id)"
+      "good day"
     ],
     "level": "N5",
     "pos": [
@@ -7474,13 +7475,13 @@
     "reading": "さき",
     "romaji": "saki",
     "meanings": [
-      "the future",
-      "previous"
+      "ahead",
+      "the tip",
+      "first"
     ],
     "level": "N5",
     "pos": [
-      "n",
-      "adj-no"
+      "n"
     ],
     "jmdict_id": 1387210,
     "examples": [
@@ -7757,7 +7758,8 @@
     "reading": "さんぽ",
     "romaji": "sanpo",
     "meanings": [
-      "to stroll"
+      "walk",
+      "stroll"
     ],
     "level": "N5",
     "pos": [
@@ -8814,7 +8816,8 @@
     "reading": "すき",
     "romaji": "suki",
     "meanings": [
-      "likeable"
+      "liked",
+      "to like"
     ],
     "level": "N5",
     "pos": [
@@ -8846,9 +8849,7 @@
       "immediately",
       "soon",
       "easily",
-      "right (near)",
-      "honest",
-      "upright"
+      "right (near)"
     ],
     "level": "N5",
     "pos": [
@@ -8879,7 +8880,8 @@
     "reading": "すくない",
     "romaji": "sukunai",
     "meanings": [
-      "a few"
+      "few",
+      "not many"
     ],
     "level": "N5",
     "pos": [
@@ -8935,7 +8937,8 @@
     "reading": "すこし",
     "romaji": "sukoshi",
     "meanings": [
-      "few"
+      "a little",
+      "a few"
     ],
     "level": "N5",
     "pos": [
@@ -8963,6 +8966,7 @@
     "reading": "すずしい",
     "romaji": "suzushii",
     "meanings": [
+      "cool",
       "refreshing"
     ],
     "level": "N5",
@@ -9620,8 +9624,8 @@
     "reading": "そうじ",
     "romaji": "souji",
     "meanings": [
-      "to clean",
-      "to sweep"
+      "cleaning",
+      "sweeping"
     ],
     "level": "N5",
     "pos": [
@@ -9930,7 +9934,8 @@
     "reading": "それでは",
     "romaji": "soredewa",
     "meanings": [
-      "in that situation"
+      "well then",
+      "in that case"
     ],
     "level": "N5",
     "pos": [
@@ -10040,7 +10045,8 @@
     "reading": "だいすき",
     "romaji": "daisuki",
     "meanings": [
-      "to be very likeable"
+      "to like very much",
+      "to love"
     ],
     "level": "N5",
     "pos": [
@@ -13435,7 +13441,8 @@
     "reading": "ぬるい",
     "romaji": "nurui",
     "meanings": [
-      "luke warm"
+      "lukewarm",
+      "tepid"
     ],
     "level": "N5",
     "pos": [
@@ -14723,7 +14730,7 @@
     "reading": "はんぶん",
     "romaji": "hanbun",
     "meanings": [
-      "half minute"
+      "half"
     ],
     "level": "N5",
     "pos": [
@@ -15865,7 +15872,7 @@
     "reading": "べんきょう",
     "romaji": "benkyou",
     "meanings": [
-      "to study"
+      "study"
     ],
     "level": "N5",
     "pos": [
@@ -16067,7 +16074,8 @@
     "reading": "ポスト",
     "romaji": "posuto",
     "meanings": [
-      "post"
+      "postbox",
+      "mailbox"
     ],
     "level": "N5",
     "pos": [
@@ -16377,8 +16385,8 @@
   {
     "id": "83700909d4",
     "word": "毎年",
-    "reading": "まいねん",
-    "romaji": "mainen",
+    "reading": "まいとし",
+    "romaji": "maitoshi",
     "meanings": [
       "every year"
     ],
@@ -16389,7 +16397,7 @@
     ],
     "jmdict_id": 1584360,
     "other_readings": [
-      "まいとし"
+      "まいねん"
     ],
     "examples": [
       {
@@ -16456,7 +16464,7 @@
   },
   {
     "id": "ae3e0a705f",
-    "word": "曲る",
+    "word": "曲がる",
     "reading": "まがる",
     "romaji": "magaru",
     "meanings": [
@@ -16470,7 +16478,7 @@
     ],
     "jmdict_id": 1239730,
     "other_forms": [
-      "曲がる"
+      "曲る"
     ],
     "examples": [
       {
@@ -16491,7 +16499,9 @@
     "reading": "まずい",
     "romaji": "mazui",
     "meanings": [
-      "unpleasant"
+      "bad-tasting",
+      "unpalatable",
+      "(of a situation) unfavorable; risky"
     ],
     "level": "N5",
     "pos": [
@@ -18834,7 +18844,7 @@
     "reading": "れんしゅう",
     "romaji": "renshuu",
     "meanings": [
-      "to practice"
+      "practice"
     ],
     "level": "N5",
     "pos": [
