@@ -57,7 +57,7 @@
   {"level": "N5", "front": "嫌い", "why": "\"Hate\" alone is stronger than the usual adj-na sense; JMdict 嫌い is \"disliked; hated\".", "set": {"meanings": ["dislike", "disliked"]}},
   {"level": "N5", "front": "暗い", "why": "The primary sense is \"dark\"; \"gloomy\" alone sends learners to the wrong meaning (JMdict 暗い).", "set": {"meanings": ["dark", "gloomy"]}},
   {"level": "N5", "front": "涼しい", "why": "The primary sense is \"cool\"; JMdict 涼しい is \"cool; refreshing\".", "set": {"meanings": ["cool", "refreshing"]}},
-  {"level": "N5", "front": "まずい", "why": "\"Unpleasant\" loses the taste sense; JMdict 不味い is \"bad (taste); unpalatable\".", "set": {"meanings": ["bad-tasting", "unpalatable"]}},
+  {"level": "N5", "front": "まずい", "why": "\"Unpleasant\" loses the taste sense; JMdict 不味い is \"bad (taste); unpalatable\". The kept example あ！まずい！ガソリンが切れてきた。 uses the situational reading, so that sense stays listed too.", "set": {"meanings": ["bad-tasting", "unpalatable", "(of a situation) unfavorable; risky"]}},
   {"level": "N5", "front": "それでは", "why": "JMdict 其れでは leads with \"well then\", then \"in that situation\".", "set": {"meanings": ["well then", "in that case"]}},
   {"level": "N5", "front": "困る", "why": "\"Worried\" is 心配; 困る is \"to be troubled, to be at a loss\" (JMdict 困る).", "set": {"meanings": ["to be troubled", "to be at a loss"]}},
   {"level": "N5", "front": "散歩", "why": "The card is the noun (Waller's reading carries する); JMdict 散歩 is \"walk; stroll\".", "set": {"meanings": ["walk", "stroll"]}},
