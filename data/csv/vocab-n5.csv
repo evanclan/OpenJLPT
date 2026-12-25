@@ -1,14 +1,14 @@
 id,word,reading,romaji,meanings,level,pos,jmdict_id,other_forms,example_ja,example_en
 ada066edfd,会う,あう,au,to meet,N5,v5u; vi,1198180,,もうスミスさんに会われましたね。,"You've met Mr. Smith already, haven't you?"
-ebec658463,青,あお,ao,blue,N5,n; adj-no,1381380,,信号が青に変わったわよ。,The traffic light turned green.
+ebec658463,青,あお,ao,blue,N5,n; adj-no,1381380,,青はすすめの信号です。,"The green light is the ""go"" signal."
 51a671ec17,青い,あおい,aoi,blue,N5,adj-i,1381390,,お前はまだ「青い」な。,You're still green.
 2dacb910b2,赤,あか,aka,red,N5,n; adj-no,2013900,,赤インクで書いてはいけない。,Don't write in red ink.
 44ba38cf8b,赤い,あかい,akai,red,N5,adj-i,1383240,,彼女は赤いスカートをはいていた。,She was wearing a red skirt.
-91987ae840,明るい,あかるい,akarui,bright,N5,adj-i,1532350,,外はだんだん明るくなっていく。,It is getting lighter outside.
+91987ae840,明るい,あかるい,akarui,bright,N5,adj-i,1532350,,もっと明るい色のはないですか。,I'd like it in a brighter color.
 8dc7006bda,秋,あき,aki,autumn,N5,n; adv,1332650,,秋はもうすぐそこまで来ている。,Autumn is just around the corner.
-fc3bc1e6f1,開く,あく,aku,to open; to become open,N5,v5k; vi,1586270,,ぐいと押すとドアは開いた。,The door yielded to a strong push.
-321963ed35,開ける,あける,akeru,to open,N5,v1; vt,1202450,,ドアはジムによって開けられます。,The door is opened by Jim.
-9661cbac61,上げる,あげる,ageru,to give,N5,v1; vt,1352320,あげる,左手を上げなさい。,Raise your left hand.
+fc3bc1e6f1,開く,あく,aku,to open; to become open,N5,v5k; vi,1586270,,銀行は９時に開く。,Banks open at nine o'clock.
+321963ed35,開ける,あける,akeru,to open,N5,v1; vt,1202450,,月曜日は、店を開けません。,We're not open on Monday.
+9661cbac61,上げる,あげる,ageru,to give,N5,v1; vt,1352320,あげる,彼はスピードを上げた。,He accelerated.
 d46ae79a26,朝,あさ,asa,morning,N5,n; adv,1428280,,朝のラッシュは今がピークだ。,The morning rush is at its peak now.
 98bc6f72ae,朝ごはん,あさごはん,asagohan,breakfast,N5,n,1586330,朝御飯,朝ごはんにはなにがよろしいですか。,What would you like for breakfast?
 b3b4041c52,あさって,あさって,asatte,day after tomorrow,N5,n; adv,1584640,明後日,あさって彼にここへ来てもらうつもりです。,I will have him come here the day after tomorrow.
@@ -20,25 +20,25 @@ f665c2128a,暖かい,あたたかい,atatakai,warm,N5,adj-i,1586420,,だんだ�
 b62cb9ce4c,頭,あたま,atama,head,N5,n,1582310,,アリスは頭に花をさしています。,Alice has a flower in her hair.
 8ae27e3b51,新しい,あたらしい,atarashii,new,N5,adj-i,1361490,,先生は新しい車が気に入っている。,Our teacher likes his new car.
 34e6f7d220,あちら,あちら,achira,there,N5,pn,1483185,彼方,こっちの本はあっちの本よりやさしい。,These books are easier than those books.
-9949d87445,厚い,あつい,atsui,kind; deep; thick,N5,adj-i,1275320,,それは４ｃｍの厚さです。,It is four centimeters thick.
+9949d87445,厚い,あつい,atsui,thick,N5,adj-i,1275320,,それは４ｃｍの厚さです。,It is four centimeters thick.
 7b4aecdf7b,暑い,あつい,atsui,hot,N5,adj-i,1343460,,どうして、こんなに暑いのですか。,Why is it so hot?
 a379d413fd,熱い,あつい,atsui,hot to the touch,N5,adj-i,1467720,,熱いコーヒーを入れてあげましょう。,Let me make you a cup of hot coffee.
 60dd63379e,あっち,あっち,atchi,over there,N5,pn,1483185,,こっちの本はあっちの本よりやさしい。,These books are easier than those books.
 4f134c9b38,後,あと,ato,afterwards,N5,n; adj-no,1269320,,雨天の後には晴天が来る。,After rain comes fair weather.
-afdf384f68,あなた,あなた,anata,you,N5,pn,1223615,貴女,ねえあなたたち行かないで。,"Don't go, dears."
+afdf384f68,あなた,あなた,anata,you,N5,pn,1223615,貴女,どちらの本があなたのものですか。,Which book is yours?
 4aab699864,兄,あに,ani,(humble) older brother,N5,n,1249900,,これは兄です。かっこいいですね。,"This is my brother. Handsome, isn't he?"
 8bfeb208b4,姉,あね,ane,(humble) older sister,N5,n,1307630,,先月、姉は６ポンドの男の子を生んだ。,Last month my sister gave birth to a six-pound baby.
 ac4706068b,あの,あの,ano,that over there,N5,adj-pn,1000420,彼の,あのおいしいワインをなぜ飲まないんだい。,Why not try that delicious wine?
 0cf05b3a0d,アパート,アパート,apaato,apartment,N5,n,1017760,,兄はアパートをさがしています。,My brother is looking for an apartment.
-a5aceb6426,あびる,あびる,abiru,to bathe; to shower,N5,v1; vt,1547450,浴びる,その時はシャワーを浴びていた。,I was taking a shower then.
-0509cb3b27,危ない,あぶない,abunai,dangerous,N5,adj-i,1218380,,間一髪！危ないところでした。,That was a close call.
+a5aceb6426,あびる,あびる,abiru,to bathe; to shower,N5,v1; vt,1547450,浴びる,姉は毎朝シャワーを浴びます。,My sister takes a shower every morning.
+0509cb3b27,危ない,あぶない,abunai,dangerous,N5,adj-i,1218380,,危ない！トラックが来るぞ！,Look out! There's a truck coming!
 4afffe5811,甘い,あまい,amai,sweet,N5,adj-i,1213400,,メアリーにはつい甘くなってしまう。,I have always had a soft spot in my heart for Mary.
 eac90e8e98,あまり,あまり,amari,not very,N5,adv,1584930,余り,この手の本はあまり読まない。,I don't read this kind of book much.
 5d72771a3c,飴,あめ,ame,candy,N5,n,1153520,,いい子にしていたら、あめをあげよう。,"If you are a good girl, you shall have candy."
 277a58c9df,雨,あめ,ame,rain,N5,n,1171900,,木のおかげで雨にぬれずにすんだ。,The trees kept me out of the rain.
-f8fa96946f,洗う,あらう,arau,to wash,N5,v5u; vt,1390930,,いつこの車は洗われましたか。,When was this car washed?
-93461820fe,ありがとう,ありがとう,arigatou,Thank you,N5,int,1586820,有難う,はるばる来てくれてありがとう。,It was nice of you to come all the way.
-ac08788418,ある,ある,aru,to be; to have (used for inanimate objects),N5,v5r-i; vi,1296400,有る; 在る,話があったら電話をかけて下さい。,"If you want to speak to me, please call me up."
+f8fa96946f,洗う,あらう,arau,to wash,N5,v5u; vt,1390930,,彼は車を洗っています。,He is washing the car.
+93461820fe,ありがとう,ありがとう,arigatou,Thank you,N5,int,1586820,有難う,助けてくれてありがとう。,Thank you for your help.
+ac08788418,ある,ある,aru,to be; to have (used for inanimate objects),N5,v5r-i; vi,1296400,有る; 在る,金は少しある。,I have a little money.
 55f3080ce4,歩く,あるく,aruku,to walk,N5,v5k; vi,1514320,,歩いて行きますか？それともバスで行きますか？,Will you go on foot or by bus?
 d727a76b22,あれ,あれ,are,that,N5,pn,1000580,,,
 e37a087c0f,いい,いい,ii,good,N5,adj-ix,2820690,よい,もう２、３ページ読みさえすればいい。,You have only to read a few more pages.
@@ -52,12 +52,12 @@ a3f296ad9a,いかが,いかが,ikaga,how,N5,adv,2845606,如何,コンタクト�
 43c874a6c8,池,いけ,ike,pond,N5,n,1421700,,その池にはほとんど水がない。,There is little water in the pond.
 ca76162587,医者,いしゃ,isha,medical doctor,N5,n,1159980,,医者になるつもりだったのですが。,I intended to become a doctor.
 d305fa14a8,いす,いす,isu,chair,N5,n,1157070,椅子,ちょっと椅子をずらしてくれない？,Could you move the chair a bit?
-cd1bcc2b1b,忙しい,いそがしい,isogashii,busy; irritated,N5,adj-i,1519290,,忙しくてそれどころじゃないよ。,I've got no time for that now.
+cd1bcc2b1b,忙しい,いそがしい,isogashii,busy,N5,adj-i,1519290,,今日はとても忙しいから一緒に行けないの。,I can't go with you today because I'm very busy.
 4dae367794,痛い,いたい,itai,painful,N5,adj-i,1432680,,ほかに痛いところはありますか。,Do you feel pain in any other part of your body?
-eac7a22620,いただきます,いただきます,itadakimasu,expression of gratitude before meals,N5,exp,1410800,頂きます,８ドル５０セントいただきます。,"$8.50, please."
+eac7a22620,いただきます,いただきます,itadakimasu,expression of gratitude before meals,N5,exp,1410800,頂きます,ご飯を食べる前には、「いただきます」を言ってから食べるのがマナーだからね。,"It's polite to say ""itadakimasu"" before eating one's meal."
 9d8f862791,一,いち,ichi,one,N5,num; pref,1160790,,これは東京一のインドレストランです。,This is the best Indian restaurant anywhere in Tokyo.
-1cfccd0cdd,一日,いちにち,ichinichi,one day; first of month,N5,n,1576260,,一日で５００ドルつかってしまった。,I've spent $500 a day.
-cb96f363df,いちばん,いちばん,ichiban,best; first,N5,n; adj-no,1165970,一番,このリンゴがいちばんおいしい。,This is the most delicious apple.
+1cfccd0cdd,一日,いちにち,ichinichi,one day,N5,n; adv,1576260,,一日で５００ドルつかってしまった。,I've spent $500 a day.
+cb96f363df,いちばん,いちばん,ichiban,best; first,N5,n; adj-no,1165970,一番,チェスを一番どうですか。,What do you say to a game of chess?
 fac6fc0838,いつ,いつ,itsu,when,N5,pn,1188760,何時,いつ旅行においでになりますか。,When will you go on a journey?
 2a7c4baf86,五日,いつか,itsuka,five days; fifth day,N5,n,1268570,,１月５日から１月１５日までおねがいします。,"From the 5th to the 15th of January, please."
 2dc7289c82,一緒,いっしょ,issho,together,N5,n,1163400,,「ご一緒してもいいですか」「もちろんです」,"""May I go with you?"" ""Of course."""
@@ -67,22 +67,22 @@ dea2a1df8b,いつも,いつも,itsumo,always,N5,adv,1188890,何時も,あの子�
 ce75c75644,今,いま,ima,now,N5,n; adj-no; adv,1288850,,今のアナウンスは何だったのですか。,What did the announcement just say?
 cb29ccdd2a,意味,いみ,imi,meaning,N5,n; vs; vt,1156800,,その語にはいくつかの意味がある。,The word has several meanings.
 12047d019b,妹,いもうと,imouto,(humble) younger sister,N5,n,1524590,,男の子は妹を見下ろしがちである。,Boys tend to look down on their younger sisters.
-eda751e069,嫌,いや,iya,unpleasant,N5,adj-na,1587610,,毎日うっとうしくていやですね。,Don't you just hate this weather?
+eda751e069,嫌,いや,iya,unpleasant,N5,adj-na,1587610,,一人で行くのはいやです。,I don't want to go alone.
 1ff0529d03,入口,いりぐち,iriguchi,entrance,N5,n,1582820,,１台の車が入り口に止まった。,A car stopped at the entrance.
-9438889173,いる,いる,iru,to be; to have (used for people and animals),N5,aux-v; v1,1577980,居る,すっかり食べ終わってはいない。,I haven't quite finished eating.
+9438889173,いる,いる,iru,to be; to have (used for people and animals),N5,aux-v; v1,1577980,居る,トムはいつもテレビを見てばかりいる。,Tom is always watching television.
 7a84208708,要る,いる,iru,to need,N5,v5r; vi,1546640,,今のところお金はいらない。,I don't need money at present.
 6d824d5110,入れる,いれる,ireru,to put in,N5,v1; vt,1465610,,それは引き出しに入れておきました。,I put it in the drawer.
 523266ea6f,色,いろ,iro,colour,N5,n,1357600,,カメレオンはどんな色にでもなれる。,The chameleon can take on any color.
-f74dd1ee9a,いろいろ,いろいろ,iroiro,various,N5,adj-na; adj-no,1587850,色々,先生といってもいろいろある。,There are teachers and then there are teachers.
-08a3ed212d,上,うえ,ue,on top of,N5,n,1352130,,テーブルの上にリンゴがあります。,There is an apple on the table.
+f74dd1ee9a,いろいろ,いろいろ,iroiro,various,N5,adj-na; adj-no,1587850,色々,いろいろお世話になりました。,Thank you very much for everything.
+08a3ed212d,上,うえ,ue,on top of,N5,n,1352130,,サリーはケンより２つ上です。,Sally is two years senior to Ken.
 93bdc81dd9,後ろ,うしろ,ushiro,behind,N5,n; adj-no,1269410,,校長が先生の後ろから入ってきた。,The principal came in after the teacher.
-d2b2316e45,薄い,うすい,usui,thin; weak,N5,adj-i,1475480,,コーヒーは薄いのが好きです。,I'd like my coffee weak.
+d2b2316e45,薄い,うすい,usui,thin; weak,N5,adj-i,1475480,,このスープは薄すぎます。,This soup is too thin for me.
 036f4180a2,歌,うた,uta,song,N5,n,1193180,,歌がうまければいいのになあ。,I wish I were a good singer.
 3464318c23,歌う,うたう,utau,to sing,N5,v5u; vt; vi,1588120,,ジョンはステージで何を歌いましたか。,What did John sing on the stage?
-63bc7722fa,生まれる,うまれる,umareru,to be born,N5,v1; vi,1378690,,どんぐりからオークが生まれる。,From acorns come oaks.
-06ac21dc7d,海,うみ,umi,sea,N5,n,1201190,,何としても海をひと目みたいものだ。,I ache for a sight of the sea.
+63bc7722fa,生まれる,うまれる,umareru,to be born,N5,v1; vi,1378690,,いつ生まれましたか。,When were you born?
+06ac21dc7d,海,うみ,umi,sea,N5,n,1201190,,ここから海の音が聞こえる。,We can hear the ocean from here.
 f7e1da43df,売る,うる,uru,to sell,N5,v5r; vt,1473950,,トムはメアリーにバイクを売った。,Tom sold his motorcycle to Mary.
-7ecfe0d248,煩い,うるさい,urusai,noisy; annoying,N5,adj-i,1481920,うるさい,あの子はなんてうるさい子だろう。,What a nuisance that child is!
+7ecfe0d248,煩い,うるさい,urusai,noisy; annoying,N5,adj-i,1481920,うるさい,うるさい！,Shut up!
 1ef8a05bf3,上着,うわぎ,uwagi,jacket,N5,n,1580340,,ドアのそばのかぎに上着をかけなさい。,Hang your jacket on the hook by the door.
 5bb390da0b,絵,え,e,picture,N5,n,1202270,,絵がテーブルの上にかかっている。,The picture hangs over the table.
 92b1621231,映画,えいが,eiga,movie,N5,n,1173720,,その映画をもう一度見たいな。,I want to see the movie again.
@@ -93,11 +93,11 @@ d5f359c20b,駅,えき,eki,station,N5,n,1175140,,グランド・セントラル�
 eb1695baf6,エレベーター,エレベーター,erebeetaa,elevator,N5,n,1030630,,エレベーターはどこですか。,Where is the elevator?
 381da4d060,鉛筆,えんぴつ,enpitsu,pencil,N5,n,1178590,,えんぴつであなたの名前を書きなさい。,Write your name with the pencil.
 7f02ae8fa1,おいしい,おいしい,oishii,delicious,N5,adj-i,1486650,美味しい,おいしい食事をありがとう。,Thanks for the delicious meal.
-60813fffd1,多い,おおい,ooi,many,N5,adj-i,1407460,,この学校は男子よりも女子が多い。,There are more girls than boys in this school.
-8fa5a63fc7,大きい,おおきい,ookii,big,N5,adj-i,1588880,,もっと大きいサイズはありますか。,Do you have a larger size?
+60813fffd1,多い,おおい,ooi,many,N5,adj-i,1407460,,金持ちはけちであることが多い。,The rich are often misers.
+8fa5a63fc7,大きい,おおきい,ookii,big,N5,adj-i,1588880,,大きくなったら何になりたいですか。,What do you want to be when you grow up?
 3a2de0afca,大きな,おおきな,ookina,big,N5,adj-pn,1412890,,それらはとても大きなりんごです。,They are very big apples.
 57ed89b240,大勢,おおぜい,oozei,great number of people,N5,n; adj-no,1414220,,大ぜいの人たちがいた。,There were lots of people.
-2007947770,お母さん,おかあさん,okaasan,(honorable) mother,N5,n,1002650,,お母さんに口答えしてはいけませんよ。,Don't answer your mother back.
+2007947770,お母さん,おかあさん,okaasan,(honorable) mother,N5,n,1002650,,ダンはよくお母さんにしかられる。,Dan is often scolded by his mother.
 669019c625,お菓子,おかし,okashi,sweets; candy,N5,n,1001710,,もうすこしお菓子を食べませんか。,Will you have some more cake?
 3e015d0a8b,お金,おかね,okane,money,N5,n,1001820,,どうやってそのお金を手に入れたんですか。,How did you come by the money?
 248a353e09,起きる,おきる,okiru,to get up,N5,v1; vi,1223640,,お子さんはまだ起きているのですか。,Is the kid still up?
@@ -107,34 +107,34 @@ f843b00173,お酒,おさけ,osake,alcohol; rice wine,N5,n,1329015,,マイクは�
 101d46a061,お皿,おさら,osara,plate; dish,N5,n,1299685,,スープを入れるくぼんだお皿がありますか。,Do you have a bowl for soup?
 1b89f0f993,お祖父さん,おじいさん,ojiisan,grandfather; male senior citizen,N5,n,1002320,お爺さん; おじいさん,おじいさんはとてもゆっくりと話す。,Grandfather speaks very slowly.
 f2fa049fdd,教える,おしえる,oshieru,to teach; to tell,N5,v1; vt,1236900,,生年月日を教えてくださいますか？,May I have your birth date?
-ce8facdf69,押す,おす,osu,to push; to stamp something,N5,v5s; vt,1180470,,シャッターを押してくれますか。,Could you press this button?
-a082687f7a,遅い,おそい,osoi,late; slow,N5,adj-i,1421970,,遅くなっても何もないよりはまし。,Better late than never.
+ce8facdf69,押す,おす,osu,to push; to stamp something,N5,v5s; vt,1180470,,ボタンを押しましたか。,Did you push the button?
+a082687f7a,遅い,おそい,osoi,late; slow,N5,adj-i,1421970,,いまさら遅いよ。,It's too late now.
 edca336b1f,お茶,おちゃ,ocha,green tea,N5,n,1002430,,３時はお茶にしよう。,Let's have tea at 3:00.
 75a36b034c,お手洗い,おてあらい,otearai,bathroom,N5,n,1002100,御手洗,お手洗いはどこですか。,Where's the restroom?
 89807c7c22,お父さん,おとうさん,otousan,(honorable) father,N5,n,1002590,,お父さんからことづけがあります。,I have a message for you from your father.
 db32745bbc,弟,おとうと,otouto,younger brother,N5,n,1581930,,弟のことなんかほっときなさい。,Leave him alone.
-2fd7d45c8d,男,おとこ,otoko,man,N5,n; n-pref,1419990,,その男とつきあってはいけないよ。,You must have nothing to do with the man.
+2fd7d45c8d,男,おとこ,otoko,man,N5,n; n-pref,1419990,,男になれよ。,Be a man.
 6f664d3ded,男の子,おとこのこ,otokonoko,boy,N5,exp; n,1420010,,あのハンサムな男の子を見て。,Look at that good-looking boy.
-f0f3826045,一昨日,おととい,ototoi,day before yesterday,N5,n; adv,1576050,おととい,一昨日、彼は学校を休んだかもしれない。,He may have absented himself from school the day before yesterday.
+f0f3826045,一昨日,おととい,ototoi,day before yesterday,N5,n; adv,1576050,おととい,一昨日はめっちゃ寒かったよ。,The day before yesterday was very cold.
 b75778f0ce,一昨年,おととし,ototoshi,year before last,N5,n; adv,1576060,おととし,彼女は、一昨年よりもはるかに暮らし向きがよい。,She's far better off than she was the year before last.
 6f5049e2d4,大人,おとな,otona,adult,N5,n; adj-no; adj-na,1414170,,大人だけこの映画が見える。,Only adults can see this film.
 3707072a6b,おなか,おなか,onaka,stomach,N5,n,1002610,お腹,何かおなかに入れてから出かけなさい。,You should put something in your stomach before you go.
 7c134ec812,同じ,おなじ,onaji,same,N5,adj-f; adj-na,1451750,,この木はあの木とほぼ同じ高さだ。,This tree is about as high as that one.
 c6f43a8cc3,お兄さん,おにいさん,oniisan,(honorable) older brother,N5,n,1001830,,私はあなたのお兄さんより年上です。,I'm older than your brother.
 af378a4c86,お姉さん,おねえさん,oneesan,(honorable) older sister,N5,n,1001990,,あなたのお姉さんは今何をしているの？,What's your older sister doing now?
-4df6eda2a2,お願いします,おねがいします,onegaishimasu,please,N5,exp,1001720,おねがいします,ファーストクラスでお願いします。,I'd like to travel first-class.
+4df6eda2a2,お願いします,おねがいします,onegaishimasu,please,N5,exp,1001720,おねがいします,魚をお願いします。,"Fish, please."
 12d9487797,おばあさん,おばあさん,obaasan,grandmother; female senior-citizen,N5,n,1002330,お祖母さん,トムのおばあさんは元気そうですよ。,Tom's grandmother looks healthy.
 03d7b15720,伯母さん,おばさん,obasan,aunt,N5,n,2261500,,叔母さんを訪ねた時はすごいごちそうだったね。,What a feast we had when we visited my aunt!
-36bff8d879,おはよう,おはよう,ohayou,(abbreviation) Good morning,N5,int,1612820,お早う,おはよう。ご飯をよそっても良いかしら？,Morning. Shall I dish up?
+36bff8d879,おはよう,おはよう,ohayou,(abbreviation) Good morning,N5,int,1612820,お早う,皆さんおはよう。,"Good morning, everybody."
 f347485004,お風呂,おふろ,ofuro,bath,N5,n,2220600,,私はほとんど毎日お風呂に入ります。,I take a bath almost every day.
 7a073616e5,お弁当,おべんとう,obentou,boxed lunch,N5,n,1513065,,彼は今日、お弁当を持って来た。,He brought his lunch today.
 dad2d16220,覚える,おぼえる,oboeru,to remember,N5,v1; vt,1206050,,日本語は外人にとって覚えにくい。,It is hard for foreigners to learn Japanese.
 ae5d1778d1,おまわりさん,おまわりさん,omawarisan,friendly term for policeman,N5,n,1002120,お巡りさん,すみません、おまわりさん。ここはどこですか。,"Excuse me, officer, where are we now?"
-cdfb776826,重い,おもい,omoi,heavy,N5,adj-i,1335750,,トムはジャックよりも１０ポンド重い。,Tom is heavier than Jack by ten pounds.
+cdfb776826,重い,おもい,omoi,heavy,N5,adj-i,1335750,,今日はサーバーがすごく重いなぁ。,The servers are super laggy today.
 2568873ebd,おもしろい,おもしろい,omoshiroi,interesting,N5,adj-i,1533580,面白い,スケートはとてもおもしろかった。,We had a lot of fun skating.
-3c5bb8f223,泳ぐ,およぐ,oyogu,to swim,N5,v5g; vi,1174340,,トムはすぐに泳げるようになるよ。,Tom will be able to swim soon.
-ae00442122,降りる,おりる,oriru,to get off; to descend,N5,v1; vi,1589500,,ここで降りましょう。,Let's get off here.
-d7960dc78d,終る,おわる,owaru,to finish,N5,v5r; vi,1589600,終わる,そのコンサートは十時に終わった。,The concert came to an end at ten o'clock.
+3c5bb8f223,泳ぐ,およぐ,oyogu,to swim,N5,v5g; vi,1174340,,川に行って泳ごう。,Let's go and swim in the river.
+ae00442122,降りる,おりる,oriru,to get off; to descend,N5,v1; vi,1589500,,ジムは、木から降りた。,Jim got down from the tree.
+d7960dc78d,終わる,おわる,owaru,to finish,N5,v5r; vi,1589600,終る,ちょうどその本を読み終わったところだよ。,I have just finished reading the book.
 cdea017272,音楽,おんがく,ongaku,music,N5,n,1183720,,この音楽を聞いてくつろぎなさい。,Listen to this music and relax.
 980a922ad3,女,おんな,onna,woman,N5,n; n-pref,1344930,,人は男か女のどちらかである。,A person is either male or female.
 e6afab391a,女の子,おんなのこ,onnanoko,girl,N5,exp; n,1344970,,女の子はほとんどみんなやさしい。,Almost all girls are kind.
@@ -142,17 +142,17 @@ e6afab391a,女の子,おんなのこ,onnanoko,girl,N5,exp; n,1344970,,女の子�
 70f1678111,外国人,がいこくじん,gaikokujin,foreigner,N5,n,1203650,,ある外国人が私に駅がどこにあるかと聞いた。,A foreigner asked me where the station was.
 2120ff505c,会社,かいしゃ,kaisha,company,N5,n,1198550,,会社をクビにならなきゃいいけどね。,I hope I can hold on to my job.
 7cb27c411e,階段,かいだん,kaidan,stairs,N5,n,1203090,,その階段を上ってはいけません。,You must not go up the stairs.
-a771d4f949,買い物,かいもの,kaimono,shopping,N5,n; vs; vi,1589730,,１日おきに買い物に行く。,I go shopping every other day.
+a771d4f949,買い物,かいもの,kaimono,shopping,N5,n; vs; vi,1589730,,少し買い物があるの。,I have some shopping to do.
 bdb125e5c6,買う,かう,kau,to buy,N5,v5u; vt,1473740,,買うかどうかはあなたしだいです。,It is up to you whether to buy it or not.
 8ea4b03d7f,返す,かえす,kaesu,to return something,N5,v5s; vt,1512130,,車はいつ返したらいいでしょうか。,When should I return the car?
 1d22f1d023,帰る,かえる,kaeru,to go back,N5,v5r; vi,1221270,,「帰ろ」「マックよってかない？」,"""Let's head back."" ""Shall we drop by McDonald's?"""
 687082e55c,かかる,かかる,kakaru,to take time or money,N5,v5r; vi,1207590,掛かる,どうしたらエンジンがかかりますか。,How can I start the engine?
 e2d6576c76,かぎ,かぎ,kagi,key,N5,n,1260490,鍵,車のカギをなくしちゃった。,I've lost my car key.
-f7c7f35d9e,書く,かく,kaku,to write,N5,v5k; vt,1343950,,すぐに書かなければなりませんか。,Should I fill it in now?
+f7c7f35d9e,書く,かく,kaku,to write,N5,v5k; vt,1343950,,トムはエントリーシートを書いている。,Tom is filling out a job application form.
 452102ad0a,学生,がくせい,gakusei,student,N5,n,1206900,,学生の半数が休んでいた。,Half the students were absent.
 0ce2b98d3b,かける,かける,kakeru,to call by phone,N5,v1; vt,1207610,掛ける,１０円で電話がかけられますか。,Can I make a phone call for ten yen?
 6f54881e59,傘,かさ,kasa,umbrella,N5,n,1301940,,タクシーに傘を忘れてしまった。,I left my umbrella in the cab.
-1122cac409,貸す,かす,kasu,to lend,N5,v5s; vt,1411160,,ホッチキスを貸してくれませんか。,Will you please lend me a stapler?
+1122cac409,貸す,かす,kasu,to lend,N5,v5s; vt,1411160,,一万円貸してくれませんか。,"Can you lend me 10,000 yen?"
 c1a28465a2,風,かぜ,kaze,wind,N5,n,1499720,,カーテンが風になびいた。,The curtains blew in the wind.
 c9b5da4d10,風邪,かぜ,kaze,a cold,N5,n,1583720,,ただの風邪でしょう。,You probably just have a cold.
 1c9db63bdc,家族,かぞく,kazoku,family,N5,n,1192150,,あなたの家族はきっと親切でしょう。,Your family must be very nice.
@@ -166,51 +166,51 @@ dd8ac16bd2,学校,がっこう,gakkou,school,N5,n,1206730,,この学校はたく
 cd08f9cdc2,紙,かみ,kami,paper,N5,n,1311530,,紙は木から作られる。,Paper is made from wood.
 9d648d38ad,カメラ,カメラ,kamera,camera,N5,n,1038350,,おじさんがぼくにカメラをくれました。,My uncle gave me a camera.
 0dbf9ef8ca,火曜日,かようび,kayoubi,Tuesday,N5,n; adv,1194290,,火曜日に国会が開かれる。,The Diet will meet on Tuesday.
-d2546ac97b,辛い,からい,karai,spicy,N5,adj-i,1365850,,このカレーは辛すぎて食べられない。,This curry is too hot to eat.
+d2546ac97b,辛い,からい,karai,spicy,N5,adj-i,1365850,,このカレーは辛すぎる。,This curry is too hot.
 a556e5edce,体,からだ,karada,body,N5,n,1409140,身体,とりわけ体に気をつけなさい。,"Above all, take care of yourself."
 8cd440a181,借りる,かりる,kariru,to borrow,N5,v1; vt,1323560,,この本をお借りしてもよろしいですか。,May I borrow this book?
 a8b9eb425d,軽い,かるい,karui,light,N5,adj-i,1252560,,軽く食べましょう。,Let's catch a bite.
-9decc44f4e,カレー,カレー,karee,curry,N5,n,1039140,,このレストランのカレーはうまいよ。,The curry at this restaurant is good.
+9decc44f4e,カレー,カレー,karee,curry,N5,n,1039140,,カレーはまあまあでした。,The curry was nothing special.
 6382448bd3,カレンダー,カレンダー,karendaa,calendar,N5,n,1039220,,このカレンダーはどこにかけましょうか。,Where shall I hang this calendar?
 bcf12e002d,川,かわ,kawa,river,N5,n,1390020,,その川はあまりきれいではなかった。,The river was not so clean.
-bad3423a93,かわいい,かわいい,kawaii,cute,N5,adj-i,1577200,可愛い,ルーシーはかわいい女の子だ。,Lucy is a pretty little girl.
-fdc787af58,漢字,かんじ,kanji,Chinese character,N5,n,1213170,,この漢字はどういう意味ですか。,What does this kanji mean?
+bad3423a93,かわいい,かわいい,kawaii,cute,N5,adj-i,1577200,可愛い,その猫はとてもかわいい。,The cat is very cute.
+fdc787af58,漢字,かんじ,kanji,Chinese character,N5,n,1213170,,この漢字は何と読みますか。,How do you read this kanji?
 22836046e2,木,き,ki,tree; wood,N5,n,1534520,,その木には実がたわわになっていた。,The tree was heavy with fruit.
 5d679a1af2,黄色,きいろ,kiiro,yellow,N5,n; adj-no; adj-na,1576760,,木の葉は秋には黄色になる。,The leaves of the trees turn yellow in fall.
-0b36c8d6c6,黄色い,きいろい,kiiroi,yellow,N5,adj-i,1182030,,その黄色いのをいただきましょう。,I'll take the yellow one.
-6030b50276,消える,きえる,kieru,to disappear,N5,v1; vi,1350040,,火が消えないようにしてください。,Please keep the fire from going out.
+0b36c8d6c6,黄色い,きいろい,kiiroi,yellow,N5,adj-i,1182030,,この黄色いセーターを着てみませんか。,Why don't you try on this yellow sweater?
+6030b50276,消える,きえる,kieru,to disappear,N5,v1; vi,1350040,,火は消えた。,The fire went out.
 dc19a213cd,聞く,きく,kiku,to hear; to listen to; to ask,N5,v5k; vt,1591110,,ニューススタンドで聞いて下さい。,You'll have to ask at the newsstand.
 fa320a51ea,北,きた,kita,north,N5,n,1520670,,その町はロンドンのすぐ北にある。,The town lies just above London.
 4fb1c0d758,ギター,ギター,gitaa,guitar,N5,n,1042820,,どちらがあなたのギターですか。,Which is your guitar?
-7d1cf1538b,汚い,きたない,kitanai,dirty,N5,adj-i,1178940,,ジャックは私に汚いいたずらをした。,Jack played a dirty trick on me.
+7d1cf1538b,汚い,きたない,kitanai,dirty,N5,adj-i,1178940,,シャツを替えなさい。とても汚いよ。,Change your shirt. It's very dirty.
 5620a00afc,喫茶店,きっさてん,kissaten,coffee lounge,N5,n,1226440,,私たちは喫茶店で昼食をとった。,We ate lunch in a coffee lounge.
 e101e41f54,切手,きって,kitte,postage stamp,N5,n,1385070,,切手の上からサインをしてください。,Sign across the stamp.
 4fee5be397,切符,きっぷ,kippu,ticket,N5,n,1385170,,この切符で二人入れるよ。,The ticket admits two persons.
 a94a4be08f,昨日,きのう,kinou,yesterday,N5,n; adv,1579260,,きのう先生は今日テストをすると言った。,Yesterday the teacher told us that he would give us a test today.
-8f81565ad7,九,きゅう,kyuu,nine,N5,num,1578150,,彼は「九時だ」と言った。,"He said, ""It's nine o'clock."""
+8f81565ad7,九,きゅう,kyuu,nine,N5,num,1578150,,九引く六はいくつですか。,How many is nine minus six?
 b4faf372f3,牛肉,ぎゅうにく,gyuuniku,beef,N5,n,1231580,,日本人はイギリス人より牛肉を食べる。,The Japanese eat more beef than the British do.
 797ae8d562,牛乳,ぎゅうにゅう,gyuunyuu,milk,N5,n,1231590,,牛乳はバターやチーズになります。,Milk is made into butter and cheese.
 0400a204bd,今日,きょう,kyou,today,N5,n; adv,1579110,,今日は何をしたいですか。,What would you like to do today?
 85eb994887,教室,きょうしつ,kyoushitsu,classroom,N5,n,1237150,,ＬＬ教室を使ってもよいですか。,May we use the language lab?
 976c4f7174,兄弟,きょうだい,kyoudai,(humble) siblings,N5,n,1249960,,あなたは何人兄弟がいますか。,How many siblings do you have?
 ec4e1dfc87,去年,きょねん,kyonen,last year,N5,n; adv,1231690,,ビルは去年の秋に私に会いに来た。,Bill came to see me last autumn.
-d106dac023,嫌い,きらい,kirai,hate,N5,adj-na; n,1257240,,ジムくんは行き過ぎの嫌いがある。,Jim tends to go too far.
+d106dac023,嫌い,きらい,kirai,dislike; disliked,N5,adj-na; n,1257240,,ジムくんは行き過ぎの嫌いがある。,Jim tends to go too far.
 cf23f5fba1,切る,きる,kiru,to cut,N5,v5r; vt,1384830,,トランプをよく切ってください。,Please shuffle the cards carefully.
-45fbcb8670,着る,きる,kiru,to put on from the shoulders down,N5,v1; vt,1423000,,このセーターを着てごらんなさい。,Try on this sweater.
-43cd9825f0,きれい,きれい,kirei,pretty; clean,N5,adj-na,1591900,奇麗,それからすっきりきれいにしてくれ。,Then clean it really well.
+45fbcb8670,着る,きる,kiru,to put on from the shoulders down,N5,v1; vt,1423000,,コートを着なさい。,Put on your coat.
+43cd9825f0,きれい,きれい,kirei,pretty; clean,N5,adj-na,1591900,奇麗,このバラはとてもきれいだ。,This rose is very beautiful.
 36016e0c51,キロ,キロ,kiro,kilometre; kilogram,N5,n,1042610,キロメートル; キログラム,ヘレンはせいぜい４０キロだ。,Helen weighs not more than 40 kilograms.
 a59efa3057,銀行,ぎんこう,ginkou,bank,N5,n,1243490,,銀行にどれだけお金がありますか。,How much money do you have in the bank?
 b00c4af0a2,金曜日,きんようび,kin'youbi,Friday,N5,n; adv,1243320,,あなたは金曜日に何をするつもりですか。,What will you do on Friday?
-95ccaa32f5,薬,くすり,kusuri,medicine,N5,n,1538160,,４時間おきにこの薬をのみなさい。,Take this medicine every four hours.
-a36841ba49,ください,ください,kudasai,please,N5,exp,1184270,,ニューススタンドで聞いて下さい。,You'll have to ask at the newsstand.
+95ccaa32f5,薬,くすり,kusuri,medicine,N5,n,1538160,,あいつ、薬やってんだよ。,He does drugs.
+a36841ba49,ください,ください,kudasai,please,N5,exp,1184270,,６時に起こして下さい。,Please wake me at six.
 6b454b895e,果物,くだもの,kudamono,fruit,N5,n,1193060,,父はそんなに果物を食べないんです。,My father doesn't eat all that much fruit.
-a123a147d7,口,くち,kuchi,mouth; opening,N5,n,1275640,,口にものをほおばってしゃべるな。,Don't speak with your mouth full.
+a123a147d7,口,くち,kuchi,mouth; opening,N5,n,1275640,,彼女はタイピストの口が見つかった。,She got a job as a typist.
 9dd0572f05,靴,くつ,kutsu,shoes,N5,n,1246700,,靴のほこりをはけではらいなさい。,Brush off the dust from your shoes.
 20a1278928,靴下,くつした,kutsushita,socks,N5,n,1246740,,この靴下はちぐはぐだ。,These socks do not match.
 b55dd305d1,国,くに,kuni,country,N5,n,1592250,,あなたの国では何語を話しますか。,What language do you speak in your country?
 eec0f93991,曇り,くもり,kumori,cloudy weather,N5,n,1592340,曇,曇りの日です。,It's a cloudy day.
-c34fdb6092,曇る,くもる,kumoru,to become cloudy; to become dim,N5,v5r; vi,1457560,,今日は曇っている。,It is cloudy today.
-01a0587b49,暗い,くらい,kurai,gloomy,N5,adj-i,1154330,,あたりがもう暗くなっていることに気がついた。,I observed that it had already got dark.
+c34fdb6092,曇る,くもる,kumoru,to become cloudy; to become dim,N5,v5r; vi,1457560,,フロントガラスが曇って、何も見えないし。,I can't see anything with the windshield all fogged up.
+01a0587b49,暗い,くらい,kurai,dark; gloomy,N5,adj-i,1154330,,あたりがもう暗くなっていることに気がついた。,I observed that it had already got dark.
 72c04ce067,クラス,クラス,kurasu,class,N5,n,1044070,,あいつはクラスでいちばんのまぬけだ。,He is the dumbest kid in the class.
 5538df2bce,グラム,グラム,guramu,gram,N5,n,1046810,,プログラムをいただけますか。,May I have a program?
 2e2abd26ca,来る,くる,kuru,to come,N5,vk; vi,1547720,,１０時までに来ます。,I'll come by 10.
@@ -219,13 +219,13 @@ d6b85573f3,車,くるま,kuruma,car; vehicle,N5,n,1323080,,車のわきの男の
 5e5300cf62,黒い,くろい,kuroi,black,N5,adj-i,1287420,,ナンシーはヘレンよりもほんのすこし色が黒い。,Nancy is a shade darker than Helen.
 e1634cb3e9,警官,けいかん,keikan,policeman,N5,n,1252330,,二人の警官もへとへとになった。,"The two policemen were exhausted, too."
 9c1d724a61,今朝,けさ,kesa,this morning,N5,n; adv,1579100,,今朝はとても寒かった。,It was very cold this morning.
-19f270c68f,消す,けす,kesu,to erase; to turn off power,N5,v5s; vt,1350110,,ローソクを消していただけますか。,Would you put out the candles?
+19f270c68f,消す,けす,kesu,to erase; to turn off power,N5,v5s; vt,1350110,,正しくない語は消しなさい。,Cross out the incorrect words.
 dd34250740,結構,けっこう,kekkou,splendid; enough,N5,adj-na,1254760,,いや結構です。たくさんいただきました。,"No more, thank you. I'm full."
 2eb252da72,結婚,けっこん,kekkon,marriage,N5,n; vs; vi,1254790,,ジョンはジェーンと結婚していた。,John was married to Jane.
 04e80a2ba1,月曜日,げつようび,getsuyoubi,Monday,N5,n; adv,1255890,,月曜日までにここに来ています。,I'll be here by Monday.
 2e1642b248,玄関,げんかん,genkan,entry hall,N5,n,1263400,,玄関のカギはどうなっていますか。,How does the front-door lock work?
 442c4aa1ca,元気,げんき,genki,health; vitality,N5,adj-na; n,1260720,,こんにちは、ロジャー。とっても元気よ。,"Hi, Roger. I'm pretty good!"
-47c1fdbe2f,五,ご,go,five,N5,num,1268060,,どこかは今五時だろう。,It's five o'clock somewhere now.
+47c1fdbe2f,五,ご,go,five,N5,num,1268060,,三に二を足すと五になる。,"Add two to three, and you get five."
 05cf590971,公園,こうえん,kouen,park,N5,n,1273270,,この公園はすべての人に公開されている。,The park is open to everybody.
 8699b8bec2,交差点,こうさてん,kousaten,intersection,N5,n,1592970,,あの交差点で何が起こったのか。,What happened at that crossing?
 1288e600be,紅茶,こうちゃ,koucha,black tea,N5,n,1280770,,紅茶かコーヒーはいかがですか。,Care for tea or coffee?
@@ -239,81 +239,81 @@ f114f6f499,九日,ここのか,kokonoka,nine days; ninth day,N5,n,1243850,,ス�
 cff3c57405,九つ,ここのつ,kokonotsu,nine,N5,num,1243600,,私たちの学校にはクラスが９つある。,Our school has nine classes.
 c92dbe626a,午前,ごぜん,gozen,morning,N5,n; adv,1269060,,その電車は午前９時にここを出発します。,The train departs here at 9:00 a.m.
 d5d8c608aa,答える,こたえる,kotaeru,to answer,N5,v1; vi,1449540,,「はい、ありません」とジョーダンさんは答えた。,"""No, I don't,"" said Mr Jordan."
-a9191729e3,ごちそうさま,ごちそうさま,gochisousama,feast,N5,int,1270520,ご馳走さま,コーヒー、ごちそうさまでした。,Thank you for the coffee.
+a9191729e3,ごちそうさま,ごちそうさま,gochisousama,thank you for the meal; that was a delicious meal (said after eating),N5,int,1270520,ご馳走さま,コーヒー、ごちそうさまでした。,Thank you for the coffee.
 e9e492c68a,こちら,こちら,kochira,this person or way,N5,pn,1004500,,今のところこちらだけになります。,The only one we have is this one here.
 be9b8bcb5e,こっち,こっち,kotchi,this person or way,N5,pn,1004500,,こっちへ来い、ぐずぐずしないで。,Get over here and be quick about it!
 2da7034c1e,コップ,コップ,koppu,a glass,N5,n,1050390,,,
 0020b9ee4e,今年,ことし,kotoshi,this year,N5,n; adv,1579130,,今年もよい年でありますように。,May the new year bring you happiness!
 491cfa69be,言葉,ことば,kotoba,word; language,N5,n,1264540,,言葉が出てこなかった。,Words failed me.
 1f4bb6e503,子供,こども,kodomo,child,N5,n,1307850,,あなたには何人子供がいますか。,How many children do you have?
-bd3a2ad2ad,この,この,kono,this,N5,adj-pn,1582920,此の,このコップをミルクで満たした。,I filled this glass with milk.
+bd3a2ad2ad,この,この,kono,this,N5,adj-pn,1582920,此の,このろくでなし！,You good-for-nothing!
 a2694d259e,御飯,ごはん,gohan,cooked rice; meal,N5,n,1270590,,ご飯とパンどちらがいいですか。,"Which do you prefer, rice or bread?"
 f586d7d023,コピーする,コピーする,kopiisuru,to copy,N5,n; vs; vt,1050590,,コピーするページに付箋をつけておいてください。,Put a tag on the pages you want copied.
-61994485cb,困る,こまる,komaru,to be worried,N5,v5r; vi,1289590,,時間がなくてたいへん困っている。,I am pressed for time.
+61994485cb,困る,こまる,komaru,to be troubled; to be at a loss,N5,v5r; vi,1289590,,時間がなくてたいへん困っている。,I am pressed for time.
 4a11eb5fb4,ごめんなさい,ごめんなさい,gomennasai,I beg your pardon; excuse me,N5,exp,1270680,御免なさい,お話し中、ごめんなさい。,Excuse me for interrupting you.
 6313cc9cb5,これ,これ,kore,this,N5,pn,1628530,此れ,これは兄です。かっこいいですね。,"This is my brother. Handsome, isn't he?"
 3793173687,今月,こんげつ,kongetsu,this month,N5,n; adv,1289100,,今月の売り上げはよくない。,Sales have been off this month.
 7a27eadef1,今週,こんしゅう,konshuu,this week,N5,n; adv,1289220,,今週はどちらにいらしゃいましたか。,Where have you been this week?
-e1978f90df,こんな,こんな,konna,such,N5,adj-pn,1004880,,こんな本を読んで何になるのか。,What is the good of reading such books?
-0a65b39cf7,こんにちは,こんにちは,konnichiwa,"hello; good day (daytime greeting, id)",N5,int,1289400,今日は,こんにちはジョージ、どう？,"Hi, George! How's it going?"
+e1978f90df,こんな,こんな,konna,such,N5,adj-pn,1004880,,こんな日には外出したくない。,I don't feel like going out on such a day.
+0a65b39cf7,こんにちは,こんにちは,konnichiwa,hello; good day,N5,int,1289400,今日は,こんにちは、スーザン。お元気ですか。,"Hi, Susan. How are you?"
 eb1c9a5df9,今晩,こんばん,konban,this evening,N5,n; adv,1289470,,今晩はパーティーがあるのかなあ。,Is there going to be a party tonight?
-6c0551dd8a,こんばんは,こんばんは,konbanwa,good evening,N5,int,1289480,今晩は,シカゴのみなさん、こんばんは。,"Hello, Chicago!"
-7ba7ba2434,さあ,さあ,saa,well…,N5,int,1005110,,さあ、パーティーをおしまいにしよう。,Let's break up the party.
+6c0551dd8a,こんばんは,こんばんは,konbanwa,good evening,N5,int,1289480,今晩は,こんばんは。ご機嫌いかが？,"Good evening, how are you?"
+7ba7ba2434,さあ,さあ,saa,well…,N5,int,1005110,,さあ、もう一度。,"Come on, try again."
 a96e3a2b33,財布,さいふ,saifu,wallet,N5,n,1296970,,サイフがないのにふと気がついた。,He suddenly noticed his wallet was missing.
 dbd7cd319c,魚,さかな,sakana,fish,N5,n,1578010,,日本人は魚をたくさん食べますか。,Do Japanese eat a lot of fish?
-20fcc4f54f,先,さき,saki,the future; previous,N5,n; adj-no,1387210,,それから先の話を聞きたい。,I'd like to know the rest of the story.
-4c39babf5f,咲く,さく,saku,to bloom,N5,v5k; vi,1297210,,チューリップがみごとに咲いた。,The tulips have come out beautifully.
-c10cb3070d,作文,さくぶん,sakubun,composition; writing,N5,n; vs; vi,1297960,,作文は書いてしまいましたか。,Have you finished writing your composition?
-4e2aefb855,差す,さす,sasu,to stretch out hands; to raise an umbrella,N5,v5s; vt,1291330,,彼は雨の中を傘もささずに歩きつづけた。,He went on walking in the rain without an umbrella.
+20fcc4f54f,先,さき,saki,ahead; the tip; first,N5,n,1387210,,それから先の話を聞きたい。,I'd like to know the rest of the story.
+4c39babf5f,咲く,さく,saku,to bloom,N5,v5k; vi,1297210,,庭のバラが咲いている。,The roses in the garden are in flower.
+c10cb3070d,作文,さくぶん,sakubun,composition; writing,N5,n; vs; vi,1297960,,先生は私の作文を見てくれた。,My teacher looked over my composition.
+4e2aefb855,差す,さす,sasu,to stretch out hands; to raise an umbrella,N5,v5s; vt,1291330,,日が差すと部屋が明るくなる。,Sunlight brightens the room.
 a371cc6a54,雑誌,ざっし,zasshi,magazine,N5,n,1299400,,その雑誌はどこで買えますか。,Where can I buy that magazine?
 8af5030b7a,砂糖,さとう,satou,sugar,N5,n,1291600,,ポットにはあまり砂糖がなかった。,There wasn't much sugar in the pot.
 688bc67044,寒い,さむい,samui,cold,N5,adj-i,1210360,,寒いからコートを着るべきだ。,It's cold so you should wear a coat.
-0a1f511640,さようなら,さようなら,sayounara,good-bye,N5,int,1291050,左様なら,では今晩またね、さようなら。,"See you tonight, then. Cheers!"
+0a1f511640,さようなら,さようなら,sayounara,good-bye,N5,int,1291050,左様なら,さようなら、また明日ね。,Goodbye till tomorrow.
 45c705d5b2,再来年,さらいねん,sarainen,year after next,N5,n; adv,1293660,,祖父は、再来年引退する予定です。,My grandfather is planning to retire the year after next.
-5cb07674a3,三,さん,san,three,N5,num,1579350,,二、三デメリットがありますね。,There are a few disadvantages to it.
-e2695084c9,散歩,さんぽ,sanpo,to stroll,N5,n; vs; vi,1303620,,散歩に出かけてもよろしいですか。,May I go out for a walk?
+5cb07674a3,三,さん,san,three,N5,num,1579350,,三に二を足すと五になる。,"Add two to three, and you get five."
+e2695084c9,散歩,さんぽ,sanpo,walk; stroll,N5,n; vs; vi,1303620,,散歩に出かけてもよろしいですか。,May I go out for a walk?
 da4b805e0b,四,し,shi,four,N5,num,1579470,,列車でならここからたった四分だ。,It's only four minutes from here by train.
-b366a3d677,塩,しお,shio,salt,N5,n,1576630,,このスープは塩が少し足りない。,This soup wants a bit of salt.
+b366a3d677,塩,しお,shio,salt,N5,n,1576630,,このスープ、塩がきつくて飲めないよ。,This soup is too salty to eat.
 2c41aedcba,しかし,しかし,shikashi,however,N5,conj,1505990,然し,しかしこの本をしまっておきなさい。,"However, please put this book away first."
 d5c916ca85,時間,じかん,jikan,time,N5,n,1315920,,いつだって読書の時間は見つけられる。,We can always find time for reading.
 573bc15b1d,仕事,しごと,shigoto,job,N5,n; vs; vi,1304970,,仕事をサボったからクビになった。,He got the sack for slacking off at work.
 8ec35978bd,辞書,じしょ,jisho,dictionary,N5,n,1318970,,それはどの辞書にもでています。,You find it in any dictionary.
-178469ba7a,静か,しずか,shizuka,quiet,N5,adj-na,1381820,,キャプテンは静かにするように命じた。,The captain commanded silence.
+178469ba7a,静か,しずか,shizuka,quiet,N5,adj-na,1381820,,海は静かだった。,The ocean was calm.
 dd36cae3a9,下,した,shita,below,N5,n,1184140,,クッキーはテーブルの下にいる。,Cookie is under the table.
 988db98632,七,しち,shichi,seven,N5,num,1319210,,どういっても七時までにいかないと。,"However we go, we must get there by seven."
-2c5c99977c,質問,しつもん,shitsumon,question,N5,n; vs; vt; vi; adj-no,1320760,,あの先生に質問してもいいですよ。,You may ask a question of that teacher.
+2c5c99977c,質問,しつもん,shitsumon,question,N5,n; vs; vt; vi; adj-no,1320760,,質問があります。,I have a question.
 ebf194a316,自転車,じてんしゃ,jitensha,bicycle,N5,n,1318290,,ぼくの自転車はパンクしている。,My bicycle has a flat tire.
 78fd1a0e8a,自動車,じどうしゃ,jidousha,automobile,N5,n,1318400,,自動車にひかれたのではないですか。,Wasn't he killed by a car?
-ec6fd2f845,死ぬ,しぬ,shinu,to die,N5,v5n; vi,1310730,,その少年は死んだものとしてあきらめられた。,The boy was given up for dead.
-6156bfb418,字引,じびき,jibiki,dictionary,N5,n,1315140,,ジョンソンさんはまるで生き字引です。,"Mr Johnson is, as it were, a walking dictionary."
+ec6fd2f845,死ぬ,しぬ,shinu,to die,N5,v5n; vi,1310730,,生きるものはすべていつかは死ぬ。,All living things die some day.
+6156bfb418,字引,じびき,jibiki,dictionary,N5,n,1315140,,この漢字を字引で引いてみて。,Look up this kanji in the dictionary.
 995a632b12,自分,じぶん,jibun,oneself,N5,pn,1318610,,自分でそれをしなければならない。,You must do it for yourself.
 01420cdf0f,閉まる,しまる,shimaru,to close; to be closed,N5,v5r; vi,1436560,,あいにく店は閉まっていた。,"Unfortunately, the store was closed."
-8e6c15bef9,締める,しめる,shimeru,to tie,N5,v1; vt,1436570,,いつもシートベルトを締めなさい。,Always fasten your seatbelt.
+8e6c15bef9,締める,しめる,shimeru,to tie,N5,v1; vt,1436570,,運転中はシートベルトを締めなさい。,Fasten your seat belts while you are driving.
 95827b08e3,閉める,しめる,shimeru,to close something,N5,v1; vt,1508590,,どうかドアを閉めてくれませんか。,Will you please shut the door?
 091c8c0e07,じゃ,じゃ,ja,well then…,N5,conj,1005900,じゃあ,じゃあ、キーをもらえますか。,"Can I have the key now, please?"
 5101640e7e,写真,しゃしん,shashin,photograph,N5,n,1321900,,なんてキレイな写真なんでしょう。,What a beautiful picture!
-f71424e3ff,シャツ,シャツ,shatsu,shirt,N5,n,1061520,,シャツにアイロンをかけてください。,Please iron the shirt.
+f71424e3ff,シャツ,シャツ,shatsu,shirt,N5,n,1061520,,そのネクタイはあなたのシャツに合っている。,That tie goes well with your shirt.
 d9c88143a2,シャワー,シャワー,shawaa,shower,N5,n,1061820,,シャワーの水が出ません。,There's no water coming out of the shower.
 db9f5d4422,十,じゅう,juu,ten,N5,num,1579840,,その会は十時に終わった。,The party ended at ten o'clock.
 5bae559507,授業,じゅぎょう,jugyou,lesson; class work,N5,n; vs; vi,1330290,,それは授業の終わりだった。,That was the end of the class.
 4daa103d7d,宿題,しゅくだい,shukudai,homework,N5,n,1337270,,宿題はもうやってしまいましたか。,Have you done your assignment yet?
 1763fc412a,上手,じょうず,jouzu,skillful,N5,adj-na; n,1353320,,あなたは上手にバスケットボールができますか。,Do you play basketball well?
-50525927ee,丈夫,じょうぶ,joubu,strong; durable,N5,adj-na,1580480,,このロープはとてもじょうぶだ。,This rope is very tough.
+50525927ee,丈夫,じょうぶ,joubu,strong; durable,N5,adj-na,1580480,,この生地は丈夫です。,This cloth wears well.
 9476d7966d,しょうゆ,しょうゆ,shouyu,soy sauce,N5,n,1595020,醤油,同社は醤油その他の食品を生産する。,The company produces soy sauce and other food products.
 dcc87a37fb,食堂,しょくどう,shokudou,dining hall,N5,n,1358550,,食堂はセルフサービスでした。,The cafeteria was self-service.
-1fcb2fece8,知る,しる,shiru,to know,N5,v5r; vt,1420470,,ぼくは知らないし、気にもしない。,"I don't know, nor do I care."
+1fcb2fece8,知る,しる,shiru,to know,N5,v5r; vt,1420470,,それはあなたの知ったことではありません。,That's none of your business.
 98eace7008,白,しろ,shiro,white,N5,n; adj-no,1474900,,黒に黒をたしても白にはならぬ。,Two blacks do not make a white.
 8997f64f52,白い,しろい,shiroi,white,N5,adj-i,1474910,,白いベルトがついてるのがいいな。,I like the one with a white belt.
 b8317395af,新聞,しんぶん,shinbun,newspaper,N5,n,1362360,,ジョンのことが新聞に出ていた。,John was mentioned in the paper.
 44d9d70862,水曜日,すいようび,suiyoubi,Wednesday,N5,n; adv,1372190,,今度の水曜日ならいいですよ。,Next Wednesday will be fine.
-e82727193e,吸う,すう,suu,to smoke; to suck,N5,v5u; vt,1228260,,この紙はインクを吸わない。,This paper does not absorb ink.
+e82727193e,吸う,すう,suu,to smoke; to suck,N5,v5u; vt,1228260,,スポンジは水を吸います。,A sponge absorbs water.
 f0f5f6b29b,スカート,スカート,sukaato,skirt,N5,n,1067470,,スカートを見せていただけませんか。,Would you please show me that skirt?
-20cbecd474,好き,すき,suki,likeable,N5,adj-na; n,1277450,,あなたのそんなところが好きです。,I like that about you.
-ce75057c4c,すぐ,すぐ,sugu,immediately; soon; easily; right (near); honest; upright,N5,adv; n,1430610,直ぐ,すぐわかるところにあるよ。,It's in plain sight.
-0d38b01113,少ない,すくない,sukunai,a few,N5,adj-i,1348910,,読書の時間がますます少なくなっている。,I have less and less time for reading.
+20cbecd474,好き,すき,suki,liked; to like,N5,adj-na; n,1277450,,あなたが好きです。,I love you.
+ce75057c4c,すぐ,すぐ,sugu,immediately; soon; easily; right (near),N5,adv; n,1430610,直ぐ,「雨がすぐあがるでしょうか」「あがらないと思うよ」,"""Will it stop raining soon?"" ""I'm afraid not."""
+0d38b01113,少ない,すくない,sukunai,few; not many,N5,adj-i,1348910,,読書の時間がますます少なくなっている。,I have less and less time for reading.
 a8722990f1,すぐに,すぐに,suguni,instantly,N5,adv,1430620,,すぐに書かなければなりませんか。,Should I fill it in now?
-c373555102,少し,すこし,sukoshi,few,N5,adv,1348870,,少しテレビを見てもいいですか。,Do you mind if I watch TV for a while?
-67f5908e10,涼しい,すずしい,suzushii,refreshing,N5,adj-i,1554370,,日増しに涼しくなっていく。,It's getting cooler day by day.
+c373555102,少し,すこし,sukoshi,a little; a few,N5,adv,1348870,,少しテレビを見てもいいですか。,Do you mind if I watch TV for a while?
+67f5908e10,涼しい,すずしい,suzushii,cool; refreshing,N5,adj-i,1554370,,日増しに涼しくなっていく。,It's getting cooler day by day.
 8149d77689,ストーブ,ストーブ,sutoobu,heater,N5,n,1070790,,私は古いストーブに１０ドルの値をつけた。,I bid ten dollars for the old stove.
 938a169f6c,スプーン,スプーン,supuun,spoon,N5,n,1072590,,スプーンをいただけますか。,Could we have a spoon?
 0a33903ccf,スポーツ,スポーツ,supootsu,sport,N5,n,1073210,,ビリーはスポーツがうまいです。,Billy is good at sports.
@@ -321,45 +321,45 @@ c373555102,少し,すこし,sukoshi,few,N5,adv,1348870,,少しテレビを見て
 feae64eac4,すみません,すみません,sumimasen,sorry; excuse me,N5,exp; int,1295060,済みません,すみません、この席あいていますか。,"Excuse me, is this seat taken?"
 d671097071,住む,すむ,sumu,to live in,N5,v5m; vi,1334040,,どうしてアメリカに住んでいたの？,Why did he live in the United States?
 508131fe89,スリッパ,スリッパ,surippa,slippers,N5,n,1073900,,スリッパをはいてください。,Please put on your slippers.
-c4cdc162d7,する,する,suru,to do,N5,vs-i,1157170,為る,ログアウトするんじゃなかったよ。,I shouldn't have logged off.
+c4cdc162d7,する,する,suru,to do,N5,vs-i,1157170,為る,バラはいいにおいがする。,A rose smells sweet.
 c9a15e8777,座る,すわる,suwaru,to sit,N5,v5r; vi,1291800,,父と母は木の下に座っていました。,My father and mother were sitting under a tree.
 898b067287,背,せ,se,height; stature,N5,n,2147990,,トムはジャックと背が同じくらいだ。,Tom is as tall as Jack.
 af7459ef1e,生徒,せいと,seito,pupil,N5,n,1379380,,この学校はたくさんの生徒がいます。,This school has many students.
 4b0b49a42d,セーター,セーター,seetaa,sweater; jumper,N5,n,1074270,,このセーターは気に入らない。,I don't like this sweater.
-b48d0c99d4,せっけん,せっけん,sekken,economy,N5,n; vs; vt; vi,1386220,,せっけんだらけの手で私にさわらないで。,Don't touch me with your soapy hands.
+b48d0c99d4,せっけん,せっけん,sekken,soap,N5,n,1382590,石鹸,ひげをそる前に石けんをつける。,I lather my face before shaving.
 9d432ac114,背広,せびろ,sebiro,business suit,N5,n,1472740,,私は新しい背広を買った。,I bought a new suit of clothes.
-d12ee2e932,狭い,せまい,semai,narrow,N5,adj-i,1237680,,オランダは狭い国です。,The Netherlands is a small country.
-434707d737,ゼロ,ゼロ,zero,zero,N5,n,2839962,,私たちは商売をゼロから始めなければならなかった。,We had to start our business from zero.
+d12ee2e932,狭い,せまい,semai,narrow,N5,adj-i,1237680,,トムって心が狭いと思う。,I think Tom is narrow-minded.
+434707d737,ゼロ,ゼロ,zero,zero,N5,n,2839962,,彼女は美的センスがゼロだ。,She has no sense of beauty.
 1729d60f09,千,せん,sen,thousand,N5,num,1388740,,このホールには人が二千人入れる。,Two thousand people fit into this hall.
 0eaa93c144,先月,せんげつ,sengetsu,last month,N5,n; adv,1387500,,先月は、ほとんど雨が降らなかった。,We had little rain last month.
 b8c4cd80db,先週,せんしゅう,senshuu,last week,N5,n; adv,1387870,,あの人は先週ここにいた人です。,He's the man that was here last week.
 814bdc2cec,先生,せんせい,sensei,teacher; doctor,N5,n; n-suf,1387990,,校長が先生の後ろから入ってきた。,The principal came in after the teacher.
-4d0ca7b320,洗濯,せんたく,sentaku,washing,N5,n; vs; vt,1390980,,洗濯はいつやってもいいですか。,Can I use the laundry any time?
+4d0ca7b320,洗濯,せんたく,sentaku,washing,N5,n; vs; vt,1390980,,日曜日には洗濯をする。,I do the laundry on Sundays.
 acba6e07ba,全部,ぜんぶ,zenbu,all,N5,n; adj-no; adv,1396130,,トッピングは全部のせて下さい。,I want everything on it.
-501df34d31,掃除,そうじ,souji,to clean; to sweep,N5,n; vs; vt,1399790,,父はガレージを掃除している。,My father is sweeping the garage.
+501df34d31,掃除,そうじ,souji,cleaning; sweeping,N5,n; vs; vt,1399790,,父はガレージを掃除している。,My father is sweeping the garage.
 e75777d218,そうして,そうして,soushite,and,N5,conj,1612860,そして; 然うして,そうしてくださればとてもうれしい。,I can't be sorry.
-5ef867ff81,そこ,そこ,soko,that place,N5,pn,1006670,其処,バスでそこまで２時間かかります。,It takes two hours to go there by bus.
+5ef867ff81,そこ,そこ,soko,that place,N5,pn,1006670,其処,ちょっと、そこのきみ！,"Hey, you there!"
 105df79571,そちら,そちら,sochira,over there,N5,pn,1006780,其方,これとそちらとの違いは何だい。,What is the difference between this and that?
 80981fa136,そっち,そっち,sotchi,over there,N5,pn,1006780,,そっちの天気は？,How's the weather there?
-68ad5f4363,外,そと,soto,outside,N5,n,1203250,,外に出してやってくれませんか。,Could you let him out?
+68ad5f4363,外,そと,soto,outside,N5,n,1203250,,家の外で待っていてください。,Please wait outside of the house.
 cb1c02a574,その,その,sono,that,N5,adj-pn,1006830,,,
 38c854e97f,そば,そば,soba,near; beside,N5,n,1403830,側,ガレージは家のそばにあります。,The garage is at the side of the house.
 6ff51bace3,空,そら,sora,sky,N5,n,1245290,,空はすっかりもやがかかっていた。,The sky misted over.
 79d922e359,それ,それ,sore,that,N5,pn,1006970,其れ,わたしはそれを見てぎょっとした。,I was appalled at the sight.
-799b7cabe0,それから,それから,sorekara,after that,N5,exp,1006980,,それからすっきりきれいにしてくれ。,Then clean it really well.
-46c1721526,それでは,それでは,soredewa,in that situation,N5,exp,1406050,,それでは、あなたは来ないということですか。,Does that mean you won't come?
+799b7cabe0,それから,それから,sorekara,after that,N5,exp,1006980,,お墓に参る時は、お線香とろうそく、それからお花を忘れずに持っててね。,"When you go visit the grave, don't forget to bring incense and candles, oh, and flowers too."
+46c1721526,それでは,それでは,soredewa,well then; in that case,N5,exp,1406050,,それでは要点をノートにまとめてください。,Now please summarize the main points in your notebook.
 5b303264b9,大学,だいがく,daigaku,university,N5,n,1413240,,大学で何をするつもりですか。,What are you going to do in college?
 992fc07339,大使館,たいしかん,taishikan,embassy,N5,n,1413890,,日本大使館はどこにありますか。,Where is the Japanese Embassy?
 2f62b9db5e,大丈夫,だいじょうぶ,daijoubu,all right,N5,adj-na,1414150,,いや、大丈夫だ。,"No, no, that's okay."
-9ee7cd3382,大好き,だいすき,daisuki,to be very likeable,N5,adj-na,1413660,,ロジャーはパーティーが大好きだ。,Roger is a party animal.
+9ee7cd3382,大好き,だいすき,daisuki,to like very much; to love,N5,adj-na,1413660,,ロジャーはパーティーが大好きだ。,Roger is a party animal.
 b3a8593e53,大切,たいせつ,taisetsu,important,N5,adj-na,1414340,,本を読むことは大切です。,To read books is important.
 1c0b0f77b6,台所,だいどころ,daidokoro,kitchen,N5,n,1412640,,ルーシーは今台所にいるでしょう。,Lucy should be in the kitchen now.
 e04372c490,たいへん,たいへん,taihen,very,N5,adv,1415000,大変,それはたいへんなショックでした。,It was such a shock.
-c74892f565,高い,たかい,takai,tall; expensive,N5,adj-i,1283190,,二つのうちでどちらが高いですか。,Which is the more expensive of the two?
-a7c72d9bb1,たくさん,たくさん,takusan,many,N5,adj-no; adj-na; n; adv,1415870,沢山,なすべきことがまだたくさんある。,There still remains much to be done.
+c74892f565,高い,たかい,takai,tall; expensive,N5,adj-i,1283190,,たくさんの高いビルがある。,There are many tall buildings.
+a7c72d9bb1,たくさん,たくさん,takusan,many,N5,adj-no; adj-na; n; adv,1415870,沢山,もう雨はたくさんだ。,We have had enough of rain.
 2d5a93eb11,タクシー,タクシー,takushii,taxi,N5,n,1076190,,そのタクシーはいきなり左に曲がった。,The taxi abruptly turned left.
-6298cfc5d6,出す,だす,dasu,to put out,N5,v5s; vt,1338180,,ここではおいしい食べ物が出されます。,They serve excellent food here.
-932afda20b,立つ,たつ,tatsu,to stand,N5,v5t; vi,1597040,,立っているのは、みんな男だった。,Those standing were all men.
+6298cfc5d6,出す,だす,dasu,to put out,N5,v5s; vt,1338180,,パーティーでは何が出されたの？,What was served at the party?
+932afda20b,立つ,たつ,tatsu,to stand,N5,v5t; vi,1597040,,立って下さい。,"Stand up, please."
 e7ca1b2fd5,たて,たて,tate,length; height,N5,n,1335640,縦,テーブルを縦一列に並べなさい。,Put the tables end to end.
 372b08211e,建物,たてもの,tatemono,building,N5,n,1257540,,建物がとっても小さく見えるよ。,The buildings look so tiny.
 9b2d455dfe,楽しい,たのしい,tanoshii,enjoyable,N5,adj-i,1207240,,あなたと一緒にいて楽しかった。,I really enjoyed your company.
@@ -367,101 +367,101 @@ e7ca1b2fd5,たて,たて,tate,length; height,N5,n,1335640,縦,テーブルを縦
 80beed00bf,たばこ,たばこ,tabako,tobacco; cigarettes,N5,n,1597150,煙草,男はライターでたばこに火をつけた。,The man lit a cigarette with a lighter.
 d9eba03b7b,たぶん,たぶん,tabun,probably,N5,adv,1407980,多分,君にはたぶんみんなわかっていることでしょう。,I expect you know all about it.
 5c89b3094a,食べ物,たべもの,tabemono,food,N5,n,1358340,,食べ物はすべてなくなってしまった。,All the food was gone.
-86f67e2dc3,食べる,たべる,taberu,to eat,N5,v1; vt,1358280,,ちょうど食べたかったものでした。,That hit the spot.
+86f67e2dc3,食べる,たべる,taberu,to eat,N5,v1; vt,1358280,,昼食を食べよう。,Let's eat lunch.
 4d66739694,卵,たまご,tamago,egg,N5,n,1549140,,卵を一ダースづつつめなさい。,Pack eggs in dozens.
 3d2ca62c5f,誰,だれ,dare,who,N5,pn,1416830,,誰がこれをしたのかはわからない。,There is no telling who did this.
 2e610178ae,誕生日,たんじょうび,tanjoubi,birthday,N5,n,1419110,,誕生日とは人が生まれた日のことだ。,The birthday is the day on which a person was born.
 55dbb815ba,だんだん,だんだん,dandan,gradually,N5,adv; adv-to,1597350,段々,日がだんだん長くなってきています。,The days are getting longer and longer.
-d4779ac36c,小さい,ちいさい,chiisai,little,N5,adj-i,1347750,,もっと小さいサイズがありますか。,Do you have a smaller size?
+d4779ac36c,小さい,ちいさい,chiisai,little,N5,adj-i,1347750,,ラジオの音を小さくしなさい。,Turn down the radio.
 38a8411ec3,小さな,ちいさな,chiisana,little,N5,adj-pn,2136180,,小さなことでくよくよするな。,Don't trouble about small things.
 a21ba677f2,近い,ちかい,chikai,near,N5,adj-i,1242130,,クリスマスが近くなってきた。,Christmas is fast approaching.
-35e9881c22,違う,ちがう,chigau,to differ,N5,v5u; vi,1158880,,ライオンとヒョウの違いは何ですか。,What's the difference between lions and leopards?
+35e9881c22,違う,ちがう,chigau,to differ,N5,v5u; vi,1158880,,おつりが違いますよ。,You gave me the wrong change.
 6d7293f7cf,近く,ちかく,chikaku,near,N5,n; adj-no; adv,1242160,,７時近くだ。学校へ行かなくては。,It is close to seven o'clock. We have to go to school.
 3134199c25,地下鉄,ちかてつ,chikatetsu,underground train,N5,n,1420900,,地下鉄で行きたいのです。,I want to get there by subway.
 ffa3dda331,地図,ちず,chizu,map,N5,n,1421290,,この大きなアメリカの地図を見て。,Look at this large map of America.
 f9b377e253,茶色,ちゃいろ,chairo,brown,N5,n; adj-no,1422720,,その犬は茶色で小さくて、やせています。,"The dog is brown, small and thin."
 3d12036023,ちゃわん,ちゃわん,chawan,rice bowl,N5,n,1597530,茶碗,この茶わんはなんとすばらしいのでしょう。,How nice this cup is!
-9b08365493,ちょうど,ちょうど,choudo,exactly,N5,adv,1427340,丁度; 恰度,ちょうど食べたかったものでした。,That hit the spot.
-602fdffbf2,ちょっと,ちょっと,chotto,somewhat,N5,adv,1163940,一寸,ちょっと、そこのきみ！,"Hey, you there!"
+9b08365493,ちょうど,ちょうど,choudo,exactly,N5,adv,1427340,丁度; 恰度,８時半ちょうどです。,It's exactly half-past eight.
+602fdffbf2,ちょっと,ちょっと,chotto,somewhat,N5,adv,1163940,一寸,ちょっとできないことです。,It is no easy thing to do.
 c88e0ba104,使う,つかう,tsukau,to use,N5,v5u; vt,1305990,,フラッシュを使ってもいいですか。,Is it all right to use a flash here?
 156f17113e,疲れる,つかれる,tsukareru,to get tired,N5,v1; vi,1483740,,とても疲れているように見えます。,You look very tired.
 d00ef0a9d5,次,つぎ,tsugi,next,N5,n; adj-no,1316380,,次はいつ来ればいいのでしょうか。,When should I come again?
 9d4a68ce12,着く,つく,tsuku,to arrive at,N5,v5k; vi,1422970,,シカゴに着いたらすぐ電話します。,I'll call you as soon as I get to Chicago.
 672321bac9,机,つくえ,tsukue,desk,N5,n,1220210,,机の上にペンが一本もありません。,There are no pens on the desk.
-6e922a750e,作る,つくる,tsukuru,to make,N5,v5r; vt,1597890,,たまごを割らずにオムレツは作れない。,You can't make an omelet without breaking eggs.
+6e922a750e,作る,つくる,tsukuru,to make,N5,v5r; vt,1597890,,この歌はフォスターが作ったものだ。,This song was written by Foster.
 edc22b8d98,つける,つける,tsukeru,to turn on,N5,v1; vt,1610400,点ける,テレビをつけて。,Please turn on the television.
 ba6c46f68c,勤める,つとめる,tsutomeru,to work for someone,N5,v1; vt; vi,1240825,,父は銀行に勤めています。,My father works for a bank.
 3a94b5e981,つまらない,つまらない,tsumaranai,boring,N5,adj-i,1008190,詰らない,このビデオはつまらないよ。,This video is boring.
 a23d308800,冷たい,つめたい,tsumetai,cold to the touch,N5,adj-i,1556730,,もう手が冷たくって。,My hand's getting too cold.
-d99745fbb6,強い,つよい,tsuyoi,powerful,N5,adj-i,1236070,,トラとライオンとどちらが強いか。,"Which is stronger, a tiger or a lion?"
-5b9670420a,手,て,te,hand,N5,n,1327190,,ここに手のないナベがある。,Here is a pan without handles.
+d99745fbb6,強い,つよい,tsuyoi,powerful,N5,adj-i,1236070,,あの花はにおいが強いな。,That flower has a powerful smell.
+5b9670420a,手,て,te,hand,N5,n,1327190,,この手の本はあまり読まない。,I don't read this kind of book much.
 0cf2b43e9c,テープ,テープ,teepu,tape,N5,n,1078750,,君はそのコンサートをテープにとったか。,Did you tape that concert?
 ff161262dd,テーブル,テーブル,teeburu,table,N5,n,1078630,,このテーブルを頼んだのではない。,I didn't ask for a table here.
 dc0ae29019,テープレコーダー,テープレコーダー,teepurekoodaa,tape recorder,N5,n,1078810,,このテープレコーダーは新しくない。,This tape recorder is not new.
 375cfbefdd,出かける,でかける,dekakeru,to go out,N5,v1; vi,1598550,出掛ける,出かけるよりもじっとしていたい。,I would sooner stay than go.
 218ea67735,手紙,てがみ,tegami,letter,N5,n,1327720,,書かねばならない手紙があります。,I have to write a letter.
-69d0d632fa,できる,できる,dekiru,to be able to,N5,v1; vi,1340450,,あの二人はどうもできているらしい。,They seem to be in love with each other.
+69d0d632fa,できる,できる,dekiru,to be able to,N5,v1; vi,1340450,,やけどで水ぶくれができました。,I got blisters from the burn.
 151fd72164,出口,でぐち,deguchi,exit,N5,n,1338850,,B2出口から地上に出てください。,Go up to ground level at exit B2.
 90e9410bff,テスト,テスト,tesuto,test,N5,n; vs; vt,1079760,,そのテストはむずかしかった。,I found the test difficult.
-d33540fe8e,では,では,dewa,with that...,N5,exp,1008450,,では今晩またね、さようなら。,"See you tonight, then. Cheers!"
+d33540fe8e,では,では,dewa,with that...,N5,exp,1008450,,では、急いだほうがいいですね。,We'd better hurry then.
 0144505953,デパート,デパート,depaato,department store,N5,n,1083590,,あのデパートで新しいコートを買いたい。,I would like to buy a new coat at that department store.
-3f71089c32,でも,でも,demo,but,N5,conj,1008460,,どんな人でもいないよりはましだ。,Anybody would be better than nobody.
-5ef4f7dde9,出る,でる,deru,to appear; to leave,N5,v1; vi,1338240,,電話には出なかったからメールしておきました。,"He didn't answer the phone, so I left him an email."
-c7e14d8454,テレビ,テレビ,terebi,television,N5,n,1080510,,あなたはどこでテレビを見ますか。,Where do you watch television?
+3f71089c32,でも,でも,demo,but,N5,conj,1008460,,でも高いよ。,It's expensive though.
+5ef4f7dde9,出る,でる,deru,to appear; to leave,N5,v1; vi,1338240,,この語はギリシャ語から出ている。,This word is derived from Greek.
+c7e14d8454,テレビ,テレビ,terebi,television,N5,n,1080510,,そのテレビを見るべきだったのに。,You should have seen the program on TV.
 679e34031e,天気,てんき,tenki,weather,N5,n,1438690,,今日が天気ならいいのに。,I wish it were fine today.
 a7c36fdb70,電気,でんき,denki,electricity; electric light,N5,n,1443000,,電気シェーバーから火が出ました。,My electric razor is on fire.
 62b5c13164,電車,でんしゃ,densha,electric train,N5,n,1443530,,電車の中ですりにやられちゃったんだ。,I had my pocket picked on the train.
-3c039918ba,電話,でんわ,denwa,telephone,N5,n; vs; vt; vi,1443840,,ブラウンさんから電話のようです。,It's a phone call from a Mr Brown.
+3c039918ba,電話,でんわ,denwa,telephone,N5,n; vs; vt; vi,1443840,,私はトムに電話した。,I called Tom up.
 6f4691297f,戸,と,to,Japanese style door,N5,n,1266970,,誰かが戸をやかましくノックしている。,Someone is knocking loudly at the door.
 677d3c5fac,ドア,ドア,doa,Western style door,N5,n,1087820,,ドアをあけてくださいませんか。,Will you open the door?
-e1e7c2d290,トイレ,トイレ,toire,toilet,N5,n,1084810,,トイレの水が止まりません。,The toilet won't stop running.
+e1e7c2d290,トイレ,トイレ,toire,toilet,N5,n,1084810,,ちょっとトイレ。,I need to go to the toilet.
 d0fb41651f,どう,どう,dou,how; in what way,N5,adv,1008910,,,
-a891b73f8b,どうして,どうして,doushite,for what reason,N5,adv,1466940,如何して,どうしてあなたは一人になったの？,How did you end up on your own?
-a71cbc3ce4,どうぞ,どうぞ,douzo,please,N5,adv,1189130,,写真をどうぞ見せて下さい。,Please show me your picture.
+a891b73f8b,どうして,どうして,doushite,for what reason,N5,adv,1466940,如何して,どうして私が知っていようか。,How should I know?
+a71cbc3ce4,どうぞ,どうぞ,douzo,please,N5,adv,1189130,,はいどうぞ。,Here it is.
 93b9cec3d4,どうぞよろしく,どうぞよろしく,douzoyoroshiku,pleased to meet you,N5,exp,1008960,どうぞ宜しく,どうぞよろしく。,Nice to meet you.
 03d03cf25d,動物,どうぶつ,doubutsu,animal,N5,n,1451470,,私はその動物の名前を知っている。,I know the name of this animal.
-d2cb14f88a,どうも,どうも,doumo,thanks,N5,int,1009000,,あの二人はどうもできているらしい。,They seem to be in love with each other.
+d2cb14f88a,どうも,どうも,doumo,thanks,N5,int,1009000,,先生、どうもありがとうございました。,"Thank you very much, doctor."
 f840779b9e,遠い,とおい,tooi,far,N5,adj-i,1177800,,それはホテルから遠くありません。,It is not far away from the hotel.
 e8579084ba,十日,とおか,tooka,ten days; the tenth day,N5,n,1335000,,ジャックは８月１０日に生まれた。,Jack was born on August the tenth.
 978a2cefa5,時々,ときどき,tokidoki,sometimes,N5,adv; adj-no,1598680,,ジェーンはときどき学校まで走っていく。,Jane sometimes runs to school.
 e3ad76810f,時計,とけい,tokei,watch; clock,N5,n,1316140,,あなたの時計では何時ですか。,What time is it by your watch?
 ad884a3b70,どこ,どこ,doko,where,N5,pn,1577140,何処,あなたはどこでテレビを見ますか。,Where do you watch television?
-ca332ac7b4,所,ところ,tokoro,place,N5,n; adv; suf,1343100,,どんな所でアルバイトできるの。,Where can you get a part-time job?
+ca332ac7b4,所,ところ,tokoro,place,N5,n,1343100,,この前やめた所から読み始めなさい。,Start reading where you left off.
 358fc382cb,年,とし,toshi,year,N5,n,1468060,,お年をお聞きしてよろしいでしょうか。,Might I ask your age?
 de5a452667,図書館,としょかん,toshokan,library,N5,n,1370420,,図書館の中で話をしてはいけない。,We must not speak in the library.
 5480c153dc,どちら,どちら,dochira,which of two,N5,pn,1189360,何方,二つのうちでどちらが高いですか。,Which is the more expensive of the two?
 e8a4843059,どっち,どっち,dotchi,which,N5,pn,1189360,,この本とあの本とどっちがやさしい？,"Which is easier to read, this book or that one?"
-a3679ee665,とても,とても,totemo,very,N5,adv,1008630,迚も,この雨の中を外出することはとてもできないことです。,Going out in this rain is out of the question.
+a3679ee665,とても,とても,totemo,very,N5,adv,1008630,迚も,それはとてもできません。,I cannot possibly do it.
 10fb2e55c0,どなた,どなた,donata,who,N5,pn,1189370,,「どなたですか」「お母さんよ」,"""Who is it?"" ""It's your mother."""
-c597c353cb,隣,となり,tonari,next door to,N5,n; adj-no,1555830,,あのビルのとなりです。,It's next to that building.
-cd4b8c6381,どの,どの,dono,which,N5,adj-pn,1920240,何の,これはほかのどの木よりも高い。,This is taller than any other tree.
+c597c353cb,隣,となり,tonari,next door to,N5,n; adj-no,1555830,,おばあさんが隣に越してきた。,An old lady moved into the place next door.
+cd4b8c6381,どの,どの,dono,which,N5,adj-pn,1920240,何の,どの電車に乗るんですか？,Which train are you catching?
 397b682fa7,飛ぶ,とぶ,tobu,to fly; to hop,N5,v5b; vi,1429700,,ヒューズが飛んだ。,A fuse has blown.
-9d1aa046d6,止まる,とまる,tomaru,to come to a halt,N5,v5r; vi,1310620,,ちょうどその時バスが止まった。,"Just then, the bus stopped."
+9d1aa046d6,止まる,とまる,tomaru,to come to a halt,N5,v5r; vi,1310620,,エンジンが止まった。,The engine died.
 72c525f37a,友達,ともだち,tomodachi,friend,N5,n,1540170,,よい友達がたくさんいてうれしい。,I am happy to have so many good friends.
 86e7fb81c6,土曜日,どようび,doyoubi,Saturday,N5,n; adv,1445590,,私は土曜日からここにいます。,I've been here since Saturday.
 7e4fccba7f,鳥,とり,tori,bird,N5,n,1430250,,なんてきれいな鳥なんだろう。,What a beautiful bird it is!
 3669c65744,鶏肉,とりにく,toriniku,chicken meat,N5,n,1253020,,鶏肉を３ポンド分ください。,I'd like three pounds of chicken.
 4cc27797ba,撮る,とる,toru,to take a photo or record a film,N5,v5r; vt,1298790,,外からなら撮ってもかまいません。,It doesn't matter to us if you take a photo from the outside.
-1313ed47fb,取る,とる,toru,to take something,N5,v5r; vt,1326980,,そのお金はいざというときのために取っておくよ。,I'm going to lay aside that money for emergencies.
+1313ed47fb,取る,とる,toru,to take something,N5,v5r; vt,1326980,,まじめに取らないで下さい。,Don't take it seriously.
 b21477c7db,どれ,どれ,dore,which (of three or more),N5,pn,1009290,,,
 3ae88c29c4,ナイフ,ナイフ,naifu,knife,N5,n,1089890,,それはあなたのナイフではない。,That is not your knife.
 5d32281da9,中,なか,naka,middle,N5,n,1423310,,テントの中ではなくて外で食べよう。,Let's eat outside instead of in our tents.
 fcea29f192,長い,ながい,nagai,long,N5,adj-i,1429750,,だんだん日が長くなっています。,The days are getting longer and longer.
-07a4101167,鳴く,なく,naku,to make a sound (of an animal); to cry; to chirp; to sing (of birds),N5,v5k; vi,1532870,,カエルが鳴いたら帰ろう。,Let's return when the frog croaks.
+07a4101167,鳴く,なく,naku,to make a sound (of an animal); to cry; to chirp; to sing (of birds),N5,v5k; vi,1532870,,あのかわいい鳥は来る日も来る日も鳴いてばかりいた。,That pretty bird did nothing but sing day after day.
 04015c3825,無くす,なくす,nakusu,to lose something,N5,v5s; vt,1529530,,私は前日無くした本を見つけた。,I found the book which I had lost the day before.
-ef9536b1ee,なぜ,なぜ,naze,why,N5,adv,1577120,何故,あなたはなぜ働いているの。,How come you're still working?
+ef9536b1ee,なぜ,なぜ,naze,why,N5,adv,1577120,何故,なぜ日本に来たのですか。,Why did you come to Japan?
 641ddbf693,夏,なつ,natsu,summer,N5,n; adv,1191320,,アリは夏じゅうせっせとはたらく。,Ants work away during summer.
 e09167a3d4,夏休み,なつやすみ,natsuyasumi,summer holiday,N5,n,1191420,,この夏休みはどこかへ行くのですか。,Are you going away this summer?
-cf58476318,など,など,nado,et cetera,N5,prt,1582300,等,ぬくもりなどどこにも見つからない。,I can't find anything like warmth anywhere.
+cf58476318,など,など,nado,et cetera,N5,prt,1582300,等,お茶などいかがでしょう。,Would you like tea or something?
 e65bf7ad23,七つ,ななつ,nanatsu,seven,N5,num,1319220,,７つの海って何ですか。,What are the seven seas?
 75ed3c3b2b,七日,なのか,nanoka,seven days; the seventh day,N5,n,1579630,,一週間は七日です。,There are seven days in a week.
 a812b1ac7f,名前,なまえ,namae,name,N5,n,1531710,,あなたの名前はリストからはずされた。,Your name was dropped from the list.
-a95b0a87ad,習う,ならう,narau,to learn,N5,v5u; vt,1333070,,車の運転を習っています。,I've been learning to drive.
+a95b0a87ad,習う,ならう,narau,to learn,N5,v5u; vt,1333070,,お花を習っています。,I take lessons in flower arrangement.
 1227b20370,並ぶ,ならぶ,narabu,to line up; to stand in a line,N5,v5b; vi,1508380,,あんた、なぜに並んでいるのだい。,What are you lining up for?
 1635de1a94,並べる,ならべる,naraberu,to line up; to set up,N5,v1; vt,1508390,,メイドはテーブルにナイフとフォークを並べた。,The maid arranged the knives and forks on the table.
 e05de4981d,なる,なる,naru,to become,N5,v5r; vi,1375610,成る,ちまたではインターネットなるものがはやっています。,People are talking about this Internet phenomenon.
 558866ef86,何,なん,nan,what,N5,pn,1577100,,学校の前に何本か木が見えます。,You see some trees in front of the school.
-34108268e1,二,に,ni,two,N5,num,1461140,,このホールには人が二千人入れる。,Two thousand people fit into this hall.
+34108268e1,二,に,ni,two,N5,num,1461140,,三に二を足すと五になる。,"Add two to three, and you get five."
 c17f97fafc,賑やか,にぎやか,nigiyaka,bustling; busy,N5,adj-na,1463480,,この通りは賑やかだ。,This street is lively.
 efac1fc502,肉,にく,niku,meat,N5,n,1463520,,肉にはウジがわいていた。,The meat was crawling with maggots.
 436f1c3c65,西,にし,nishi,west,N5,n,1380840,,列車は西へ走っていた。,The train was hurrying west.
@@ -470,26 +470,26 @@ d8c3a3f0d0,日曜日,にちようび,nichiyoubi,Sunday,N5,n; adv,1464900,,ちょ
 b824bec2c5,ニュース,ニュース,nyuusu,news,N5,n,1091500,,そのニュースはラジオで聞いたよ。,I heard the news on the radio.
 9ef6c9d703,庭,にわ,niwa,garden,N5,n,1436130,,その庭にはバラがまったくなかった。,There weren't any roses in the garden.
 3af80b5b2a,脱ぐ,ぬぐ,nugu,to take off clothes,N5,v5g; vt,1416400,,ここで靴を脱がなければなりませんか。,Do I have to take off my shoes here?
-2f01adebd7,温い,ぬるい,nurui,luke warm,N5,adj-i,1183300,,このコーヒーはぬるいです。,This coffee is not hot enough.
+2f01adebd7,温い,ぬるい,nurui,lukewarm; tepid,N5,adj-i,1183300,,このコーヒーはぬるいです。,This coffee is not hot enough.
 18046e46a1,ネクタイ,ネクタイ,nekutai,tie; necktie,N5,n,1092820,,このネクタイはいくらですか。,How much is this tie?
 cbbfc8cad6,猫,ねこ,neko,cat,N5,n,1467640,,猫はにゃーにゃーいいつづけた。,The cat continued to mew.
-0c6e923ef9,寝る,ねる,neru,to go to bed; to sleep,N5,v1; vi,1360010,,本を読んでるうちに寝てしまった。,"While I was reading, I fell asleep."
+0c6e923ef9,寝る,ねる,neru,to go to bed; to sleep,N5,v1; vi,1360010,,弟はまだ寝ている。,My brother is still sleeping.
 278c1e0e04,ノート,ノート,nooto,notebook; exercise book,N5,n,1093450,,これらの語をノートに書きなさい。,Write these words in your notebook.
-7817fc9d64,登る,のぼる,noboru,to climb,N5,v5r; vi,1352570,,木は高ければ高いほど登りにくい。,"The taller a tree is, the harder it is to climb."
+7817fc9d64,登る,のぼる,noboru,to climb,N5,v5r; vi,1352570,,これはその川をのぼってきたサケです。,This is a salmon that came up the river.
 5e8fc8669c,飲み物,のみもの,nomimono,a drink,N5,n,1600430,,何か飲み物をいただけますか。,May I have something to drink?
-e0bcec9bd9,飲む,のむ,nomu,to drink,N5,v5m; vt,1169870,,コーラはみんな飲んでしまったの。,Has all the coke been drunk?
-822c5e11a6,乗る,のる,noru,to get on; to ride,N5,v5r; vi,1355120,,ほら、あなたの乗る電車が来たわ。,"Look, here comes your train."
+e0bcec9bd9,飲む,のむ,nomu,to drink,N5,v5m; vt,1169870,,水が飲みたい。,I want to drink some water.
+822c5e11a6,乗る,のる,noru,to get on; to ride,N5,v5r; vi,1355120,,その手には乗らない。,None of your tricks.
 390ac6443d,歯,は,ha,tooth,N5,n,1313000,,その赤ちゃんは歯が生えはじめている。,The baby is cutting his teeth.
 28111455cd,パーティー,パーティー,paatii,party,N5,n,1100760,,パーティーはたのしかったですか。,Did you enjoy yourself at the party?
 542f39c93d,はい,はい,hai,yes,N5,int,1010080,,「もしもし、ブラウンさんですか」「はい、そうです」,"""Hello, is this Mrs. Brown?"" ""Yes, this is Mrs. Brown."""
 5cc1dad1e8,灰皿,はいざら,haizara,ashtray,N5,n,1201940,,灰皿を下さい。,I need an ashtray.
-c428d02d43,入る,はいる,hairu,to enter; to contain,N5,v5r; vi,1465590,,校長が先生の後ろから入ってきた。,The principal came in after the teacher.
+c428d02d43,入る,はいる,hairu,to enter; to contain,N5,v5r; vi,1465590,,コーヒー入ったわよ。,The coffee's ready.
 645e1e3b4d,葉書,はがき,hagaki,postcard,N5,n,1546590,,この店に葉書がたくさんある。,There are many postcards in this store.
 4729cc56f4,はく,はく,haku,to wear; to put on trousers,N5,v5k; vt,1607260,履く,この靴はきつすぎてはけない。,These shoes are too tight to get into.
 658b912df8,箱,はこ,hako,box,N5,n,1585650,,その箱はほとんどいっぱいでした。,The box was almost full.
 7ce7f7d305,はし,はし,hashi,chopsticks,N5,n,1476410,箸,パーカーさんは箸で食べてみました。,Mr Parker tried eating with chopsticks.
 8f663254b0,橋,はし,hashi,bridge,N5,n,1237410,,その橋はどれくらいの長さですか。,How long is the bridge?
-8fea1e3f3c,始まる,はじまる,hajimaru,to begin,N5,v5r; vi,1307500,,今コンサートが始まろうとしている。,The concert is beginning now.
+8fea1e3f3c,始まる,はじまる,hajimaru,to begin,N5,v5r; vi,1307500,,また始まった。,There you go again.
 e5b36d7b24,初め,はじめ,hajime,beginning,N5,n; adv,1342540,,旅行の初めの二日間は雨降りだった。,The first two days of my trip were rainy.
 3f18999e09,初めて,はじめて,hajimete,for the first time,N5,adv; adj-no,1342550,,初めてドリアンを食べました。,I ate durian for the first time.
 a2c1e54c17,はじめまして,はじめまして,hajimemashite,How do you do?; I am glad to meet you,N5,exp,1625780,始めまして,初めましてケン。,"Nice to meet you, Ken."
@@ -500,23 +500,23 @@ c65a346458,二十歳,はたち,hatachi,20 years old; 20th year,N5,n,1600790,二�
 9ea671262d,働く,はたらく,hataraku,to work,N5,v5k; vi,1451150,,スイッチは時間通りに働かなかった。,The switch didn't work on time.
 6eeff514e0,八,はち,hachi,eight,N5,num,1583090,,そのハイキングは八時間もかかるでしょう。,The hike will take no less than eight hours.
 153de06669,二十日,はつか,hatsuka,twenty days; twentieth,N5,n,1600850,,私は二十日までに帰るつもりです。,I expect to be back by the 20th.
-6485c3c2a7,花,はな,hana,flower,N5,n,1194500,,テーブルの上に花が一本あります。,There is a flower on the table.
+6485c3c2a7,花,はな,hana,flower,N5,n,1194500,,お花を習っています。,I take lessons in flower arrangement.
 8b5843f7fb,鼻,はな,hana,nose,N5,n,1486720,,鼻が出ているよ。かみなさい。,Your nose is running. Blow it.
 1ed0362cc3,話,はなし,hanashi,talk; story,N5,n,1600900,,話を聞かせてくれ。,I want a full report though.
 9d5bde24ec,話す,はなす,hanasu,to speak,N5,v5s; vt,1562350,,英語はカナダで話されている。,English is spoken in Canada.
 4db42e0181,早い,はやい,hayai,early,N5,adj-i,1404975,,時のたつのは早いものだ。,Time flies.
 406d15f6e9,速い,はやい,hayai,quick,N5,adj-i,1404975,,ショットはとても速いものもある。,Some people have very fast serves.
 f16244c585,春,はる,haru,spring,N5,n; adv,1341000,,カッコウは春にここにやってくる。,Cuckoos visit here in spring.
-f47c4aee42,貼る,はる,haru,to stick,N5,v5r; vt,1427900,,その写真はアルバムに貼ったほうがよい。,You should stick those pictures in your album.
+f47c4aee42,貼る,はる,haru,to stick,N5,v5r; vt,1427900,,トムがブログに私のサイトへのリンクを貼ってくれた。,Tom linked to my website from his blog.
 9edf8548bb,晴れ,はれ,hare,clear weather,N5,n; adj-no,1376460,,ロンドンの天気は晴れです。,The weather is fine in London.
 3be88666ba,晴れる,はれる,hareru,to be sunny,N5,v1; vi,1376470,,あした晴れてくれるといいなあ。,I hope the weather will clear up tomorrow.
-9cd7c780c3,半,はん,han,half,N5,n-pref; n,1478750,,半時間したら彼はここに来るでしょう。,He will be here in half an hour.
-532c73de5d,晩,ばん,ban,evening,N5,n; adv,1482110,,晩までにはおそらく雨になるだろう。,It may well rain before tonight.
+9cd7c780c3,半,はん,han,half,N5,n-pref; n,1478750,,海まではわずか半マイルだ。,It is no more than half a mile to the sea.
+532c73de5d,晩,ばん,ban,evening,N5,n; adv,1482110,,１晩とめていただけますか。,Could you please put me up for the night?
 098e9e7e67,パン,パン,pan,bread,N5,n,1103090,,,
 ee3206bb3f,ハンカチ,ハンカチ,hankachi,handkerchief,N5,n,1096420,,このハンカチはいくらですか。,How much is this handkerchief?
 67775e3b25,番号,ばんごう,bangou,number,N5,n,1482290,,番号をまちがえじゃありませんか。,I'm afraid you have got the wrong number.
 246b5ae84d,晩御飯,ばんごはん,bangohan,evening meal,N5,n,1601340,,晩ご飯ですよ、お父さん。,"Dinner is ready, Father."
-a1cda8cb11,半分,はんぶん,hanbun,half minute,N5,adv; n,1479890,,ケーキのどちらの半分でもとりなさい。,You may take either half of the cake.
+a1cda8cb11,半分,はんぶん,hanbun,half,N5,adv; n,1479890,,ケーキのどちらの半分でもとりなさい。,You may take either half of the cake.
 0a38c65004,東,ひがし,higashi,east,N5,n,1447440,,その市はロンドンの東にある。,The city lies east of London.
 5b84039234,引く,ひく,hiku,to pull,N5,v5k; vt,1169250,,カーテンがゆっくり引かれた。,The curtains were drawn slowly.
 23911a0718,弾く,ひく,hiku,to play an instrument with strings; including piano,N5,v5k; vt,1419370,,ギターをひくのはおもしろい。,Playing the guitar is fun.
@@ -533,12 +533,12 @@ d91ee7a9ed,人,ひと,hito,person,N5,n,1580640,,どんな人でもいないよ�
 c551bc3f7c,病気,びょうき,byouki,illness,N5,n,1490230,,ボブはいったい病気なのだろうか。,Can Bob be sick?
 5d7a8d133b,昼,ひる,hiru,noon; daytime,N5,n,1426250,,昼はホットドッグを食べたんだ。,I ate a hot dog for lunch.
 0b492c3209,昼御飯,ひるごはん,hirugohan,midday meal,N5,n,1602340,,昼ご飯を食べに外に出ませんか。,How about going out for lunch?
-230d5c7343,広い,ひろい,hiroi,spacious; wide,N5,adj-i,1278410,,この通りは広いが、あまり長くない。,This avenue is wide but not very long.
+230d5c7343,広い,ひろい,hiroi,spacious; wide,N5,adj-i,1278410,,トムって心が広いと思う。,I think Tom is open-minded.
 ef9babb012,フィルム,フィルム,firumu,roll of film,N5,n,1109380,,カラーフィルムを一本ください。,I want a roll of color film for prints.
 d156402900,封筒,ふうとう,fuutou,envelope,N5,n,1499690,,だれがこの封筒を破って開けたのか。,Who has torn the envelope open?
-55c1439239,プール,プール,puuru,swimming pool,N5,n,1115150,,サウナとプールがあります。,There's a sauna and a pool.
+55c1439239,プール,プール,puuru,swimming pool,N5,n,1115150,,ここのプールは、６レーンあります。,This swimming pool has six lanes.
 71e2aefb9d,フォーク,フォーク,fooku,fork,N5,n,1110110,,,
-15f4136421,吹く,ふく,fuku,to blow,N5,v5k; vi,1370760,,あの日は強い風が吹いていました。,There was a strong wind that day.
+15f4136421,吹く,ふく,fuku,to blow,N5,v5k; vi,1370760,,少女がフルートを吹いている。,A girl is playing the flute.
 68571540e1,服,ふく,fuku,clothes,N5,n; n-suf,1500940,,この服はわたしにはもったいない。,This suit is too good for me.
 0c1dbd4838,二つ,ふたつ,futatsu,two,N5,num,1461160,,二つのうちでどちらが高いですか。,Which is the more expensive of the two?
 c518fb9116,豚肉,ぶたにく,butaniku,pork,N5,n,1457440,,この豚肉は１キロいくらですか。,How much is this pork a kilo?
@@ -555,36 +555,36 @@ f8fc73bd75,ページ,ページ,peeji,page,N5,n; ctr,1120410,,もう３ページ�
 91cf4ea2fd,ベッド,ベッド,beddo,bed,N5,n,1119650,,どんなベッドでもないよりはよい。,Any bed is better than no bed.
 db38ebd955,ペット,ペット,petto,pet,N5,n,1120990,,あなたはペットの世話ができない。,You can't care for pets.
 e78074927c,部屋,へや,heya,room,N5,n,1499320,,マユコは部屋に入った。,Mayuko entered the room.
-71c372d7b2,辺,へん,hen,area,N5,n,1512070,,この辺にホテルはありますか。,Is there a hotel around here?
+71c372d7b2,辺,へん,hen,area,N5,n,1512070,,この辺では水が不足しています。,Water is scarce in this area.
 dd1183b005,ペン,ペン,pen,pen,N5,n,1121380,ぺん,リンゴと本の間にペンがあります。,There is a pen between the apple and the book.
-65783b95dd,勉強,べんきょう,benkyou,to study,N5,n; vs; vt,1512670,,あなたは何時間勉強していますか。,How many hours have you been studying?
+65783b95dd,勉強,べんきょう,benkyou,study,N5,n; vs; vt,1512670,,いいこと聞いたわ。それって勉強になったわ。,I learned a lot from what I heard.
 84887dde48,便利,べんり,benri,useful; convenient,N5,adj-na,1512610,,電話は便利なものである。,The telephone is a convenience.
 cfc75623ae,帽子,ぼうし,boushi,hat,N5,n,1519170,,この帽子は１０００円なら安い。,This hat is cheap at 1000 yen.
 785a997045,ボールペン,ボールペン,boorupen,ball-point pen,N5,n,1123590,,ボールペンのインクがなくなった。,My ballpoint pen just ran out of ink.
 f71c69492e,ほか,ほか,hoka,other; the rest,N5,n; adj-no,1203260,外,ほかの女の子たちはどこにいるの。,Where are the other girls?
 ab9f2792c4,ポケット,ポケット,poketto,pocket,N5,n,1124970,,ポケットに何を持っていますか。,What do you have in your pocket?
-418493d941,欲しい,ほしい,hoshii,want,N5,adj-i; aux-adj,1547330,,友人はマイカーを欲しがっている。,My friend wants a car of his own.
-2dbe65ee1d,ポスト,ポスト,posuto,post,N5,n,1125150,,ポストはどこにありますか。,Where is the mailbox?
+418493d941,欲しい,ほしい,hoshii,want,N5,adj-i; aux-adj,1547330,,水が欲しい。,I want some water.
+2dbe65ee1d,ポスト,ポスト,posuto,postbox; mailbox,N5,n,1125150,,ボールはポストに当たった。,The ball hit the post.
 785adc4f9d,細い,ほそい,hosoi,thin,N5,adj-i,1295510,,彼は太っているくせに声は細い。,His voice is thin even though he is fat.
 04ab635f4b,ボタン,ボタン,botan,button,N5,n,1123880,,レーンコートのボタンがとれた。,A button has come off my raincoat.
 23ec5a0b3d,ホテル,ホテル,hoteru,hotel,N5,n,1122650,,あなたはこのホテルのお客ですか。,Are you staying at this hotel?
-0e8f798dbf,本,ほん,hon,book,N5,n,1522150,,ウイスキーを１本持っています。,I have a bottle of whiskey.
+0e8f798dbf,本,ほん,hon,book,N5,n,1522150,,電話を一本かけなくてはいけない。,I have to make a phone call.
 3839786bac,本棚,ほんだな,hondana,bookshelves,N5,n,1522980,,私は本棚の本をすべて読んだわけではない。,I haven't read all the books on the shelves.
-849baaf2c3,ほんとう,ほんとう,hontou,truth,N5,n; adj-no; adj-na,1523060,本当,本当のマンションではありません。,It isn't a real apartment.
+849baaf2c3,ほんとう,ほんとう,hontou,truth,N5,n; adj-no; adj-na,1523060,本当,ほんと彼にはうんざりだわ！,He really turns me off.
 a59ba12bc5,毎朝,まいあさ,maiasa,every morning,N5,n; adv,1524700,,毎朝ジョギングすることにした。,I've decided to jog every morning.
-771fbe6b4d,毎月,まいげつ,maigetsu,every month,N5,adv; n,1584350,,毎月のガス代はいくらですか。,How much is your monthly gas bill?
 fd1c93832f,毎週,まいしゅう,maishuu,every week,N5,n; adv,1524690,,父は毎週日曜日にゴルフをします。,My father plays golf every Sunday.
+771fbe6b4d,毎月,まいつき,maitsuki,every month,N5,adv; n,1584350,,毎月のガス代はいくらですか。,How much is your monthly gas bill?
+83700909d4,毎年,まいとし,maitoshi,every year,N5,adv; n,1584360,,その会は毎年開かれる。,The meeting is held annually.
 039a696225,毎日,まいにち,mainichi,every day,N5,n; adv,1524720,,毎日うっとうしくていやですね。,Don't you just hate this weather?
-83700909d4,毎年,まいねん,mainen,every year,N5,adv; n,1584360,,毎年ここに来なきゃ。,I'll have to come here every year.
 2584943533,毎晩,まいばん,maiban,every night,N5,n; adv,1524730,,私は毎晩家にいます。,I am at home every evening.
-319e218950,前,まえ,mae,before,N5,n,1392580,,外へ出る前に靴を磨きなさい。,Shine your shoes before going out.
-ae3e0a705f,曲る,まがる,magaru,to turn; to bend,N5,v5r; vi,1239730,曲がる,２ブロック先まで歩き、左へ曲がりなさい。,"Walk two blocks, and turn left."
-b19034ded1,まずい,まずい,mazui,unpleasant,N5,adj-i,1495000,不味い,あ！まずい！ガソリンが切れてきた。,"Oh, no! We're running out of gas."
+319e218950,前,まえ,mae,before,N5,n,1392580,,試験の前、トムがピリピリしてたんだ。,Tom was nervous before the exam.
+ae3e0a705f,曲がる,まがる,magaru,to turn; to bend,N5,v5r; vi,1239730,曲る,ネクタイが曲がってるよ。,Your tie is crooked.
+b19034ded1,まずい,まずい,mazui,bad-tasting; unpalatable; (of a situation) unfavorable; risky,N5,adj-i,1495000,不味い,そのミルクはまずかった。,The milk tasted bad.
 162e00c6ef,また,また,mata,again; and,N5,adv,1524930,又,ジムもまたパーティーに来ます。,"Jim is coming to the party, too."
-6a7163f5f7,まだ,まだ,mada,yet; still,N5,adv,1527110,未だ,なすべきことがまだたくさんある。,There still remains much to be done.
+6a7163f5f7,まだ,まだ,mada,yet; still,N5,adv,1527110,未だ,日の出はまだです。,The sun has not risen yet.
 4d76d06d84,町,まち,machi,town; city,N5,n,1603990,,その町はロンドンのすぐ北にある。,The town lies just above London.
-6a39701228,待つ,まつ,matsu,to wait,N5,v5t; vt; vi,1410590,,ちょっと待っていてもらえますか。,Would you mind waiting a few minutes?
-ede9ab2f7f,まっすぐ,まっすぐ,massugu,straight ahead; direct,N5,adj-na; adv; n,1580600,真っ直ぐ,サイドミラーがまっすぐになっていない。,My side mirror is out of alignment.
+6a39701228,待つ,まつ,matsu,to wait,N5,v5t; vt; vi,1410590,,バスを待っています。,I'm waiting for the bus.
+ede9ab2f7f,まっすぐ,まっすぐ,massugu,straight ahead; direct,N5,adj-na; adv; n,1580600,真っ直ぐ,この道をまっすぐ行きなさい。,Go straight along this street.
 27f9d40392,マッチ,マッチ,matchi,match,N5,n,1128430,,マッチありますか。,Do you have a match?
 7734194821,窓,まど,mado,window,N5,n,1401400,,窓を開けっぱなしにしておいたの？,Did you leave the window open?
 ab36109960,丸い,まるい,marui,round; circular,N5,adj-i,1604230,,ボールは丸い。,Balls are round.
@@ -595,7 +595,7 @@ f1046f3190,右,みぎ,migi,right side,N5,n; adj-no,1171010,,アラビア語は�
 8568eded6e,短い,みじかい,mijikai,short,N5,adj-i,1418620,,日がだんだん短くなっている。,The days are becoming shorter.
 69a792520f,水,みず,mizu,water,N5,n,1371260,,ひざに水がたまっているようです。,I'm afraid I have water in my knee joint.
 0c8a588e53,店,みせ,mise,shop,N5,n,1582120,,店はたたまれ、それっきりだった。,The store closed down for good.
-db35a99e28,見せる,みせる,miseru,to show,N5,v1; vt,1259210,,パスポートを見せてくれませんか。,"Will you show me your passport, please?"
+db35a99e28,見せる,みせる,miseru,to show,N5,v1; vt,1259210,,学生たちは先生にしかめつらをして見せた。,The students grimaced at the teacher.
 dc29195f18,道,みち,michi,street,N5,n,1454080,,二本の道はそこでクロスしている。,The two roads cross there.
 1713d0bbe8,三日,みっか,mikka,three days; third day of the month,N5,n,1301330,,１０月３日です。,It's the third of October.
 b36b221d33,三つ,みっつ,mittsu,three,N5,num,1299740,,コーヒー三つおねがいします。,"Three coffees, please."
@@ -607,29 +607,29 @@ e8cdf8b85a,耳,みみ,mimi,ear,N5,n,1317170,,なぜ、あなたの耳はそん�
 2676514561,みんな,みんな,minna,everyone,N5,n; pn; adv,1202150,皆,女の子はほとんどみんなやさしい。,Almost all girls are kind.
 bf44ddad08,六日,むいか,muika,six days; sixth day of the month,N5,n,1561470,,４月５日か６日に会っていただけませんか。,Would it be possible to set up a meeting with us on April 5 or 6?
 8e862f05f0,向こう,むこう,mukou,over there,N5,n,1277140,,その男の子は向こうにいます。,The boy is over there.
-0a3894175f,難しい,むずかしい,muzukashii,difficult,N5,adj-i,1460850,,外国人が日本語を学ぶのは難しい。,It is difficult for a foreigner to study Japanese.
-7ecc2c4bfc,六つ,むっつ,muttsu,six,N5,num,1585315,,彼は６行のうちに６つまちがいをした。,He made six mistakes in as many lines.
+0a3894175f,難しい,むずかしい,muzukashii,difficult,N5,adj-i,1460850,,外国語を学ぶのは難しい。,It's difficult to learn a foreign language.
+7ecc2c4bfc,六つ,むっつ,muttsu,six,N5,num,1585315,,この家には部屋が６つあります。,This house has six rooms.
 5028971b39,村,むら,mura,village,N5,n,1406820,,町は村よりも大きい。,Towns are larger than villages.
 ae534d4ca8,目,め,me,eye,N5,n,1604890,,彼女はきれいな目をしている。,She has beautiful eyes.
 eb5450490b,メートル,メートル,meetoru,metre,N5,n,1132570,,前の人から1メートル離れて並んでください。,"Form a line, keeping one meter away from the person in front of you."
 72eb77e07a,眼鏡,めがね,megane,glasses,N5,n,1577670,,私はメガネがなくては読めない。,I cannot read without glasses.
 c5b7ad76fd,もう,もう,mou,already,N5,adv,1012480,,もう～、なにやってんだよ。,"Jeez, what're you up to?"
-3ae16ad93a,もう一度,もういちど,mouichido,again,N5,exp; adv,2005860,,もう一度ゆっくりお話しください。,Could you please repeat it slowly?
+3ae16ad93a,もう一度,もういちど,mouichido,again,N5,exp; adv,2005860,,もう一度そこへ行きたい。,I want to go there once more.
 d10bb92f3e,木曜日,もくようび,mokuyoubi,Thursday,N5,n; adv,1534890,,やあ、フレッド。木曜日にバドミントンはどう。,"Hi, Fred, how about badminton on Thursday?"
-16fda19d79,持つ,もつ,motsu,to hold,N5,v5t; vt,1315720,,コートを持ちましょうか。,Shall I carry your coat?
+16fda19d79,持つ,もつ,motsu,to hold,N5,v5t; vt,1315720,,今日は私が持ちますよ。,Today is my treat.
 a8f5f4c59e,もっと,もっと,motto,more,N5,adv,1012620,,父がもっと長生きしていたらなあ。,I wish my father had lived longer.
 782272bfda,物,もの,mono,thing,N5,n,1502390,,どちらのかばんがあなたの物ですか。,Which bag is yours?
 5b92758003,門,もん,mon,gate,N5,n,1584800,,ジョンは門のところまで出てきた。,John moved forward to the gate.
-4f0f6b6ae7,問題,もんだい,mondai,problem,N5,n,1536010,,問題はお金がないということです。,The trouble is that we have no money.
+4f0f6b6ae7,問題,もんだい,mondai,problem,N5,n,1536010,,問題は彼にそれができるかどうかだ。,The question is whether he can do it or not.
 8d29f60b23,八百屋,やおや,yaoya,greengrocer,N5,n,1476960,,その八百屋は客にとても親切だ。,The greengrocer is very kind to his customers.
 936289666e,野菜,やさい,yasai,vegetable,N5,n,1537370,,その店は野菜を売っている。,The store deals in vegetables.
-ead1ae2736,易しい,やさしい,yasashii,easy; simple,N5,adj-i,1157000,,もっと易しい事を聞いて下さい。,Ask me something easier.
+ead1ae2736,易しい,やさしい,yasashii,easy; simple,N5,adj-i,1157000,,易しい英語で言ってください。,Could you say that in plain English?
 33b86212ca,安い,やすい,yasui,cheap,N5,adj-i,1153670,,もっと安いものを見せてください。,"Show me a cheaper one, please."
 d4a1d27d3b,休み,やすみ,yasumi,rest; holiday,N5,n,1227500,,学校はクリスマスで休みになった。,School has closed for the Christmas holidays.
 3e3efcb45f,休む,やすむ,yasumu,to rest,N5,v5m; vi,1227560,,父はまだ休んでいる。,Father is still in bed.
-62c4216674,八つ,やっつ,yattsu,eight,N5,num,1583095,,そこに八つの小石があった。,There were eight pebbles there.
+62c4216674,八つ,やっつ,yattsu,eight,N5,num,1583095,,八つの時にエクアドルに行ったよ。,I went to Ecuador when I was eight years old.
 e8a5cbdf0a,山,やま,yama,mountain,N5,n; ctr,1302680,,その山はどれくらいの高さですか。,How high is the mountain?
-f81d503d6f,やる,やる,yaru,to do,N5,v5r; vt,1012980,遣る,５ドルをやる。,Here's $5.
+f81d503d6f,やる,やる,yaru,to do,N5,v5r; vt,1012980,遣る,バレーボールをよくやります。,I play volleyball a lot.
 285b008622,夕方,ゆうがた,yuugata,evening,N5,n; adv,1542790,,ひょっとすると夕方前に雨になるかもしれない。,It might rain before evening.
 ae2b9f6d7e,夕飯,ゆうはん,yuuhan,dinner,N5,n,1584910,,夕飯はもう食べましたか。,Have you had dinner?
 8b86921749,郵便局,ゆうびんきょく,yuubinkyoku,post office,N5,n,1542430,,あの～郵便局はどちらでしょうか。,"Uh..., where's the post office?"
@@ -639,15 +639,15 @@ ae2b9f6d7e,夕飯,ゆうはん,yuuhan,dinner,N5,n,1584910,,夕飯はもう食べ
 d980cb1531,ゆっくりと,ゆっくりと,yukkurito,slowly,N5,adv; adv-to; vs,1013050,,おじいさんはとてもゆっくりと話す。,Grandfather speaks very slowly.
 4f8e83945d,八日,ようか,youka,eight days; eighth day of the month,N5,n,1476920,,学校は４月８日から始まります。,School begins on April 8.
 1907b6fc38,洋服,ようふく,youfuku,western-style clothes,N5,n,1546020,,お前に新しい洋服を作ってあげよう。,I will make a new suit for you.
-19db29fbbb,よく,よく,yoku,often; well,N5,adv,1605870,,ジャック、よく来てくれたね。,"You are welcome, Jack!"
+19db29fbbb,よく,よく,yoku,often; well,N5,adv,1605870,,よく聞きなさい。,Listen carefully.
 4cb7c969c4,横,よこ,yoko,beside; side; width,N5,n,1180570,,母親は赤ん坊をベッドに横にした。,The mother laid her baby on the bed.
-222ae96df7,四日,よっか,yokka,four days; fouth day of the month,N5,n,1307320,,長くても４日しか待てませんよ。,I can wait four days at the longest.
-1000ee441a,四つ,よっつ,yottsu,four,N5,num,1307040,,その紙を四つ折りにしなさい。,Fold the paper in four.
-76f05a0739,呼ぶ,よぶ,yobu,to call out; to invite,N5,v5b; vt,1266440,,あなたをケパと呼ぶことにします。,You will be called Cephas.
-eb7e675902,読む,よむ,yomu,to read,N5,v5m; vt,1456360,,本を読む時間がほとんどないんだ。,I have little time to read.
+222ae96df7,四日,よっか,yokka,four days; fourth day of the month,N5,n,1307320,,長くても４日しか待てませんよ。,I can wait four days at the longest.
+1000ee441a,四つ,よっつ,yottsu,four,N5,num,1307040,,午前中に四つ授業があります。,We have four classes in the morning.
+76f05a0739,呼ぶ,よぶ,yobu,to call out; to invite,N5,v5b; vt,1266440,,午前中にタクシーを呼んで下さい。,"Call a taxi in the morning, please."
+eb7e675902,読む,よむ,yomu,to read,N5,v5m; vt,1456360,,√2は「ルート2」と読む。,"√2 is read as ""root two""."
 6c214111ea,より,より,yori,than; (used for comparison),N5,prt,1013190,,もうこれよりほかに手はない。,There's no other way than this now.
-1a0aec6793,夜,よる,yoru,evening; night,N5,n; adv,1536350,,あなたは夜よく寝れませんか。,Don't you sleep well at night?
-83da293775,弱い,よわい,yowai,weak,N5,adj-i,1324520,,それを言われると弱いなあ。,That sure puts me on the spot.
+1a0aec6793,夜,よる,yoru,evening; night,N5,n; adv,1536350,,夜はあっさりしたもので済ます。,I tend to eat a light dinner.
+83da293775,弱い,よわい,yowai,weak,N5,adj-i,1324520,,そのひもはとても弱い。,The string is very weak.
 61fd50f12e,来月,らいげつ,raigetsu,next month,N5,n; adv,1547900,,来月タクシー料金があがります。,Taxi fares will go up next month.
 7a4ef637be,来週,らいしゅう,raishuu,next week,N5,n; adv,1548010,,来週ヨーロッパへ行くつもりなんです。,I'm going to Europe next week.
 c68f2caa2f,来年,らいねん,rainen,next year,N5,n; adv,1548220,,あなたは来年この本を読むことが出来るでしょう。,You will be able to read this book next year.
@@ -658,18 +658,18 @@ dc7d39c7af,留学生,りゅうがくせい,ryuugakusei,overseas student,N5,n,155
 0139a208fe,両親,りょうしん,ryoushin,both parents,N5,n,1602710,,両親は二人ともまだ生きています。,Both the parents are still living.
 ee85169acd,料理,りょうり,ryouri,cuisine,N5,n; vs; vt,1554310,,これらのりんごは料理用にもってこいだ。,These apples are good cookers.
 2ba96bef9a,旅行,りょこう,ryokou,travel,N5,n; vs; vi,1553170,,いつ旅行においでになりますか。,When will you go on a journey?
-92b3bb727e,零,れい,rei,zero,N5,n,1557630,,,
+92b3bb727e,零,れい,rei,zero,N5,n,1557630,,昨晩は零度以下に下がった。,The temperature fell below zero last night.
 f7a15687a1,冷蔵庫,れいぞうこ,reizouko,refrigerator,N5,n,1557110,,冷蔵庫の中にバターが２ポンドある。,There are two pounds of butter in the icebox.
 0455201fe6,レコード,レコード,rekoodo,record,N5,n,1144940,,ステレオにレコードをかけてください。,Put a record on the stereo.
 31893e4378,レストラン,レストラン,resutoran,restaurant,N5,n,1145310,,あのレストランはサービスがよい。,They give good service at that restaurant.
-d23f06249a,練習,れんしゅう,renshuu,to practice,N5,n; vs; vt,1559160,,あなたはいつピアノの練習をしますか。,When do you practice the piano?
-5fc0f979e6,廊下,ろうか,rouka,corridor,N5,n,1560670,,廊下の突き当たりで火事が起きました。,There's a fire down the hall.
+d23f06249a,練習,れんしゅう,renshuu,practice,N5,n; vs; vt,1559160,,あなたはいつピアノの練習をしますか。,When do you practice the piano?
+5fc0f979e6,廊下,ろうか,rouka,corridor,N5,n,1560670,,彼は廊下をドタバタ走った。,He ran noisily through the passage.
 f9ccc7bfdf,六,ろく,roku,six,N5,num,1585310,,私は毎朝六時に起きます。,I get up at six every morning.
 38249a2dd2,ワイシャツ,ワイシャツ,waishatsu,business shirt,N5,n,1148640,,ワイシャツにボタンをつけて。,Would you sew a button on my shirt?
-640761cb8b,若い,わかい,wakai,young,N5,adj-i,1324300,,「彼女は若いですか」「はい」,"""Is she young?"" ""Yes, she is."""
-ecee43eb04,分かる,わかる,wakaru,to be understood,N5,v5r; vi,1606560,分る,ボブがいつ来日したか分からない。,I don't know when Bob came to Japan.
+640761cb8b,若い,わかい,wakai,young,N5,adj-i,1324300,,まだまだ若いなぁ。,You're still green.
+ecee43eb04,分かる,わかる,wakaru,to be understood,N5,v5r; vi,1606560,分る,メアリーは中国語がわかります。,Mary understands Chinese.
 0ca0de9dea,忘れる,わすれる,wasureru,to forget,N5,v1; vt,1519210,,電話するのを忘れてごめんなさい。,Please forgive me for forgetting to call you.
-d5c2e69813,私,わたくし,watakushi,(humble) I; myself,N5,pn,2842390,,私は泳げません。,I don't know how to swim.
+d5c2e69813,私,わたし,watashi,I; me,N5,pn,1311110,,母は私に外出しないようにいった。,My mother told me not to go out.
 b1d440d4e1,渡す,わたす,watasu,to hand over,N5,v5s; vt,1444610,,わたしを川のむこうに渡してください。,Please take me across the river.
 78255b9860,渡る,わたる,wataru,to go across,N5,v5r; vi,1444680,,一行はアメリカへ渡った。,The party crossed over to America.
 13b6dbec03,悪い,わるい,warui,bad,N5,adj-i,1151260,,これは悪い話ではないでしょう？,"This isn't an unappealing proposition, is it?"

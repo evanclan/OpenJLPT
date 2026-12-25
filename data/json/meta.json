@@ -8,9 +8,9 @@
       "N5": 674,
       "N4": 630,
       "N3": 1659,
-      "N2": 1778,
+      "N2": 1776,
       "N1": 3070,
-      "total": 7811
+      "total": 7809
     },
     "kanji": {
       "N5": 84,
@@ -29,7 +29,7 @@
       "total": 526
     }
   },
-  "vocab_with_examples": 7245,
+  "vocab_with_examples": 7276,
   "sources": {
     "waller": {
       "url": "https://www.tanos.co.uk/jlpt/",
@@ -37,11 +37,11 @@
       "snapshot": "sources/waller/"
     },
     "jmdict": {
-      "created": "2026-11-01"
+      "created": "2026-12-24"
     },
     "kanjidic2": {
-      "database_version": "2026-305",
-      "created": "2026-11-01"
+      "database_version": "2026-358",
+      "created": "2026-12-24"
     },
     "tatoeba": {
       "url": "https://tatoeba.org",
