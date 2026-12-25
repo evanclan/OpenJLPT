@@ -31,6 +31,9 @@ A big data-quality release: every word is verified against JMdict, grammar grows
   four in five sentences (and all grammar examples), shown on the website, in flashcards and in the Anki decks; `toRubyHtml()` /
   `to_ruby_html()` render it as HTML ruby.
 - 172 jōyō kanji missing from Waller's pre-2010 lists (誰, 頃, even 分), marked `supplementary`.
+- **Full dictionary entries:** each word's `senses` lists every JMdict sense with its own part of
+  speech, usage codes and note; `misc.json` and `miscLabels()` / `misc_labels()` explain the codes.
+  `meanings` stays the short study gloss.
 - `sources/ids.lock.json` freezes every word's ID, so fixes to a spelling or reading never change it.
 
 ### Fixed
@@ -53,6 +56,11 @@ A big data-quality release: every word is verified against JMdict, grammar grows
   ((sl) → (slang)); particle は romanised *wa* (実は → jitsuwa).
 - The monthly data refresh had failed on every run because its token couldn't push.
 - `find_word` / `findKanji` no longer scan the whole dataset on every call.
+- More than 150 wrong or misleading English glosses, many reported by users (#8, #13): せっけん
+  "economy" → "soap", 半分 "half minute" → "half", 統計 "scattering" → "statistics", しかる
+  "a particular" → "to scold". する nouns lead with the noun (準備 "preparation", not only "to prepare").
+- 私 at N5 is read わたし (わたくし is in `other_readings`).
+- Example sentences that take a side in a political dispute or demean people can be excluded (#9).
 
 ### Changed
 - Vocabulary is sorted by reading within each level; grammar keeps teaching order.

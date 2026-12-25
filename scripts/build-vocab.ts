@@ -221,6 +221,7 @@ function build() {
     rematched: [] as string[],
     unrespelled: [] as string[],
     realigned: [] as string[],
+    nouned: [] as string[],
     repaired: 0,
   };
 
@@ -410,6 +411,7 @@ function build() {
   list('switched to the word the gloss describes', log.switched);
   list('moved to the dictionary entry the gloss describes', log.rematched);
   list('kept in kanji to stay distinct from a homophone', log.unrespelled);
+  list('する nouns given their noun meaning', log.nouned);
   list('skipped, no meaning', log.noMeaning);
   if (examples) {
     console.log(`  example coverage: ${withExamples}/${total} words (${Math.round((withExamples / total) * 100)}%)`);
@@ -435,6 +437,7 @@ type Log = {
   rematched: string[];
   unrespelled: string[];
   realigned: string[];
+  nouned: string[];
   repaired: number;
 };
 
@@ -605,6 +608,20 @@ function matchCandidate(
           v.meanings = glosses;
           m = { ...m, sense: 0 };
         }
+      }
+    }
+    // A する noun glossed only as a verb (準備 "to prepare"; the card's reading carried する):
+    // lead with the noun, from the sense the verb glosses describe.
+    if (!fix?.set?.meanings && !v.word.endsWith('する') && v.meanings.length && v.meanings.every((g) => /^(\([^)]*\) )?to /.test(g))) {
+      const nouns = m.entry.senses
+        .map((s, i) => ({ s, i, fit: overlap(ws, stems(s.gloss)) }))
+        .filter((x) => x.s.pos.includes('vs') && x.s.pos.includes('n'))
+        .sort((a, b) => b.fit - a.fit || a.i - b.i)[0];
+      if (nouns) {
+        const lead = nouns.s.gloss.filter((g) => !/^to /.test(g)).slice(0, 2);
+        log.nouned.push(`${tag}: ${lead.join('; ')} + ${v.meanings.join('; ')}`);
+        v.meanings = [...lead, ...v.meanings];
+        m = { ...m, sense: nouns.i };
       }
     }
     if (v.fragment) {
