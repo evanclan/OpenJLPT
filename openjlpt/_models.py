@@ -24,6 +24,18 @@ class Example:
 
 
 @dataclass(frozen=True)
+class Sense:
+    """One dictionary sense of a word, from JMdict."""
+
+    glosses: List[str]
+    pos: List[str] = field(default_factory=list)
+    """Part-of-speech codes (see :func:`openjlpt.pos_labels`)."""
+    misc: List[str] = field(default_factory=list)
+    """Usage codes such as ``uk`` (see :func:`openjlpt.misc_labels`)."""
+    note: Optional[str] = None
+
+
+@dataclass(frozen=True)
 class Vocab:
     """A single JLPT vocabulary entry."""
 
@@ -35,6 +47,7 @@ class Vocab:
     romaji: str
     """Hepburn romanization of ``reading``, without macrons."""
     meanings: List[str]
+    """Short study glosses, most important first; ``senses`` has the full dictionary entry."""
     level: Level
     pos: List[str] = field(default_factory=list)
     """JMdict part-of-speech codes (see :func:`openjlpt.pos_labels`)."""
@@ -42,6 +55,8 @@ class Vocab:
     other_forms: List[str] = field(default_factory=list)
     other_readings: List[str] = field(default_factory=list)
     examples: List[Example] = field(default_factory=list)
+    senses: List[Sense] = field(default_factory=list)
+    """Every JMdict sense for this spelling and reading, in dictionary order."""
 
     def __hash__(self) -> int:  # list fields aren't hashable; the ID identifies the entry
         return hash(("vocab", self.id))

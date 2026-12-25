@@ -137,8 +137,9 @@ export class ExampleIndex {
    * @param kanjiLevels kanji → JLPT level ("N5"…"N1"), used to prefer sentences with easier kanji
    * @param dir directory holding the Tatoeba exports (defaults to .cache/tatoeba)
    * @param lexicon readings of dictionary forms (from JMdict); enables furigana
+   * @param exclude Tatoeba IDs of Japanese sentences never to use
    */
-  constructor(kanjiLevels: Map<string, string> = new Map(), dir = TATOEBA_DIR, lexicon?: Lexicon) {
+  constructor(kanjiLevels: Map<string, string> = new Map(), dir = TATOEBA_DIR, lexicon?: Lexicon, exclude: Set<number> = new Set()) {
     this.lexicon = lexicon;
     for (const [ch, level] of kanjiLevels) this.kanjiRank.set(ch, Number(level.slice(1)));
 
@@ -174,6 +175,7 @@ export class ExampleIndex {
     });
 
     for (const [jpId, engId] of preferred) {
+      if (exclude.has(Number(jpId))) continue;
       const ja = jpn.get(jpId)!;
       const en = eng.get(engId);
       if (!en || ja.length < MIN_LEN || ja.length > MAX_LEN || CRUDE.test(en) || CRUDE_JA.test(ja)) continue;

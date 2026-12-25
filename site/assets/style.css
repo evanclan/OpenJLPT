@@ -168,6 +168,9 @@ h3 { font-size: 17px; margin: 20px 0 8px; }
 .meanings { font-size: 20px; margin: 14px 0; padding-left: 28px; }
 .meanings.single { list-style: none; padding-left: 0; }
 .meanings li { margin: 2px 0; }
+.senses { padding-left: 24px; margin: 8px 0; }
+.senses li { margin: 6px 0; }
+.sense-pos { font-size: 13px; color: var(--muted); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .chip { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
 a.chip:hover { text-decoration: none; color: var(--text); }

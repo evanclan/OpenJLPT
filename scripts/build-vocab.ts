@@ -30,6 +30,7 @@ import {
   loadJmdict,
   overlap,
   readingsFor,
+  sensesFor,
   stems,
   tokens,
   usualSpelling,
@@ -50,7 +51,17 @@ export interface Vocab {
   jmdict_id?: number;
   other_forms?: string[];
   other_readings?: string[];
+  senses?: Sense[];
   examples?: Example[];
+}
+
+/** One JMdict sense; `meanings` is the short study gloss, `senses` the full dictionary entry. */
+export interface Sense {
+  glosses: string[];
+  pos: string[];
+  /** JMdict usage codes, e.g. uk (usually kana), col (colloquial). Legend: data/json/misc.json. */
+  misc?: string[];
+  note?: string;
 }
 
 interface Correction {
@@ -58,7 +69,8 @@ interface Correction {
   front: string;
   why: string;
   drop?: boolean;
-  set?: Partial<Pick<Vocab, 'word' | 'reading' | 'meanings' | 'other_forms' | 'other_readings' | 'level'>>;
+  /** `jmdict_id` pins the dictionary entry when matching picks a homonym (そう "so", not 〜そう). */
+  set?: Partial<Pick<Vocab, 'word' | 'reading' | 'meanings' | 'other_forms' | 'other_readings' | 'level' | 'jmdict_id'>>;
 }
 
 /** One source card after cleaning and dictionary matching, before de-duplication. */
@@ -115,6 +127,12 @@ function sameWord(kept: { word: string } | undefined, word: string): boolean {
 function loadCorrections(): Map<string, Correction> {
   const list: Correction[] = JSON.parse(readFileSync(join(ROOT, 'sources', 'corrections', 'vocab.json'), 'utf8'));
   return new Map(list.map((c) => [`${c.level}\u0000${c.front}`, c]));
+}
+
+/** Tatoeba sentences reviewers have ruled out (sources/corrections/examples.json). */
+function excludedExamples(): Set<number> {
+  const list: { tatoeba_id: number; why: string }[] = JSON.parse(readFileSync(join(ROOT, 'sources', 'corrections', 'examples.json'), 'utf8'));
+  return new Set(list.map((x) => x.tatoeba_id));
 }
 
 function kanjiLevels(): Map<string, string> {
@@ -186,7 +204,7 @@ function build() {
   const jmIndex = new JmdictIndex(jm.entries);
   console.log(`JMdict: ${jm.entries.length} entries (created ${jm.created ?? 'unknown'})`);
 
-  const examples = tatoebaAvailable() ? new ExampleIndex(kanjiLevels(), undefined, lexicon(jmIndex)) : null;
+  const examples = tatoebaAvailable() ? new ExampleIndex(kanjiLevels(), undefined, lexicon(jmIndex), excludedExamples()) : null;
   if (examples) console.log(`Example pool: ${examples.size} Tatoeba sentence pairs`);
   else console.warn('⚠ Tatoeba cache not found — building vocabulary WITHOUT example sentences. Run `npm run fetch`.');
 
@@ -203,6 +221,7 @@ function build() {
     rematched: [] as string[],
     unrespelled: [] as string[],
     realigned: [] as string[],
+    nouned: [] as string[],
     repaired: 0,
   };
 
@@ -304,6 +323,15 @@ function build() {
     if (otherForms.length) entry.other_forms = otherForms;
     if (otherReadings.length) entry.other_readings = otherReadings;
 
+    if (c.m) {
+      entry.senses = sensesFor(c.m.entry, c.word, c.reading).map((s) => ({
+        glosses: s.gloss,
+        pos: s.pos,
+        ...(s.misc.length ? { misc: s.misc } : {}),
+        ...(s.info ? { note: s.info } : {}),
+      }));
+    }
+
     if (examples) {
       const usuallyKana = isKana(c.word) || !!c.m?.entry.senses[c.m.sense]?.misc.includes('uk');
       const kebs = c.m?.entry.kanji.filter((k) => isRegularForm(c.m!.entry, k.text)).map((k) => k.text) ?? [];
@@ -362,7 +390,10 @@ function build() {
   }
 
   // Legend for the part-of-speech codes actually used, from JMdict's own DTD.
-  const posCodes = [...new Set([...perLevel.values()].flat().flatMap((e) => e.pos ?? []))].sort();
+  const words = [...perLevel.values()].flat();
+  const posCodes = [...new Set(words.flatMap((e) => [...(e.pos ?? []), ...(e.senses ?? []).flatMap((s) => s.pos)]))].sort();
+  const miscCodes = [...new Set(words.flatMap((e) => (e.senses ?? []).flatMap((s) => s.misc ?? [])))].sort();
+  writeJson(join(DATA_DIR, 'json', 'misc.json'), Object.fromEntries(miscCodes.map((c) => [c, jm.entities[c] ?? c])));
   writeJson(join(DATA_DIR, 'json', 'pos.json'), Object.fromEntries(posCodes.map((c) => [c, jm.entities[c] ?? c])));
 
   const list = (title: string, items: string[]) => {
@@ -380,6 +411,7 @@ function build() {
   list('switched to the word the gloss describes', log.switched);
   list('moved to the dictionary entry the gloss describes', log.rematched);
   list('kept in kanji to stay distinct from a homophone', log.unrespelled);
+  list('する nouns given their noun meaning', log.nouned);
   list('skipped, no meaning', log.noMeaning);
   if (examples) {
     console.log(`  example coverage: ${withExamples}/${total} words (${Math.round((withExamples / total) * 100)}%)`);
@@ -405,6 +437,7 @@ type Log = {
   rematched: string[];
   unrespelled: string[];
   realigned: string[];
+  nouned: string[];
   repaired: number;
 };
 
@@ -435,6 +468,17 @@ function cleanCard(front: string, rawReading: string, back: string, fix?: Correc
 const readingElement = (entry: JmEntry, keb: string, reading: string) =>
   readingsFor(entry, keb).find((r) => toHiragana(r.text) === toHiragana(reading));
 
+/** The match for a card whose correction names its JMdict entry. */
+function pinnedMatch(seq: number, v: Cleaned, jmIndex: JmdictIndex): Match {
+  const entry = jmIndex.entry(seq);
+  const keb = entry?.kanji.some((k) => k.text === v.word) ? v.word : undefined;
+  const m = entry && jmIndex.evaluate(entry, keb, v.reading || undefined, tokens(v.meanings));
+  if (!m || (!keb && !m.entry.kana.some((r) => toHiragana(r.text) === toHiragana(v.reading)))) {
+    throw new Error(`Correction for ${v.word} [${v.reading}] pins JMdict ${seq}, which has no such spelling and reading`);
+  }
+  return m;
+}
+
 /** Match a cleaned card to JMdict and apply the dictionary-backed repairs. */
 function matchCandidate(
   v: Cleaned,
@@ -458,7 +502,8 @@ function matchCandidate(
   }
 
   const q = () => ({ word: v.word, reading: v.reading || undefined, otherReadings: v.otherReadings, meanings: v.meanings, otherForms: v.otherForms });
-  let m: Match | undefined = jmIndex.match(q());
+  const pinned = fix?.set?.jmdict_id;
+  let m: Match | undefined = pinned ? pinnedMatch(pinned, v, jmIndex) : jmIndex.match(q());
   if (!m) {
     m = jmIndex.matchByReading(q());
     if (m) {
@@ -536,7 +581,7 @@ function matchCandidate(
     // The card mixed up two words: its gloss shares nothing with the matched entry but
     // fits another entry with the same spelling (人気 にんき "sign of life" is ひとけ;
     // 生物 せいぶつ "raw food" is なまもの). A gloss that merely paraphrases is kept.
-    if (ws.size > 0 && !fix?.set?.meanings && overlap(ws, entryStems(m.entry)) === 0) {
+    if (ws.size > 0 && !pinned && !fix?.set?.meanings && overlap(ws, entryStems(m.entry)) === 0) {
       const others = (m.keb ? jmIndex.entriesWithKanji(m.keb) : jmIndex.entriesWithReading(v.word)).filter((e) => e !== m!.entry);
       const alt = bestFit(others, ws);
       // Same kanji spelling *and* reading: the card simply belongs to that entry (尤も もっとも
@@ -563,6 +608,20 @@ function matchCandidate(
           v.meanings = glosses;
           m = { ...m, sense: 0 };
         }
+      }
+    }
+    // A する noun glossed only as a verb (準備 "to prepare"; the card's reading carried する):
+    // lead with the noun, from the sense the verb glosses describe.
+    if (!fix?.set?.meanings && !v.word.endsWith('する') && v.meanings.length && v.meanings.every((g) => /^(\([^)]*\) )?to /.test(g))) {
+      const nouns = m.entry.senses
+        .map((s, i) => ({ s, i, fit: overlap(ws, stems(s.gloss)) }))
+        .filter((x) => x.s.pos.includes('vs') && x.s.pos.includes('n'))
+        .sort((a, b) => b.fit - a.fit || a.i - b.i)[0];
+      if (nouns) {
+        const lead = nouns.s.gloss.filter((g) => !/^to /.test(g)).slice(0, 2);
+        log.nouned.push(`${tag}: ${lead.join('; ')} + ${v.meanings.join('; ')}`);
+        v.meanings = [...lead, ...v.meanings];
+        m = { ...m, sense: nouns.i };
       }
     }
     if (v.fragment) {

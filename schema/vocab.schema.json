@@ -41,7 +41,7 @@
         "type": "string",
         "minLength": 1
       },
-      "description": "English glosses, most important first."
+      "description": "Short English glosses for study, most important first. The complete dictionary entry is in `senses`."
     },
     "level": {
       "type": "string",
@@ -83,6 +83,51 @@
         "pattern": "^[\\u3041-\\u3096\\u309d\\u309e\\u30a1-\\u30fa\\u30fc\\u30fd\\u30fe]+$"
       },
       "description": "Other accepted readings (e.g. 四 し → よん)."
+    },
+    "senses": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Every JMdict sense that applies to this spelling and reading, in dictionary order (vulgar senses omitted). Present when the word is matched to JMdict.",
+      "items": {
+        "type": "object",
+        "required": [
+          "glosses",
+          "pos"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "glosses": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "pos": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Part-of-speech codes; legend in data/json/pos.json."
+          },
+          "misc": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Usage codes such as uk (usually written in kana) or col (colloquial); legend in data/json/misc.json."
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "description": "JMdict's usage note for the sense."
+          }
+        }
+      }
     },
     "examples": {
       "type": "array",

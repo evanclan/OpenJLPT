@@ -33,6 +33,11 @@ export interface JmSense {
   pos: string[];
   misc: string[];
   gloss: string[];
+  /** Kanji forms / readings this sense is limited to (empty = all). */
+  stagk: string[];
+  stagr: string[];
+  /** Usage note, e.g. "as 〜そうだ". */
+  info?: string;
 }
 
 export interface JmEntry {
@@ -89,6 +94,9 @@ export function parseJmdict(xml: string): Jmdict {
         pos: pos.length ? pos : (senses.at(-1)?.pos ?? []),
         misc: codes(s, 'misc'),
         gloss: all(s, 'gloss').map(decode),
+        stagk: all(s, 'stagk').map(decode),
+        stagr: all(s, 'stagr').map(decode),
+        info: all(s, 's_inf').map(decode).join('; ') || undefined,
       });
     }
     entries.push({ seq: Number(all(e, 'ent_seq')[0]), kanji, kana, senses });
@@ -117,6 +125,21 @@ const nfRank = (pri: string[]) => {
 export function readingsFor(entry: JmEntry, keb?: string): JmKana[] {
   if (!keb) return entry.kana;
   return entry.kana.filter((r) => !r.nokanji && (r.restr.length === 0 || r.restr.includes(keb)));
+}
+
+/** Senses left out of a learners' dataset (unless a word has no others). */
+const CRUDE_MISC = new Set(['vulg', 'X']);
+
+/** An entry's senses that apply to a word as written and read, in dictionary order. */
+export function sensesFor(entry: JmEntry, word: string, reading: string): JmSense[] {
+  const hira = toHiragana(reading);
+  const applies = entry.senses.filter(
+    (s) =>
+      (s.stagr.length === 0 || s.stagr.some((r) => toHiragana(r) === hira)) &&
+      (s.stagk.length === 0 || !hasKanji(word) || s.stagk.includes(word)),
+  );
+  const clean = applies.filter((s) => !s.misc.some((m) => CRUDE_MISC.has(m)));
+  return clean.length ? clean : applies.length ? applies : entry.senses;
 }
 
 const WORD = /[a-z]+/g;
@@ -250,6 +273,12 @@ function derivedForms(word: string): string[] {
 export class JmdictIndex {
   private byKeb = new Map<string, JmEntry[]>();
   private byReb = new Map<string, JmEntry[]>();
+  private bySeq = new Map<number, JmEntry>();
+
+  /** The entry with this sequence number. */
+  entry(seq: number): JmEntry | undefined {
+    return this.bySeq.get(seq);
+  }
 
   /** All entries that list `keb` as a kanji form. */
   entriesWithKanji(keb: string): JmEntry[] {
@@ -268,6 +297,7 @@ export class JmdictIndex {
       else if (list.at(-1) !== e) list.push(e);
     };
     for (const e of entries) {
+      this.bySeq.set(e.seq, e);
       for (const k of e.kanji) add(this.byKeb, k.text, e);
       for (const r of e.kana) add(this.byReb, toHiragana(r.text), e);
     }
