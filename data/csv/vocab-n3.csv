@@ -54,7 +54,7 @@ e9d213fb20,哀れ,あわれ,aware,helpless; pity; sorrow; grief,N3,n,1150110,,�
 52d4f9b548,委員,いいん,iin,committee member,N3,n,1156100,,委員は全員出席している。,The committee are all present.
 85d0866116,いえ,いえ,ie,no,N3,int,1583250,,,
 a812d7a958,意外,いがい,igai,unexpected; surprising,N3,adj-na; adv-to; n,1156410,,その映画は意外と面白かった。,The movie was more interesting than I expected.
-2c62d0aba0,行き,いき,iki,going,N3,n,1578790,,私は歯医者行きを延ばさねばならない。,I must postpone going to the dentist.
+2c62d0aba0,行き,いき,iki,the way there; bound for ...,N3,n,1578790,,私は歯医者行きを延ばさねばならない。,I must postpone going to the dentist.
 5fef88ef1f,息,いき,iki,breath; tone,N3,n,1404320,,おぼれかけた人は息を吹き返した。,The man who nearly drowned began to breathe.
 6e68ac9baf,勢い,いきおい,ikioi,force; vigor; energy; spirit,N3,n,1375040,,勢いに流されているんですよ。,You are carried along with the slide.
 107846b167,生き物,いきもの,ikimono,living thing; animal,N3,n,1378590,,人は意識のある生き物だ。,Man is a conscious being.
@@ -370,7 +370,7 @@ a7b7b6282f,義務,ぎむ,gimu,duty; obligation; responsibility,N3,n,1225900,,こ
 1d840b2954,キャンプ,キャンプ,kyanpu,camp,N3,n; vs; vi,1042200,,彼らは水際でキャンプをした。,They camped at the water's edge.
 db7f32ec4c,球,きゅう,kyuu,globe; sphere; ball,N3,n,1229880,,地球は球の形をしている。,The earth is shaped like a sphere.
 4e69ae617b,級,きゅう,kyuu,class; grade; rank; school class,N3,n; ctr,1919590,,彼は１０年級に在学中だ。,He is in the tenth grade.
-135ed2fc45,旧,きゅう,kyuu,ex-,N3,pref,1230380,,新トンネルは旧トンネルの２倍の長さだ。,The new tunnel is twice as long as the old one.
+135ed2fc45,旧,きゅう,kyuu,old; former; ex-,N3,pref,1230380,,新トンネルは旧トンネルの２倍の長さだ。,The new tunnel is twice as long as the old one.
 f2c4210f2b,休暇,きゅうか,kyuuka,holiday; day off; furlough,N3,n,1227610,,私は休暇で出かけていました。,I was out of town on vacation.
 97e6b17173,休憩,きゅうけい,kyuukei,rest; break; recess; intermission,N3,n; vs; vi,1227720,,休憩してコーヒーを飲もう。,Let's take a break for coffee.
 d183c55e59,急激,きゅうげき,kyuugeki,sudden; precipitous; radical,N3,adj-na,1228680,,その党は急激にのびた。,The party gained ground rapidly.
@@ -547,7 +547,7 @@ d2f232cacf,黒板,こくばん,kokuban,blackboard,N3,n,1288080,,黒板に書き�
 60b9a40caa,克服,こくふく,kokufuku,subjugation; conquest,N3,n; vs; vt,1285790,,彼は多くの困難を克服した。,He has overcome many obstacles.
 1fa000031d,国民,こくみん,kokumin,national; people; citizen,N3,n,1287070,,国民は歓呼して彼を国王に迎えた。,The people acclaimed him King.
 fe42a234e2,穀物,こくもつ,kokumotsu,grain; cereal; corn,N3,n; adj-no,1287280,,彼は穀物を商っている。,He deals in grain.
-8d527d10b8,腰,こし,koshi,hip,N3,n,1288340,,彼は腰を据えて仕事に取り掛かった。,He settled down to his work.
+8d527d10b8,腰,こし,koshi,lower back; waist; hips,N3,n,1288340,,彼は腰を据えて仕事に取り掛かった。,He settled down to his work.
 908ad483d6,個人,こじん,kojin,individual; private person; personal; private,N3,n,1264770,,社会は個人からなりたっている。,Society is composed of individuals.
 1a796e4b69,越す,こす,kosu,to go over (e.g. with audience),N3,v5s; vt,1175300,,彼は年を越すことができなかった。,He could not live out the year.
 9ae2fdd72f,国家,こっか,kokka,state; country; nation,N3,n,1286170,,同じ事が国家についても当てはまる。,The same is true of the nation.
@@ -601,7 +601,7 @@ b66409ed87,桜,さくら,sakura,cherry blossom; cherry tree,N3,n,1593710,,桜も
 7650278af2,酒,さけ,sake,alcohol; sake,N3,n,1329010,,僕は酒も煙草もやらないんだ。,I neither drink nor smoke.
 af53cba50b,叫ぶ,さけぶ,sakebu,to shout; to cry,N3,v5b; vi,1235910,,彼らは出来るだけ大声で叫んだ。,They shouted as loudly as they could.
 5f052e8594,避ける,さける,sakeru,to avoid (physical contact ); to ward off; to avert,N3,v1; vt,1583260,,私は争いを避けようとした。,I tried to avoid conflict.
-9923ca40cb,支える,ささえる,sasaeru,to be blocked; to choke; to be obstructed,N3,v1; vt,1310090,,なんとかそこで支えよ。入市を許すな。,Hold them there! Don't let them into the city!
+9923ca40cb,支える,ささえる,sasaeru,to support; to prop up,N3,v1; vt,1310090,,なんとかそこで支えよ。入市を許すな。,Hold them there! Don't let them into the city!
 30cf0aaae2,指す,さす,sasu,to point; to put up umbrella; to play,N3,v5s; vt,1309670,,＆という記号は、ａｎｄを指す。,The sign '&' stands for 'and'.
 76a8947aac,座席,ざせき,zaseki,seat,N3,n,1291880,,鞄を座席の下に置いてください。,Stick the bag down under the seat.
 5c39a99fa2,誘う,さそう,sasou,to invite; to ask; to tempt; to lure; to induce,N3,v5u; vt,1541900,,私は彼女をデートに誘った。,I asked her for a date.
@@ -634,7 +634,6 @@ f263ebe6ea,詩,し,shi,poem; verse of poetry,N3,n,1929950,,この詩は誰が書
 7da22b4d75,ジェット機,ジェットき,jettoki,jet aeroplane,N3,n,1064250,,ジェット機は東京に着陸した。,The jet landed at Tokyo.
 8b180f444a,直に,じかに,jikani,immediately; readily; directly,N3,adv,1430690,,あなたとじかに会ってじっくり話したいことがあるのです。,"I have something to talk over with you, face to face."
 55b369ffb6,しかも,しかも,shikamo,moreover; furthermore; nevertheless; and yet,N3,conj,1506050,而も,彼は音もなくしかもすばやく動ける。,He can move quietly and quickly.
-9b941bc52f,叱る,しかる,shikaru,to scold,N3,v5r; vt,1319580,,ママに叱られますよ。,You'll catch it from Mummy.
 69417b0273,式,しき,shiki,equation; formula; ceremony,N3,n,1319060,,彼は事故でその式に出席できなかった。,An accident prohibited his attending the ceremony.
 29899828b1,時期,じき,jiki,time; season; period,N3,n; adv,1316040,,１年のこの時期は天候がよく変わる。,The weather changes very often at this time of year.
 0894c700f3,直,じき,jiki,soon; in a moment; before long; shortly,N3,adj-na; adv; n,1581790,,彼女はじきよくなるだろう。,She will get well soon.
@@ -719,7 +718,7 @@ bc3d5a165c,重要,じゅうよう,juuyou,important; momentous; essential; princi
 4886c70b26,首相,しゅしょう,shushou,Prime Minister,N3,n,1329300,,首相の留守中は外務大臣が代理を務める。,The foreign minister will act for the Prime Minister in his absence.
 ad063e9d9a,手段,しゅだん,shudan,means; way; measure,N3,n,1328110,,全ての手段が試みられたわけではない。,Every means has not been tried.
 21f9e28b1c,主張,しゅちょう,shuchou,claim; request; insistence; assertion,N3,n; vs; vt,1325910,,私たちはその重要性を主張した。,We insisted on its importance.
-a12afe6e3d,出身,しゅっしん,shusshin,graduate from; come from,N3,n,1339260,,彼女は神戸大学の出身です。,She graduated from Kobe University.
+a12afe6e3d,出身,しゅっしん,shusshin,place of origin; hometown; graduate of,N3,n,1339260,,彼女は神戸大学の出身です。,She graduated from Kobe University.
 7d156e99e7,出版,しゅっぱん,shuppan,publication,N3,n; vs; vt,1340030,,ついにその本を出版した。,We finally published the book.
 070d8af6f7,首都,しゅと,shuto,capital city,N3,n,1329340,,東京は日本の首都です。,Tokyo is the capital of Japan.
 d312849382,主婦,しゅふ,shufu,housewife; mistress,N3,n,1326160,,主婦は節約に努めるべきである。,A housewife should be economical.
@@ -1235,7 +1234,7 @@ c03a75fe96,熱中,ねっちゅう,netchuu,nuts!; enthusiasm; zeal; mania,N3,n; v
 df15c38d0a,年代,ねんだい,nendai,age; era; period; date,N3,n,1468950,,四十代は危険な年代だと世間では言っている。,They say one's forties are a dangerous time of life.
 3acd232764,年齢,ねんれい,nenrei,age; years,N3,n,1600240,,彼女は私と同じくらいの年齢です。,She is about my age.
 413bbde60b,野,の,no,field,N3,n,1537250,,その男は野を越え山を越えずんずん進んでいきました。,The man proceeded briskly across fields and mountains.
-8ae84a079b,能,のう,nou,being skilled in; nicely; properly,N3,n,1470120,,私は能に興味を持つアメリカ人に会いました。,I met an American who was interested in Noh plays.
+8ae84a079b,能,のう,nou,talent; ability; Noh (theatre),N3,n,1470120,,私は能に興味を持つアメリカ人に会いました。,I met an American who was interested in Noh plays.
 1e1423597b,農家,のうか,nouka,farmer; farm family,N3,n,1470620,,谷には農家が点在していた。,The valley was dotted with farm houses.
 e0e16ed29e,農業,のうぎょう,nougyou,agriculture,N3,n,1470660,,農業はその国の経済のもとである。,Agriculture is economy of the country.
 01d17e5891,農民,のうみん,noumin,farmers; peasants,N3,n; adj-no,1470770,,私は貧しい農民に過ぎない。,I am nothing but a poor peasant.
@@ -1620,7 +1619,7 @@ ceb20bf4f8,よろしく,よろしく,yoroshiku,well; properly; suitably; best re
 f998ef10bc,ラケット,ラケット,raketto,paddle; racket,N3,n,1138710,,好きなラケットを選びなさい。,Choose your favorite racket.
 d75a953f22,利益,りえき,rieki,"profits; gains; (political, economic) interest",N3,n,1549470,,利益になるような本を読みなさい。,Read books that are worthwhile.
 400fee0ea3,理解,りかい,rikai,understanding; comprehension,N3,n; vs; vt,1549910,,お気持ちはよく理解できます。,I know how you feel.
-b0fe98d49c,陸,りく,riku,six (used in legal documents),N3,n,1550980,,強風が陸の方へ吹き始めた。,A strong wind began to set in.
+b0fe98d49c,陸,りく,riku,land; shore,N3,n,1550980,,強風が陸の方へ吹き始めた。,A strong wind began to set in.
 f392d9e1f8,利口,りこう,rikou,clever; shrewd; bright; sharp; wise; intelligent,N3,adj-na; n,1549550,,お利口さんね。,You're a good boy.
 5c0444713b,離婚,りこん,rikon,divorce,N3,n; vs; vi,1550880,,私は離婚に同意するつもりだ。,I will consent to the divorce.
 ed6d068863,理想,りそう,risou,ideal,N3,n; adj-no,1550020,,サミーはジョンにとって理想の歌手だった。,"To John, Sammy was an ideal singer."

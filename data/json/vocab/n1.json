@@ -2393,6 +2393,8 @@
     "reading": "アップ",
     "romaji": "appu",
     "meanings": [
+      "increase",
+      "close-up",
       "up"
     ],
     "level": "N1",
@@ -3842,9 +3844,8 @@
     "reading": "あら",
     "romaji": "ara",
     "meanings": [
-      "oh",
-      "ah",
-      "saw-edged perch (Niphon spinosus)"
+      "oh!",
+      "ah!"
     ],
     "level": "N1",
     "pos": [
@@ -4226,8 +4227,8 @@
     "reading": "あられ",
     "romaji": "arare",
     "meanings": [
-      "kind of cookie",
-      "cartoon character"
+      "hail",
+      "small rice crackers"
     ],
     "level": "N1",
     "pos": [
@@ -20214,6 +20215,7 @@
     "reading": "かいてい",
     "romaji": "kaitei",
     "meanings": [
+      "revision",
       "reform"
     ],
     "level": "N1",
@@ -26377,7 +26379,8 @@
     "reading": "かみつ",
     "romaji": "kamitsu",
     "meanings": [
-      "crowded"
+      "overcrowding",
+      "congestion"
     ],
     "level": "N1",
     "pos": [
@@ -48559,7 +48562,8 @@
     "reading": "ことによると",
     "romaji": "kotoniyoruto",
     "meanings": [
-      "depending on the circumstances"
+      "possibly",
+      "maybe"
     ],
     "level": "N1",
     "pos": [
@@ -48885,7 +48889,9 @@
     "reading": "こまやか",
     "romaji": "komayaka",
     "meanings": [
-      "friendly"
+      "tender",
+      "warm",
+      "attentive"
     ],
     "level": "N1",
     "pos": [
@@ -59129,8 +59135,8 @@
     "reading": "じったい",
     "romaji": "jittai",
     "meanings": [
-      "truth",
-      "fact"
+      "actual condition",
+      "reality"
     ],
     "level": "N1",
     "pos": [
@@ -68806,7 +68812,8 @@
     "reading": "しんじょう",
     "romaji": "shinjou",
     "meanings": [
-      "mentality"
+      "feelings",
+      "sentiment"
     ],
     "level": "N1",
     "pos": [
@@ -71771,7 +71778,8 @@
     "reading": "すれちがい",
     "romaji": "surechigai",
     "meanings": [
-      "chance encounter"
+      "passing each other",
+      "missing each other"
     ],
     "level": "N1",
     "pos": [
@@ -74352,9 +74360,8 @@
     "reading": "せっかい",
     "romaji": "sekkai",
     "meanings": [
-      "clearing (land)",
-      "opening up",
-      "cutting through"
+      "incision",
+      "operation (surgical)"
     ],
     "level": "N1",
     "pos": [
@@ -79126,7 +79133,8 @@
     "reading": "そまる",
     "romaji": "somaru",
     "meanings": [
-      "to dye"
+      "to be dyed",
+      "to be tainted"
     ],
     "level": "N1",
     "pos": [
@@ -80745,7 +80753,8 @@
     "reading": "たいとう",
     "romaji": "taitou",
     "meanings": [
-      "equivalent"
+      "equality",
+      "equal footing"
     ],
     "level": "N1",
     "pos": [
@@ -89221,9 +89230,9 @@
     "reading": "ついきゅう",
     "romaji": "tsuikyuu",
     "meanings": [
-      "gaining on",
-      "carrying out",
-      "solving (crime)"
+      "investigation (of someone's guilt)",
+      "questioning",
+      "pursuit"
     ],
     "level": "N1",
     "pos": [
@@ -91583,8 +91592,8 @@
     "reading": "つとめて",
     "romaji": "tsutomete",
     "meanings": [
-      "make an effort!",
-      "work hard!"
+      "as much as possible",
+      "making an effort"
     ],
     "level": "N1",
     "pos": [
@@ -94592,8 +94601,8 @@
     "reading": "でなおし",
     "romaji": "denaoshi",
     "meanings": [
-      "adjustment",
-      "touch up"
+      "fresh start",
+      "starting from scratch"
     ],
     "level": "N1",
     "pos": [
@@ -99081,7 +99090,8 @@
     "reading": "とおざかる",
     "romaji": "toozakaru",
     "meanings": [
-      "to go far off"
+      "to go away",
+      "to become distant"
     ],
     "level": "N1",
     "pos": [
@@ -101552,7 +101562,7 @@
     "reading": "どひょう",
     "romaji": "dohyou",
     "meanings": [
-      "arena"
+      "(sumo) wrestling ring"
     ],
     "level": "N1",
     "pos": [
@@ -108677,7 +108687,8 @@
     "reading": "ねつりょう",
     "romaji": "netsuryou",
     "meanings": [
-      "temperature"
+      "quantity of heat",
+      "calorific value"
     ],
     "level": "N1",
     "pos": [
@@ -111648,7 +111659,8 @@
     "reading": "ばかばかしい",
     "romaji": "bakabakashii",
     "meanings": [
-      "stupid"
+      "absurd",
+      "ridiculous"
     ],
     "level": "N1",
     "pos": [
@@ -113637,7 +113649,8 @@
     "reading": "はつが",
     "romaji": "hatsuga",
     "meanings": [
-      "burgeoning"
+      "germination",
+      "sprouting"
     ],
     "level": "N1",
     "pos": [
@@ -113900,7 +113913,8 @@
     "reading": "はつびょう",
     "romaji": "hatsubyou",
     "meanings": [
-      "attack (disease)"
+      "onset of an illness",
+      "falling ill"
     ],
     "level": "N1",
     "pos": [
@@ -122238,7 +122252,7 @@
     "reading": "ふつ",
     "romaji": "futsu",
     "meanings": [
-      "French"
+      "France (abbreviation)"
     ],
     "level": "N1",
     "pos": [
@@ -122920,8 +122934,8 @@
     "reading": "ふびん",
     "romaji": "fubin",
     "meanings": [
-      "pity",
-      "compassion"
+      "pitiful",
+      "pity"
     ],
     "level": "N1",
     "pos": [
@@ -124297,7 +124311,8 @@
     "reading": "ふんしつ",
     "romaji": "funshitsu",
     "meanings": [
-      "losing something"
+      "loss",
+      "going missing"
     ],
     "level": "N1",
     "pos": [
@@ -124983,7 +124998,8 @@
     "reading": "へいこう",
     "romaji": "heikou",
     "meanings": [
-      "shut mouth"
+      "being at a loss",
+      "being annoyed"
     ],
     "level": "N1",
     "pos": [
@@ -132786,7 +132802,7 @@
     "reading": "まとめ",
     "romaji": "matome",
     "meanings": [
-      "settlement",
+      "summary",
       "conclusion"
     ],
     "level": "N1",
@@ -137382,7 +137398,8 @@
     "reading": "めいりょう",
     "romaji": "meiryou",
     "meanings": [
-      "clarity"
+      "clear",
+      "distinct"
     ],
     "level": "N1",
     "pos": [

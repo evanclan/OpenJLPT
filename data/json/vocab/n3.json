@@ -3772,7 +3772,8 @@
     "reading": "いき",
     "romaji": "iki",
     "meanings": [
-      "going"
+      "the way there",
+      "bound for ..."
     ],
     "level": "N3",
     "pos": [
@@ -21446,6 +21447,8 @@
     "reading": "きゅう",
     "romaji": "kyuu",
     "meanings": [
+      "old",
+      "former",
       "ex-"
     ],
     "level": "N3",
@@ -31166,7 +31169,9 @@
     "reading": "こし",
     "romaji": "koshi",
     "meanings": [
-      "hip"
+      "lower back",
+      "waist",
+      "hips"
     ],
     "level": "N3",
     "pos": [
@@ -34132,9 +34137,8 @@
     "reading": "ささえる",
     "romaji": "sasaeru",
     "meanings": [
-      "to be blocked",
-      "to choke",
-      "to be obstructed"
+      "to support",
+      "to prop up"
     ],
     "level": "N3",
     "pos": [
@@ -35996,52 +36000,6 @@
         "furigana": "それは{品質|ひんしつ}がよく、しかも{安|やす}い。",
         "en": "It is both good and cheap.",
         "tatoeba_id": 204886
-      }
-    ]
-  },
-  {
-    "id": "9b941bc52f",
-    "word": "叱る",
-    "reading": "しかる",
-    "romaji": "shikaru",
-    "meanings": [
-      "to scold"
-    ],
-    "level": "N3",
-    "pos": [
-      "v5r",
-      "vt"
-    ],
-    "jmdict_id": 1319580,
-    "senses": [
-      {
-        "glosses": [
-          "to scold",
-          "to chide",
-          "to rebuke",
-          "to reprimand"
-        ],
-        "pos": [
-          "v5r",
-          "vt"
-        ],
-        "misc": [
-          "uk"
-        ]
-      }
-    ],
-    "examples": [
-      {
-        "ja": "ママに叱られますよ。",
-        "furigana": "ママに{叱|しか}られますよ。",
-        "en": "You'll catch it from Mummy.",
-        "tatoeba_id": 195319
-      },
-      {
-        "ja": "あなたは先生にしかられましたか。",
-        "furigana": "あなたは{先生|せんせい}にしかられましたか。",
-        "en": "Were you scolded by your teacher?",
-        "tatoeba_id": 231788
       }
     ]
   },
@@ -40498,8 +40456,9 @@
     "reading": "しゅっしん",
     "romaji": "shusshin",
     "meanings": [
-      "graduate from",
-      "come from"
+      "place of origin",
+      "hometown",
+      "graduate of"
     ],
     "level": "N3",
     "pos": [
@@ -70778,9 +70737,9 @@
     "reading": "のう",
     "romaji": "nou",
     "meanings": [
-      "being skilled in",
-      "nicely",
-      "properly"
+      "talent",
+      "ability",
+      "Noh (theatre)"
     ],
     "level": "N3",
     "pos": [
@@ -93557,7 +93516,8 @@
     "reading": "りく",
     "romaji": "riku",
     "meanings": [
-      "six (used in legal documents)"
+      "land",
+      "shore"
     ],
     "level": "N3",
     "pos": [

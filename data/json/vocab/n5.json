@@ -805,6 +805,7 @@
     "reading": "あげる",
     "romaji": "ageru",
     "meanings": [
+      "to raise",
       "to give"
     ],
     "level": "N5",
@@ -2172,7 +2173,9 @@
     "reading": "あと",
     "romaji": "ato",
     "meanings": [
-      "afterwards"
+      "after",
+      "afterwards",
+      "later"
     ],
     "level": "N5",
     "pos": [
@@ -2810,7 +2813,8 @@
     "reading": "あまり",
     "romaji": "amari",
     "meanings": [
-      "not very"
+      "(not) very",
+      "(not) much"
     ],
     "level": "N5",
     "pos": [
@@ -4456,12 +4460,12 @@
     "romaji": "ichiban",
     "meanings": [
       "best",
-      "first"
+      "most",
+      "number one"
     ],
     "level": "N5",
     "pos": [
-      "n",
-      "adj-no"
+      "adv"
     ],
     "jmdict_id": 1165970,
     "other_forms": [
@@ -5076,7 +5080,8 @@
     "reading": "いや",
     "romaji": "iya",
     "meanings": [
-      "unpleasant"
+      "unpleasant",
+      "disliked"
     ],
     "level": "N5",
     "pos": [
@@ -5658,11 +5663,14 @@
     "reading": "うえ",
     "romaji": "ue",
     "meanings": [
-      "on top of"
+      "on",
+      "above",
+      "top"
     ],
     "level": "N5",
     "pos": [
-      "n"
+      "n",
+      "adj-no"
     ],
     "jmdict_id": 1352130,
     "senses": [
@@ -10431,7 +10439,9 @@
     "reading": "かける",
     "romaji": "kakeru",
     "meanings": [
-      "to call by phone"
+      "to hang (something) up",
+      "to put on (glasses)",
+      "to make (a phone call)"
     ],
     "level": "N5",
     "pos": [
@@ -15415,8 +15425,9 @@
     "reading": "げんき",
     "romaji": "genki",
     "meanings": [
-      "health",
-      "vitality"
+      "healthy",
+      "well",
+      "energetic"
     ],
     "level": "N5",
     "pos": [
@@ -15772,18 +15783,25 @@
     "reading": "コート",
     "romaji": "kooto",
     "meanings": [
-      "coat",
-      "tennis court"
+      "coat"
     ],
     "level": "N5",
     "pos": [
       "n"
     ],
-    "jmdict_id": 2842174,
+    "jmdict_id": 1049000,
     "senses": [
       {
         "glosses": [
-          "court (e.g. tennis, basketball, volleyball)"
+          "coat"
+        ],
+        "pos": [
+          "n"
+        ]
+      },
+      {
+        "glosses": [
+          "coating"
         ],
         "pos": [
           "n"
@@ -16361,7 +16379,8 @@
     "reading": "コップ",
     "romaji": "koppu",
     "meanings": [
-      "a glass"
+      "glass",
+      "cup"
     ],
     "level": "N5",
     "pos": [
@@ -17221,6 +17240,7 @@
     "reading": "さあ",
     "romaji": "saa",
     "meanings": [
+      "come on",
       "well…"
     ],
     "level": "N5",
@@ -17621,8 +17641,7 @@
     "reading": "さす",
     "romaji": "sasu",
     "meanings": [
-      "to stretch out hands",
-      "to raise an umbrella"
+      "to hold up (an umbrella)"
     ],
     "level": "N5",
     "pos": [
@@ -21202,7 +21221,7 @@
     "romaji": "se",
     "meanings": [
       "height",
-      "stature"
+      "back"
     ],
     "level": "N5",
     "pos": [
@@ -21997,7 +22016,8 @@
     "reading": "そちら",
     "romaji": "sochira",
     "meanings": [
-      "over there"
+      "that way",
+      "there (near you)"
     ],
     "level": "N5",
     "pos": [
@@ -22093,7 +22113,8 @@
     "reading": "そっち",
     "romaji": "sotchi",
     "meanings": [
-      "over there"
+      "that way",
+      "there (near you)"
     ],
     "level": "N5",
     "pos": [
@@ -23642,7 +23663,8 @@
     "romaji": "tate",
     "meanings": [
       "length",
-      "height"
+      "height",
+      "vertical"
     ],
     "level": "N5",
     "pos": [
@@ -24862,6 +24884,8 @@
     "reading": "ちょっと",
     "romaji": "chotto",
     "meanings": [
+      "a little",
+      "a moment",
       "somewhat"
     ],
     "level": "N5",
@@ -25750,6 +25774,7 @@
     "reading": "つよい",
     "romaji": "tsuyoi",
     "meanings": [
+      "strong",
       "powerful"
     ],
     "level": "N5",
@@ -26537,11 +26562,12 @@
     "reading": "では",
     "romaji": "dewa",
     "meanings": [
-      "with that..."
+      "well then",
+      "then"
     ],
     "level": "N5",
     "pos": [
-      "exp"
+      "conj"
     ],
     "jmdict_id": 1008450,
     "senses": [
@@ -26767,8 +26793,9 @@
     "reading": "でる",
     "romaji": "deru",
     "meanings": [
-      "to appear",
-      "to leave"
+      "to go out",
+      "to leave",
+      "to appear"
     ],
     "level": "N5",
     "pos": [
@@ -29562,6 +29589,7 @@
     "reading": "なか",
     "romaji": "naka",
     "meanings": [
+      "inside",
       "middle"
     ],
     "level": "N5",
@@ -33142,8 +33170,8 @@
     "reading": "はつか",
     "romaji": "hatsuka",
     "meanings": [
-      "twenty days",
-      "twentieth"
+      "twentieth day of the month",
+      "twenty days"
     ],
     "level": "N5",
     "pos": [
@@ -34610,8 +34638,7 @@
     "reading": "ひく",
     "romaji": "hiku",
     "meanings": [
-      "to play an instrument with strings",
-      "including piano"
+      "to play (a piano, guitar or other stringed instrument)"
     ],
     "level": "N5",
     "pos": [
@@ -34649,8 +34676,8 @@
     "reading": "ひくい",
     "romaji": "hikui",
     "meanings": [
-      "short",
-      "low"
+      "low",
+      "short"
     ],
     "level": "N5",
     "pos": [
@@ -41397,7 +41424,8 @@
     "reading": "やすむ",
     "romaji": "yasumu",
     "meanings": [
-      "to rest"
+      "to rest",
+      "to take a day off"
     ],
     "level": "N5",
     "pos": [

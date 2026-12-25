@@ -233,7 +233,9 @@
     "reading": "あいだ",
     "romaji": "aida",
     "meanings": [
-      "a space"
+      "between",
+      "interval",
+      "while"
     ],
     "level": "N4",
     "pos": [
@@ -804,8 +806,8 @@
     "reading": "あく",
     "romaji": "aku",
     "meanings": [
-      "to open",
-      "to become empty"
+      "to become empty",
+      "to become vacant"
     ],
     "level": "N4",
     "pos": [
@@ -1837,6 +1839,8 @@
     "reading": "あんない",
     "romaji": "annai",
     "meanings": [
+      "guidance",
+      "leading (the way)",
       "to guide"
     ],
     "level": "N4",
@@ -3229,7 +3233,8 @@
     "reading": "うかがう",
     "romaji": "ukagau",
     "meanings": [
-      "to visit"
+      "(humble) to visit",
+      "(humble) to ask"
     ],
     "level": "N4",
     "pos": [
@@ -3378,7 +3383,8 @@
     "reading": "うける",
     "romaji": "ukeru",
     "meanings": [
-      "to take a lesson or test"
+      "to receive",
+      "to take (a lesson or test)"
     ],
     "level": "N4",
     "pos": [
@@ -4400,7 +4406,8 @@
     "reading": "うまい",
     "romaji": "umai",
     "meanings": [
-      "delicious"
+      "delicious",
+      "skillful"
     ],
     "level": "N4",
     "pos": [
@@ -4603,7 +4610,8 @@
     "reading": "うりば",
     "romaji": "uriba",
     "meanings": [
-      "place where things are sold"
+      "sales counter",
+      "selling area"
     ],
     "level": "N4",
     "pos": [
@@ -4770,14 +4778,14 @@
     "reading": "うんてん",
     "romaji": "unten",
     "meanings": [
+      "driving (a vehicle)",
       "to drive"
     ],
     "level": "N4",
     "pos": [
       "n",
       "vs",
-      "vt",
-      "vi"
+      "vt"
     ],
     "jmdict_id": 1172830,
     "senses": [
@@ -4877,6 +4885,8 @@
     "reading": "うんどう",
     "romaji": "undou",
     "meanings": [
+      "exercise",
+      "physical training",
       "to exercise"
     ],
     "level": "N4",
@@ -5072,6 +5082,8 @@
     "reading": "えんりょ",
     "romaji": "enryo",
     "meanings": [
+      "reserve",
+      "constraint",
       "to be reserved",
       "to be restrained"
     ],
@@ -5151,7 +5163,9 @@
     "reading": "おいでになる",
     "romaji": "oideninaru",
     "meanings": [
-      "(respectful) to be"
+      "(respectful) to be",
+      "(respectful) to come",
+      "(respectful) to go"
     ],
     "level": "N4",
     "pos": [
@@ -5316,7 +5330,8 @@
     "reading": "おかげ",
     "romaji": "okage",
     "meanings": [
-      "owing to"
+      "thanks to",
+      "assistance"
     ],
     "level": "N4",
     "pos": [
@@ -5387,7 +5402,8 @@
     "reading": "おかしい",
     "romaji": "okashii",
     "meanings": [
-      "strange or funny"
+      "funny",
+      "strange"
     ],
     "level": "N4",
     "pos": [
@@ -5478,7 +5494,7 @@
     "reading": "おかねもち",
     "romaji": "okanemochi",
     "meanings": [
-      "rich man"
+      "rich person"
     ],
     "level": "N4",
     "pos": [
@@ -6080,7 +6096,8 @@
     "reading": "おじょうさん",
     "romaji": "ojousan",
     "meanings": [
-      "young lady"
+      "young lady",
+      "(someone's) daughter"
     ],
     "level": "N4",
     "pos": [
@@ -7174,8 +7191,7 @@
     "reading": "おみまい",
     "romaji": "omimai",
     "meanings": [
-      "calling on someone who is ill",
-      "enquiry"
+      "visit to someone who is ill"
     ],
     "level": "N4",
     "pos": [
@@ -8742,7 +8758,7 @@
     "reading": "ガス",
     "romaji": "gasu",
     "meanings": [
-      "petrol"
+      "gas"
     ],
     "level": "N4",
     "pos": [
@@ -9404,7 +9420,7 @@
     "reading": "かない",
     "romaji": "kanai",
     "meanings": [
-      "housewife"
+      "(my) wife"
     ],
     "level": "N4",
     "pos": [
@@ -9922,7 +9938,8 @@
     "reading": "かよう",
     "romaji": "kayou",
     "meanings": [
-      "to commute"
+      "to commute",
+      "to attend (school)"
     ],
     "level": "N4",
     "pos": [
@@ -9996,7 +10013,7 @@
     "reading": "ガラス",
     "romaji": "garasu",
     "meanings": [
-      "a glass pane"
+      "glass (the material)"
     ],
     "level": "N4",
     "pos": [
@@ -10346,6 +10363,7 @@
     "reading": "かんがえる",
     "romaji": "kangaeru",
     "meanings": [
+      "to think",
       "to consider"
     ],
     "level": "N4",
@@ -11013,8 +11031,8 @@
     "reading": "ぎじゅつ",
     "romaji": "gijutsu",
     "meanings": [
-      "art",
       "technology",
+      "technique",
       "skill"
     ],
     "level": "N4",
@@ -11520,7 +11538,7 @@
     "reading": "きみ",
     "romaji": "kimi",
     "meanings": [
-      "(informal) You (used by men towards women)"
+      "you (familiar, to equals or juniors)"
     ],
     "level": "N4",
     "pos": [
@@ -11920,6 +11938,7 @@
     "reading": "きゅう",
     "romaji": "kyuu",
     "meanings": [
+      "sudden",
       "urgent",
       "steep"
     ],
@@ -12018,8 +12037,7 @@
     "reading": "きゅうこう",
     "romaji": "kyuukou",
     "meanings": [
-      "speedy",
-      "express"
+      "express (train)"
     ],
     "level": "N4",
     "pos": [
@@ -12994,6 +13012,8 @@
     "reading": "けいかく",
     "romaji": "keikaku",
     "meanings": [
+      "plan",
+      "project",
       "to plan"
     ],
     "level": "N4",
@@ -13041,6 +13061,7 @@
     "reading": "けいけん",
     "romaji": "keiken",
     "meanings": [
+      "experience",
       "to experience"
     ],
     "level": "N4",
@@ -13082,8 +13103,9 @@
     "reading": "けいざい",
     "romaji": "keizai",
     "meanings": [
-      "finance",
-      "economy"
+      "economy",
+      "economics",
+      "finance"
     ],
     "level": "N4",
     "pos": [
@@ -13665,8 +13687,8 @@
     "reading": "けんきゅうしつ",
     "romaji": "kenkyuushitsu",
     "meanings": [
-      "study room",
-      "laboratory"
+      "laboratory",
+      "professor's office"
     ],
     "level": "N4",
     "pos": [
@@ -14479,8 +14501,8 @@
     "reading": "こころ",
     "romaji": "kokoro",
     "meanings": [
-      "core",
-      "heart"
+      "heart",
+      "mind"
     ],
     "level": "N4",
     "pos": [
@@ -14569,7 +14591,9 @@
     "reading": "こしょう",
     "romaji": "koshou",
     "meanings": [
-      "to break-down"
+      "breakdown",
+      "malfunction",
+      "to break down"
     ],
     "level": "N4",
     "pos": [
@@ -15888,7 +15912,8 @@
     "reading": "さいきん",
     "romaji": "saikin",
     "meanings": [
-      "latest",
+      "recently",
+      "lately",
       "nowadays"
     ],
     "level": "N4",
@@ -16171,8 +16196,9 @@
     "reading": "さがる",
     "romaji": "sagaru",
     "meanings": [
-      "to get down",
-      "to descend"
+      "to go down",
+      "to fall",
+      "to step back"
     ],
     "level": "N4",
     "pos": [
@@ -16273,8 +16299,9 @@
     "reading": "さかん",
     "romaji": "sakan",
     "meanings": [
-      "popularity",
-      "prosperous"
+      "flourishing",
+      "popular",
+      "active"
     ],
     "level": "N4",
     "pos": [
@@ -17007,7 +17034,8 @@
     "reading": "ざんねん",
     "romaji": "zannen",
     "meanings": [
-      "disappointment"
+      "regrettable",
+      "disappointing"
     ],
     "level": "N4",
     "pos": [
@@ -17234,21 +17262,28 @@
     "reading": "しかる",
     "romaji": "shikaru",
     "meanings": [
-      "a particular"
+      "to scold"
     ],
     "level": "N4",
     "pos": [
-      "adj-pn"
+      "v5r",
+      "vt"
     ],
-    "jmdict_id": 1394730,
+    "jmdict_id": 1319580,
+    "other_forms": [
+      "叱る"
+    ],
     "senses": [
       {
         "glosses": [
-          "that kind of",
-          "such a"
+          "to scold",
+          "to chide",
+          "to rebuke",
+          "to reprimand"
         ],
         "pos": [
-          "adj-pn"
+          "v5r",
+          "vt"
         ],
         "misc": [
           "uk"
@@ -17257,16 +17292,16 @@
     ],
     "examples": [
       {
-        "ja": "親は子供が悪さをするのをしかる。",
-        "furigana": "{親|おや}は{子供|こども}が{悪|わる}さをするのをしかる。",
-        "en": "Parents punish their children for misbehavior.",
-        "tatoeba_id": 144815
+        "ja": "あなたは先生にしかられましたか。",
+        "furigana": "あなたは{先生|せんせい}にしかられましたか。",
+        "en": "Were you scolded by your teacher?",
+        "tatoeba_id": 231788
       },
       {
-        "ja": "彼は来れば必ず私たちをしかる。",
-        "furigana": "{彼|かれ}は{来|く}れば{必|かなら}ず{私|わたし}たちをしかる。",
-        "en": "Whenever he comes, he scolds us.",
-        "tatoeba_id": 99133
+        "ja": "ダンはよくお母さんにしかられる。",
+        "furigana": "ダンはよくお{母|かあ}さんにしかられる。",
+        "en": "Dan is often scolded by his mother.",
+        "tatoeba_id": 203056
       }
     ]
   },
@@ -17532,6 +17567,8 @@
     "reading": "したく",
     "romaji": "shitaku",
     "meanings": [
+      "preparation",
+      "arrangements",
       "to prepare"
     ],
     "level": "N4",
@@ -17801,11 +17838,13 @@
     "reading": "しばらく",
     "romaji": "shibaraku",
     "meanings": [
-      "little while"
+      "for a while",
+      "for a moment"
     ],
     "level": "N4",
     "pos": [
-      "adv"
+      "adv",
+      "vs"
     ],
     "jmdict_id": 1304420,
     "other_forms": [
@@ -18463,6 +18502,8 @@
     "reading": "しゅっせき",
     "romaji": "shusseki",
     "meanings": [
+      "attendance",
+      "presence",
       "to attend"
     ],
     "level": "N4",
@@ -18507,6 +18548,8 @@
     "reading": "しゅっぱつ",
     "romaji": "shuppatsu",
     "meanings": [
+      "departure",
+      "leaving",
       "to depart"
     ],
     "level": "N4",
@@ -18600,6 +18643,8 @@
     "reading": "じゅんび",
     "romaji": "junbi",
     "meanings": [
+      "preparation",
+      "arrangements",
       "to prepare"
     ],
     "level": "N4",
@@ -18771,6 +18816,7 @@
     "reading": "しょうたい",
     "romaji": "shoutai",
     "meanings": [
+      "invitation",
       "to invite"
     ],
     "level": "N4",
@@ -18813,6 +18859,8 @@
     "reading": "しょうち",
     "romaji": "shouchi",
     "meanings": [
+      "acceptance",
+      "consent",
       "to consent"
     ],
     "level": "N4",
@@ -18950,6 +18998,7 @@
     "reading": "しょくじ",
     "romaji": "shokuji",
     "meanings": [
+      "meal (e.g. lunch, dinner)",
       "to have a meal"
     ],
     "level": "N4",
@@ -19295,6 +19344,7 @@
     "reading": "しんせつ",
     "romaji": "shinsetsu",
     "meanings": [
+      "kind",
       "kindness"
     ],
     "level": "N4",
@@ -19340,6 +19390,8 @@
     "reading": "しんぱい",
     "romaji": "shinpai",
     "meanings": [
+      "worry",
+      "concern",
       "to worry"
     ],
     "level": "N4",
@@ -19619,8 +19671,7 @@
     "reading": "すうがく",
     "romaji": "suugaku",
     "meanings": [
-      "mathematics",
-      "arithmetic"
+      "mathematics"
     ],
     "level": "N4",
     "pos": [
@@ -19742,6 +19793,7 @@
     "reading": "すぎる",
     "romaji": "sugiru",
     "meanings": [
+      "to pass",
       "to exceed"
     ],
     "level": "N4",
@@ -20880,6 +20932,8 @@
     "reading": "せいかつ",
     "romaji": "seikatsu",
     "meanings": [
+      "life",
+      "living",
       "to live"
     ],
     "level": "N4",
@@ -20932,6 +20986,8 @@
     "reading": "せいさん",
     "romaji": "seisan",
     "meanings": [
+      "production",
+      "manufacture",
       "to produce"
     ],
     "level": "N4",
@@ -21314,6 +21370,8 @@
     "reading": "せわ",
     "romaji": "sewa",
     "meanings": [
+      "care",
+      "looking after",
       "to look after"
     ],
     "level": "N4",
@@ -22411,6 +22469,8 @@
     "reading": "たいいん",
     "romaji": "taiin",
     "meanings": [
+      "leaving hospital",
+      "discharge from hospital",
       "to leave hospital"
     ],
     "level": "N4",
@@ -25982,8 +26042,8 @@
     "reading": "テキスト",
     "romaji": "tekisuto",
     "meanings": [
-      "text",
-      "text book"
+      "textbook",
+      "text"
     ],
     "level": "N4",
     "pos": [
@@ -26029,7 +26089,8 @@
     "reading": "てきとう",
     "romaji": "tekitou",
     "meanings": [
-      "suitability"
+      "suitable",
+      "appropriate"
     ],
     "level": "N4",
     "pos": [
@@ -26620,7 +26681,8 @@
     "reading": "と",
     "romaji": "to",
     "meanings": [
-      "metropolitan"
+      "metropolis",
+      "(Tokyo) metropolitan"
     ],
     "level": "N4",
     "pos": [
@@ -26816,7 +26878,8 @@
     "reading": "とおく",
     "romaji": "tooku",
     "meanings": [
-      "distant"
+      "far away",
+      "distant place"
     ],
     "level": "N4",
     "pos": [
@@ -27332,7 +27395,8 @@
     "reading": "とどける",
     "romaji": "todokeru",
     "meanings": [
-      "to reach"
+      "to deliver",
+      "to send"
     ],
     "level": "N4",
     "pos": [
@@ -27662,7 +27726,9 @@
     "reading": "どんどん",
     "romaji": "dondon",
     "meanings": [
-      "more and more"
+      "rapidly",
+      "steadily",
+      "one after another"
     ],
     "level": "N4",
     "pos": [
@@ -28949,7 +29015,8 @@
     "reading": "にゅういん",
     "romaji": "nyuuin",
     "meanings": [
-      "to hospitalise"
+      "hospitalization",
+      "to be hospitalized"
     ],
     "level": "N4",
     "pos": [
@@ -29001,6 +29068,8 @@
     "reading": "にゅうがく",
     "romaji": "nyuugaku",
     "meanings": [
+      "admission (to a school or university)",
+      "entrance",
       "to enter school or university"
     ],
     "level": "N4",
@@ -29353,6 +29422,7 @@
     "reading": "ねつ",
     "romaji": "netsu",
     "meanings": [
+      "heat",
       "fever"
     ],
     "level": "N4",
@@ -29414,6 +29484,8 @@
     "reading": "ねっしん",
     "romaji": "nesshin",
     "meanings": [
+      "enthusiastic",
+      "eager",
       "enthusiasm"
     ],
     "level": "N4",
@@ -30050,6 +30122,8 @@
     "reading": "はいけん",
     "romaji": "haiken",
     "meanings": [
+      "seeing",
+      "looking at",
       "(humble) to look at"
     ],
     "level": "N4",
@@ -30347,7 +30421,8 @@
     "reading": "はず",
     "romaji": "hazu",
     "meanings": [
-      "it should be so"
+      "should be",
+      "ought to be"
     ],
     "level": "N4",
     "pos": [
@@ -30685,7 +30760,7 @@
     "romaji": "hayashi",
     "meanings": [
       "woods",
-      "forester"
+      "grove"
     ],
     "level": "N4",
     "pos": [
@@ -30870,7 +30945,7 @@
     "reading": "ばんぐみ",
     "romaji": "bangumi",
     "meanings": [
-      "television or radio program"
+      "(TV or radio) program"
     ],
     "level": "N4",
     "pos": [
@@ -32046,12 +32121,12 @@
     "reading": "ひらく",
     "romaji": "hiraku",
     "meanings": [
-      "to open an event"
+      "to open",
+      "to hold (an event)"
     ],
     "level": "N4",
     "pos": [
       "v5k",
-      "vi",
       "vt"
     ],
     "jmdict_id": 1202440,
@@ -32247,7 +32322,7 @@
     "reading": "ビル",
     "romaji": "biru",
     "meanings": [
-      "building or bill"
+      "building"
     ],
     "level": "N4",
     "pos": [
@@ -32697,8 +32772,8 @@
     "reading": "ふくざつ",
     "romaji": "fukuzatsu",
     "meanings": [
-      "complexity",
-      "complication"
+      "complicated",
+      "complex"
     ],
     "level": "N4",
     "pos": [
@@ -33754,6 +33829,8 @@
     "reading": "ほうそう",
     "romaji": "housou",
     "meanings": [
+      "broadcasting",
+      "broadcast",
       "to broadcast"
     ],
     "level": "N4",
@@ -34786,8 +34863,7 @@
     "reading": "または",
     "romaji": "matawa",
     "meanings": [
-      "or",
-      "otherwise"
+      "or"
     ],
     "level": "N4",
     "pos": [
@@ -35347,7 +35423,7 @@
     "reading": "みそ",
     "romaji": "miso",
     "meanings": [
-      "bean paste"
+      "miso (fermented soybean paste)"
     ],
     "level": "N4",
     "pos": [
@@ -36020,7 +36096,8 @@
     "reading": "むり",
     "romaji": "muri",
     "meanings": [
-      "impossible"
+      "impossible",
+      "unreasonable"
     ],
     "level": "N4",
     "pos": [
@@ -37273,8 +37350,8 @@
     "reading": "やはり",
     "romaji": "yahari",
     "meanings": [
-      "as I thought",
-      "absolutely"
+      "as expected",
+      "after all"
     ],
     "level": "N4",
     "pos": [
@@ -37543,6 +37620,8 @@
     "reading": "ゆしゅつ",
     "romaji": "yushutsu",
     "meanings": [
+      "export",
+      "exportation",
       "to export"
     ],
     "level": "N4",
@@ -37594,6 +37673,8 @@
     "reading": "ゆにゅう",
     "romaji": "yunyuu",
     "meanings": [
+      "import",
+      "importation",
       "to import"
     ],
     "level": "N4",
@@ -37863,6 +37944,8 @@
     "reading": "よう",
     "romaji": "you",
     "meanings": [
+      "business",
+      "errand",
       "use"
     ],
     "level": "N4",
@@ -38229,7 +38312,8 @@
     "reading": "よる",
     "romaji": "yoru",
     "meanings": [
-      "to visit"
+      "to drop by",
+      "to approach"
     ],
     "level": "N4",
     "pos": [
@@ -38804,7 +38888,8 @@
     "reading": "レジ",
     "romaji": "reji",
     "meanings": [
-      "register"
+      "cash register",
+      "checkout"
     ],
     "level": "N4",
     "pos": [
@@ -39083,7 +39168,9 @@
     "reading": "わかれる",
     "romaji": "wakareru",
     "meanings": [
-      "to separate"
+      "to part (from)",
+      "to separate",
+      "to break up"
     ],
     "level": "N4",
     "pos": [

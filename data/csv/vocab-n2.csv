@@ -393,7 +393,7 @@ af99de8ced,行列,ぎょうれつ,gyouretsu,line; procession; matrix (math),N2,n
 adc5e4cf48,漁業,ぎょぎょう,gyogyou,fishing (industry),N2,n,1232990,,その島には漁業を営む人たちが住んでいた。,The island was inhabited by a fishing people.
 ae53d68d3c,曲線,きょくせん,kyokusen,curve,N2,n,1239970,,新幹線の先頭車両の曲線は、職人がひとつひとつ手作業で仕上げています。,A craftsman manually adds the finishing touches to each curve of a bullet train's lead car.
 ecfba97554,規律,きりつ,kiritsu,order; rules; law,N2,n,1223120,,この学校は規律がやや緩やかだ。,Discipline is rather mild at this school.
-ffd3c9c0d7,斬る,きる,kiru,to behead; to murder,N2,v5r; vt,1304400,,,
+ffd3c9c0d7,斬る,きる,kiru,to cut down (with a sword); to slay,N2,v5r; vt,1304400,,,
 d8bb5526c4,気を付ける,きをつける,kiotsukeru,to be careful; to pay attention; to take care,N2,exp; v1,1591990,,静かにするように気をつけなさい。,See to it that you keep quiet.
 1fd3fc74f0,金魚,きんぎょ,kingyo,goldfish,N2,n,1242750,,金魚に餌をやってるの。,I'm feeding the goldfish.
 e20620f561,区域,くいき,kuiki,limits; boundary; domain; zone; sphere; territory,N2,n,1244090,,駐車禁止区域に車を止めてはいけません。,You must not park your car in a no parking zone.
@@ -870,7 +870,7 @@ bcd62b733c,生存,せいぞん,seizon,existence; being; survival,N2,n; vs; vi,13
 f81222045a,政党,せいとう,seitou,(member of) political party,N2,n,1376060,,２つのグループが団結して１つの政党になった。,Two groups united to form a party.
 55527ab494,生年月日,せいねんがっぴ,seinengappi,birth date,N2,n,1379410,,生年月日は１９６０年２月１４日です。,"I was born on February 14, 1960."
 909e6bb3f1,性能,せいのう,seinou,ability; efficiency,N2,n,1375470,,この車はあの車より性能がよい。,This car has a better performance than that one.
-c99bd9459c,整備,せいび,seibi,adjustment; completion; consolidation,N2,n; vs; vt,1376240,,車はいつも整備しておきなさい。,You should always keep your car in good order.
+c99bd9459c,整備,せいび,seibi,maintenance; servicing; putting in order,N2,n; vs; vt,1376240,,車はいつも整備しておきなさい。,You should always keep your car in good order.
 649455971d,成分,せいぶん,seibun,ingredient; component; composition,N2,n,1375860,,子宮内の羊水は、海水とほぼ同じ成分だそうです。,They say amniotic fluid has roughly the same composition as sea water.
 d46254efba,性別,せいべつ,seibetsu,distinction by sex; sex; gender,N2,n,1375520,,国籍や性別または職業などで人を差別してはいけない。,"Don't discriminate against people based on nationality, gender, or occupation."
 56ed867118,正方形,せいほうけい,seihoukei,square,N2,n; adj-no,1377920,,正方形は４つの同じ長さの辺をもつ。,A square has four equal sides.
@@ -996,7 +996,7 @@ a0ca1d13fa,足袋,たび,tabi,tabi; Japanese socks (with split toe),N2,n,1404920
 311803e490,ダブル,ダブル,daburu,double,N2,n; adj-no,1077110,,ダブルのバスつきの部屋がいいです。,I'd like a double with a bath.
 6861953f14,だます,だます,damasu,to trick; to cheat; to deceive,N2,v5s; vt,1574550,騙す,私は彼女の約束にだまされた。,I was taken in by her promise.
 b74458a2d2,溜まる,たまる,tamaru,to collect; to gather; to save,N2,v5r; vi,1552650,,屋根裏にほこりがたまっていた。,Dust had accumulated in the attic.
-34b4191f3c,ダム,ダム,damu,dumb,N2,n,1077140,,大雨のためにダムが決壊した。,The dam burst owing to the heavy rain.
+34b4191f3c,ダム,ダム,damu,dam,N2,n,1077140,,大雨のためにダムが決壊した。,The dam burst owing to the heavy rain.
 802a1fbd95,溜息,ためいき,tameiki,a sigh,N2,n,1597190,,彼は安心してホッとため息をもらした。,He gave a sigh of relief.
 f3cdef1455,ためらう,ためらう,tamerau,to hesitate,N2,v5u; vt; vi,1573390,躊躇う,質問するのをためらわないでください。,Don't hesitate to ask questions.
 d938167f7c,溜める,ためる,tameru,to amass; to accumulate,N2,v1; vt,1552630,,彼は海外旅行のため金を溜めている。,He is saving money for a trip abroad.
@@ -1155,7 +1155,7 @@ f0857f2b13,点数,てんすう,tensuu,marks; points; score; runs,N2,n,1441660,,�
 440d9c19a8,統一,とういつ,touitsu,unity; consolidation; uniformity,N2,n; vs; vt,1449670,,スコットランドとイングランドの統一は１７０６年に行われた。,The union of Scotland and England took place in 1706.
 b97482a20a,同格,どうかく,doukaku,the same rank; equality; apposition,N2,n; adj-no; adj-na,1452000,,,
 65b778089c,峠,とうげ,touge,ridge; (mountain) pass; difficult part,N2,n; n-suf,1454420,,患者さんは峠を越しました。,The patient got over the critical stage.
-b4e3b45b3f,統計,とうけい,toukei,scattering; a scatter; dispersion,N2,n; vs; vt,1449710,,統計はすべてを物語るとは限らない。,Statistics don't always tell the whole story.
+b4e3b45b3f,統計,とうけい,toukei,statistics,N2,n; vs; vt,1449710,,統計はすべてを物語るとは限らない。,Statistics don't always tell the whole story.
 de68433b8d,動作,どうさ,dousa,action; movements; motions; bearing; behaviour; manners,N2,n,1451350,,それはWindowsでしか動作しない。,It only works on Windows.
 83987ab2dc,東西,とうざい,touzai,East and West; whole country,N2,n; adj-no,1447910,,この国では東西の文化が交じり合っている。,Cultures of the East and the West are mixed in this country.
 9ba1ff86d6,当日,とうじつ,toujitsu,appointed day; very day,N2,n; adv,1449210,,彼は当日借り着をした。,He rented the garment for the day.
@@ -1486,7 +1486,7 @@ c1b3dfd7f4,平凡,へいぼん,heibon,common; commonplace; ordinary; mediocre,N2
 88886a432e,平野,へいや,heiya,plain; open field,N2,n,1508030,,私たちは山の上から平野を見下ろした。,We looked down on the plain from the hilltop.
 0aa3c83853,凹む,へこむ,hekomu,to be dented; to be indented; to yield to; to give; to sink; to collapse; to cave in; to be snubbed,N2,v5m; vi,1179200,,車、凹んでるよ。,The car is dented.
 5e99c7d855,へそ,へそ,heso,navel; belly-button,N2,n,1571170,臍,彼は臍を固めて一世一代の大事業に乗り出した。,He resolved to embark on a once-in-a-lifetime enterprise.
-a2d96b6d4b,隔てる,へだてる,hedateru,to be shut out,N2,v1; vt,1206360,,彼は私たちと道を隔てた反対側に住んでいます。,He lives across the street from us.
+a2d96b6d4b,隔てる,へだてる,hedateru,to separate; to isolate,N2,v1; vt,1206360,,彼は私たちと道を隔てた反対側に住んでいます。,He lives across the street from us.
 27127be764,別荘,べっそう,bessou,holiday house; villa,N2,n,1509970,,彼女は海辺に別荘を持っている。,She has a cottage by the sea.
 d75bb986c5,別々,べつべつ,betsubetsu,separately; individually,N2,adj-no; adj-na; n,1603290,,サミとライラは別々の部屋で寝た。,Sami and Layla slept in separate bedrooms.
 55a812679e,ベテラン,ベテラン,beteran,veteran,N2,n; adj-no,1119700,,父はこの道２０年のベテランです。,My father has been doing this job for twenty years.
@@ -1510,7 +1510,7 @@ f48b6d18cb,方程式,ほうていしき,houteishiki,equation,N2,n,1517060,,以�
 a82d4898b1,防犯,ぼうはん,bouhan,prevention of crime,N2,n; adj-no,1520570,,防犯のために登下校時は、名札を外してください。,"In order to prevent crime, please take off your name tag when travelling to and from school."
 e9cdfd4e18,方面,ほうめん,houmen,"direction; district; field (e.g., of study)",N2,n; n-suf,1517100,,兄はあなたと同じ方面の仕事をしています。,My brother is in the same line of business as you are.
 5132190319,坊や,ぼうや,bouya,boy,N2,n,1519060,,坊や、おかあさんは何処だい？,"Where is your mother, boy?"
-f28930bb60,放る,ほうる,houru,to let go,N2,v5r; vt,1516530,,その車は何週間も放ってある。,The car has been kicking around the roadside for weeks.
+f28930bb60,放る,ほうる,houru,to throw; to let go,N2,v5r; vt,1516530,,その車は何週間も放ってある。,The car has been kicking around the roadside for weeks.
 c8370d28b0,ボーナス,ボーナス,boonasu,bonus,N2,n,1123520,,ボーナス全部を買い物と旅行に使ってしまった。,I blew my whole bonus on shopping and travel.
 4bbdbe5413,朗らか,ほがらか,hogaraka,brightness; cheerfulness; melodious,N2,adj-na,1560710,,彼はいつも朗らかだ。,He is always cheerful.
 a5d2ff7c14,牧場,ぼくじょう,bokujou,farm (livestock); pasture land; meadow; grazing land,N2,n,1584250,,あなたの牧場は何エーカーありますか。,What is the acreage of your ranch?

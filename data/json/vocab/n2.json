@@ -20139,8 +20139,8 @@
     "reading": "きる",
     "romaji": "kiru",
     "meanings": [
-      "to behead",
-      "to murder"
+      "to cut down (with a sword)",
+      "to slay"
     ],
     "level": "N2",
     "pos": [
@@ -43201,9 +43201,9 @@
     "reading": "せいび",
     "romaji": "seibi",
     "meanings": [
-      "adjustment",
-      "completion",
-      "consolidation"
+      "maintenance",
+      "servicing",
+      "putting in order"
     ],
     "level": "N2",
     "pos": [
@@ -49462,7 +49462,7 @@
     "reading": "ダム",
     "romaji": "damu",
     "meanings": [
-      "dumb"
+      "dam"
     ],
     "level": "N2",
     "pos": [
@@ -58013,9 +58013,7 @@
     "reading": "とうけい",
     "romaji": "toukei",
     "meanings": [
-      "scattering",
-      "a scatter",
-      "dispersion"
+      "statistics"
     ],
     "level": "N2",
     "pos": [
@@ -75677,7 +75675,8 @@
     "reading": "へだてる",
     "romaji": "hedateru",
     "meanings": [
-      "to be shut out"
+      "to separate",
+      "to isolate"
     ],
     "level": "N2",
     "pos": [
@@ -76823,6 +76822,7 @@
     "reading": "ほうる",
     "romaji": "houru",
     "meanings": [
+      "to throw",
       "to let go"
     ],
     "level": "N2",
