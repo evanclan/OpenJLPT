@@ -26,7 +26,7 @@ function build() {
       meanings TEXT NOT NULL, level TEXT NOT NULL,
       pos TEXT NOT NULL DEFAULT '[]', jmdict_id INTEGER,
       other_forms TEXT NOT NULL DEFAULT '[]', other_readings TEXT NOT NULL DEFAULT '[]',
-      examples TEXT NOT NULL DEFAULT '[]'
+      examples TEXT NOT NULL DEFAULT '[]', senses TEXT NOT NULL DEFAULT '[]'
     );
     CREATE TABLE kanji (
       character TEXT PRIMARY KEY, level TEXT NOT NULL,
@@ -52,8 +52,8 @@ function build() {
   `);
 
   const insV = db.prepare(
-    `INSERT INTO vocab (id, word, reading, romaji, meanings, level, pos, jmdict_id, other_forms, other_readings, examples)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?)`,
+    `INSERT INTO vocab (id, word, reading, romaji, meanings, level, pos, jmdict_id, other_forms, other_readings, examples, senses)
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`,
   );
   const insK = db.prepare(
     `INSERT INTO kanji (character, level, strokes, grade, freq, radical, radical_number, onyomi, kunyomi, nanori, meanings, words, supplementary)
@@ -73,7 +73,7 @@ function build() {
       const lc = level.toLowerCase();
       for (const v of readJson(join(DATA_DIR, 'json', 'vocab', `${lc}.json`))) {
         insV.run(v.id, v.word, v.reading, v.romaji, json(v.meanings), v.level, json(v.pos), v.jmdict_id ?? null,
-          json(v.other_forms), json(v.other_readings), json(v.examples));
+          json(v.other_forms), json(v.other_readings), json(v.examples), json(v.senses));
         nv++;
       }
       for (const k of readJson(join(DATA_DIR, 'json', 'kanji', `${lc}.json`))) {

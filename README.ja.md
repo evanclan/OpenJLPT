@@ -6,7 +6,7 @@
 
 **JLPT（日本語能力試験）N5〜N1 の学習用リストにある語彙・漢字・文法を、JMdict で検証して整えた無料のオープンデータ**
 
-<!-- counts:line -->語彙 7,811 語 · 漢字 2,383 字 · 文法 526 項目 · 語彙の 93% にふりがなつき例文<!-- /counts:line --><br>
+<!-- counts:line -->語彙 7,808 語 · 漢字 2,383 字 · 文法 526 項目 · 語彙の 93% にふりがなつき例文<!-- /counts:line --><br>
 **JSON**・**CSV**・**SQLite**・**Anki デッキ**・**Yomitan** 辞書、**npm** / **PyPI** パッケージで提供しています。
 
 [![CI](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml/badge.svg)](https://github.com/evanclan/OpenJLPT/actions/workflows/ci.yml)
@@ -45,10 +45,10 @@
 |:---:|---:|---:|---:|
 | **N5** | 674 | 84 | 81 |
 | **N4** | 630 | 169 | 98 |
-| **N3** | 1,659 | 387 | 101 |
-| **N2** | 1,778 | 398 | 123 |
+| **N3** | 1,658 | 387 | 101 |
+| **N2** | 1,776 | 398 | 123 |
 | **N1** | 3,070 | 1,345 | 123 |
-| **合計** | **7,811** | **2,383** | **526** |
+| **合計** | **7,808** | **2,383** | **526** |
 <!-- /counts:table -->
 
 ## 使い方
@@ -68,7 +68,7 @@ const n5 = await fetch('https://cdn.jsdelivr.net/gh/evanclan/OpenJLPT@main/data/
 ### JavaScript / TypeScript
 
 ```ts
-// npm install openjlpt
+// npm install github:evanclan/OpenJLPT
 import { findWord, findKanji, searchVocab, getGrammar } from 'openjlpt';
 
 findWord('食べる');      // { reading: 'たべる', level: 'N5', pos: ['v1', 'vt'], examples: [...] }
@@ -80,7 +80,7 @@ getGrammar('N3');        // N3 の文法 101 項目
 ### Python
 
 ```python
-# pip install openjlpt
+# pip install git+https://github.com/evanclan/OpenJLPT
 from openjlpt import find_word, query
 
 find_word("食べる").meanings   # ['to eat']

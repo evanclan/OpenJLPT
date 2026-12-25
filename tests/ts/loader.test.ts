@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
+  miscLabels,
   toRubyHtml,
   findGrammar,
   findKanji,
@@ -150,4 +151,11 @@ test('full-width wave dash and sample edge cases', () => {
 test('toRubyHtml renders furigana notation as escaped ruby', () => {
   assert.equal(toRubyHtml('{彼|かれ}は<b>{本|ほん}を'), '<ruby>彼<rt>かれ</rt></ruby>は&lt;b&gt;<ruby>本<rt>ほん</rt></ruby>を');
   assert.equal(toRubyHtml('ありがとう'), 'ありがとう');
+});
+
+test('words carry their full dictionary senses, with legends for the codes', () => {
+  const v = findWord('掛け')!;
+  assert.ok(v.senses!.length > 3); // not just "credit"
+  assert.ok(v.senses!.some((s) => s.glosses.some((g) => /hanger|hook/.test(g))));
+  assert.equal(miscLabels().col, 'colloquial');
 });

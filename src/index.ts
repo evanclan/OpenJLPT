@@ -28,6 +28,17 @@ export interface Example {
   tatoeba_id?: number;
 }
 
+/** One dictionary sense of a word, from JMdict. */
+export interface Sense {
+  glosses: string[];
+  /** Part-of-speech codes (see `posLabels`). */
+  pos: string[];
+  /** Usage codes such as `uk` (usually written in kana); see `miscLabels`. */
+  misc?: string[];
+  /** Usage note. */
+  note?: string;
+}
+
 export interface Vocab {
   /** Stable ID (10 hex digits), assigned once and kept across data updates. */
   id: string;
@@ -36,6 +47,7 @@ export interface Vocab {
   reading: string;
   /** Hepburn romanization of the reading, without macrons. */
   romaji: string;
+  /** Short study glosses, most important first; `senses` has the full dictionary entry. */
   meanings: string[];
   level: Level;
   /** JMdict part-of-speech codes (see `posLabels`). */
@@ -44,6 +56,8 @@ export interface Vocab {
   jmdict_id?: number;
   other_forms?: string[];
   other_readings?: string[];
+  /** Every JMdict sense for this spelling and reading, in dictionary order. */
+  senses?: Sense[];
   /** Example sentences from Tatoeba (CC BY 2.0 FR). */
   examples?: Example[];
 }
@@ -281,6 +295,9 @@ export const meta = (): Meta => readJson<Meta>('meta.json');
 
 /** Descriptions of the JMdict part-of-speech codes used in `Vocab.pos`, e.g. `v1` → "Ichidan verb". */
 export const posLabels = (): Record<string, string> => readJson<Record<string, string>>('pos.json');
+
+/** Descriptions of the JMdict usage codes used in `Sense.misc`, e.g. `col` → "colloquial". */
+export const miscLabels = (): Record<string, string> => readJson<Record<string, string>>('misc.json');
 
 const HTML_ESCAPES: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const escapeHtml = (s: string) => s.replace(/[&<>"']/g, (c) => HTML_ESCAPES[c]);
