@@ -80,6 +80,11 @@ jobs:
             README.md
             README.ja.md
 
+      - name: Explain a blocked PR
+        if: failure() && steps.pr.outcome == 'failure'
+        run: |
+          echo "::error::The rebuilt data is on the data/monthly-refresh branch, but Actions may not open PRs here. Enable Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests', or open it yourself: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/compare/data/monthly-refresh?expand=1"
+
       - name: Run CI on the refresh PR
         if: env.ON_DEFAULT_BRANCH == 'true' && steps.pr.outputs.pull-request-number != ''
         run: gh workflow run ci.yml --ref data/monthly-refresh

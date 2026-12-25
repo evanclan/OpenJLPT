@@ -64,3 +64,8 @@ test('examples carry furigana when every kanji can be read', () => {
   // 毎日 has no known reading here, so that sentence stays without furigana.
   assert.equal(ex.find((e) => e.ja === '毎日本を読みます。')?.furigana, undefined);
 });
+
+test('excluded sentences are never used', () => {
+  const without = new ExampleIndex(new Map(), dir, undefined, new Set([103]));
+  assert.ok(!without.find({ forms: ['読む'], readings: ['よむ'], level: 'N5' }, 5).some((e) => e.tatoeba_id === 103));
+});

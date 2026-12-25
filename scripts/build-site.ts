@@ -20,9 +20,10 @@ import { POS_SHORT } from './lib/pos.ts';
 // Data
 
 interface Example { ja: string; furigana?: string; en: string; tatoeba_id?: number }
+interface Sense { glosses: string[]; pos: string[]; misc?: string[]; note?: string }
 interface Vocab {
   id: string; word: string; reading: string; romaji: string; meanings: string[]; level: Level;
-  pos?: string[]; jmdict_id?: number; other_forms?: string[]; other_readings?: string[]; examples?: Example[];
+  pos?: string[]; jmdict_id?: number; other_forms?: string[]; other_readings?: string[]; examples?: Example[]; senses?: Sense[];
 }
 interface Kanji {
   character: string; level: Level; strokes: number | null; grade: number | null; freq: number | null;
@@ -52,6 +53,7 @@ for (const level of LEVEL_NAMES) {
 const allVocab = [...vocab.values()].flat();
 const allKanji = [...kanji.values()].flat();
 const allGrammar = [...grammar.values()].flat();
+const miscLabels: Record<string, string> = readJson(join(DATA_DIR, 'json', 'misc.json'));
 const posLabels: Record<string, string> = readJson(join(DATA_DIR, 'json', 'pos.json'));
 const meta = readJson<{ version: string; counts: Record<string, Record<string, number>>; sources?: Record<string, { created?: string }> }>(
   join(DATA_DIR, 'json', 'meta.json'),
@@ -280,6 +282,21 @@ const exampleList = (examples: Example[] | undefined) =>
         .join('')}</ul>`
     : '<p class="muted">No example sentence yet.</p>';
 
+/** The full JMdict entry, when it says more than the short study glosses above it. */
+const sensesList = (v: Vocab) => {
+  const senses = v.senses ?? [];
+  const short = new Set(v.meanings);
+  if (!senses.some((s) => s.glosses.some((g) => !short.has(g)))) return '';
+  const items = senses.map((s, i) => {
+    const pos = s.pos.join() === senses[i - 1]?.pos.join() ? [] : s.pos.map((p) => POS_SHORT[p] ?? posLabels[p] ?? p);
+    const notes = [...(s.misc ?? []).map((c) => miscLabels[c] ?? c), ...(s.note ? [s.note] : [])];
+    return `<li>${pos.length ? `<div class="sense-pos">${esc([...new Set(pos)].join(', '))}</div>` : ''}${esc(s.glosses.join('; '))}${
+      notes.length ? ` <span class="muted small">(${esc(notes.join('; '))})</span>` : ''
+    }</li>`;
+  });
+  return `<h2>All meanings</h2><ol class="senses">${items.join('')}</ol>`;
+};
+
 const jsonBlock = (entry: unknown, snippet: string) => `<details class="json"><summary>Use this entry in code</summary>
 <pre><code>${esc(snippet)}</code></pre>
 <pre><code>${esc(JSON.stringify(entry, null, 2))}</code></pre></details>`;
@@ -329,6 +346,7 @@ ${pos ? `<div class="chips">${pos}</div>` : ''}
 ${also}
 ${examplesHeading(v.examples)}
 ${exampleList(v.examples)}
+${sensesList(v)}
 </section>
 <aside>
 ${kanjiCards ? `<h2>Kanji</h2><div class="kanji-links">${kanjiCards}</div>` : ''}
@@ -551,7 +569,8 @@ function homePage(): void {
 </div>
 <h2>Built for developers</h2>
 <p class="muted">The same data powers this site and can power your app: free to use, including commercially, under CC BY-SA 4.0.</p>
-<pre><code>npm install openjlpt        # or: pip install openjlpt
+<pre><code>npm install github:evanclan/OpenJLPT
+# or: pip install git+https://github.com/evanclan/OpenJLPT
 
 import { findWord, getGrammar } from 'openjlpt';
 findWord('食べる');   // { reading: 'たべる', level: 'N5', pos: ['v1','vt'], examples: [...] }
@@ -633,7 +652,7 @@ ${LEVEL_NAMES.map((l) => `<tr><td>${lvl(l)}</td>${(['vocab', 'kanji', 'grammar']
 <p>Every file is served by jsDelivr — fetch it straight from a browser app:</p>
 <pre><code>const n5 = await fetch('${cdn}/data/json/vocab/n5.json').then(r =&gt; r.json());</code></pre>
 <h2>JavaScript / TypeScript</h2>
-<pre><code>npm install openjlpt
+<pre><code>npm install github:evanclan/OpenJLPT
 
 import { getVocab, findWord, findKanji, searchVocab, getGrammar } from 'openjlpt';
 getVocab('N5');            // ${meta.counts.vocab.N5} words, fully typed
@@ -643,7 +662,7 @@ getGrammar('N3');          // ${meta.counts.grammar.N3} grammar points
 
 npx openjlpt 食べる         # command-line lookup (also: kanji, grammar, quiz, random)</code></pre>
 <h2>Python</h2>
-<pre><code>pip install openjlpt
+<pre><code>pip install git+https://github.com/evanclan/OpenJLPT
 
 from openjlpt import get_vocab, find_word, search_vocab, query
 find_word("食べる").meanings          # ['to eat']

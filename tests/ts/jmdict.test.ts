@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { JmdictIndex, bestFit, parseJmdict, stems } from '../../scripts/lib/jmdict.ts';
+import { JmdictIndex, bestFit, parseJmdict, sensesFor, stems } from '../../scripts/lib/jmdict.ts';
 
 // Trimmed copies of real JMdict entries.
 const XML = `<JMdict>
@@ -38,4 +38,13 @@ test('bestFit: ties go to the entry whose first sense fits', () => {
   const fit = bestFit(index.entriesWithKanji('角'), stems(['horn']));
   assert.equal(fit?.e.seq, 1206120); // つの, not かく's constellation sense
   assert.equal(bestFit(index.entriesWithKanji('角'), stems(['bicycle'])), undefined);
+});
+
+test('sensesFor: restricted and vulgar senses are left out', () => {
+  const { entries: [e] } = parseJmdict(`<JMdict><entry><ent_seq>1000001</ent_seq>
+<k_ele><keb>汚す</keb></k_ele><r_ele><reb>よごす</reb></r_ele><r_ele><reb>けがす</reb></r_ele>
+<sense><stagr>よごす</stagr><pos>&v5s;</pos><gloss>to soil</gloss></sense>
+<sense><stagr>けがす</stagr><s_inf>formal</s_inf><gloss>to disgrace</gloss></sense>
+<sense><misc>&vulg;</misc><gloss>crude</gloss></sense></entry></JMdict>`);
+  assert.deepEqual(sensesFor(e, '汚す', 'けがす').map((s) => [s.gloss, s.pos, s.info]), [[['to disgrace'], ['v5s'], 'formal']]);
 });

@@ -28,6 +28,7 @@ from ._data import (
     kanji_in,
     levels,
     meta,
+    misc_labels,
     normalize,
     pos_labels,
     sample,
@@ -35,7 +36,7 @@ from ._data import (
     search_vocab,
     to_ruby_html,
 )
-from ._models import Example, Grammar, Kanji, Level, Vocab
+from ._models import Example, Grammar, Kanji, Level, Sense, Vocab
 from ._sqlite import connect, db_path, query
 
 __version__ = "0.3.0"
@@ -60,12 +61,14 @@ __all__ = [
     "Level",
     "levels",
     "meta",
+    "misc_labels",
     "normalize",
     "pos_labels",
     "query",
     "sample",
     "search_grammar",
     "search_vocab",
+    "Sense",
     "to_ruby_html",
     "Vocab",
 ]

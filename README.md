@@ -17,7 +17,7 @@
 [🃏 Anki decks](https://evanclan.github.io/OpenJLPT/data.html#anki) ·
 [📖 Yomitan dictionary](https://evanclan.github.io/OpenJLPT/data.html#yomitan) ·
 [🔍 What level is this text?](https://evanclan.github.io/OpenJLPT/analyzer.html)<br>
-**Developers:** `npm i openjlpt` · `pip install openjlpt` ·
+**Developers:** [JavaScript](#javascript--typescript) · [Python](#python) · [CLI](#command-line) ·
 [JSON / CSV / SQLite](#download) · [API](#api-at-a-glance) ·
 **[日本語](https://github.com/evanclan/OpenJLPT/blob/main/README.ja.md)**
 
@@ -77,8 +77,10 @@ Each word appears once, at the easiest level that lists it. The counts come from
 ### JavaScript / TypeScript
 
 ```bash
-npm install openjlpt
+npm install github:evanclan/OpenJLPT
 ```
+
+(Version 0.3 isn't on the npm registry yet; this installs it from GitHub under the same name, `openjlpt`.)
 
 ```ts
 import { findWord, findKanji, searchVocab, getGrammar, kanjiIn } from 'openjlpt';
@@ -101,8 +103,10 @@ const n4 = await fetch('https://cdn.jsdelivr.net/gh/evanclan/OpenJLPT@main/data/
 ### Python
 
 ```bash
-pip install openjlpt
+pip install git+https://github.com/evanclan/OpenJLPT
 ```
+
+(PyPI still has 0.1, which lacks the grammar, search and SQLite functions below.)
 
 ```python
 from openjlpt import find_word, search_vocab, get_grammar, query
@@ -116,7 +120,7 @@ query("SELECT word, reading FROM vocab WHERE level = 'N5' LIMIT 2")
 ### Command line
 
 ```console
-$ npx openjlpt 食べる          # or: pip install openjlpt && openjlpt 食べる
+$ npx openjlpt 食べる          # after either install above; the Python package adds `openjlpt` too
 [N5] 食べる たべる taberu
    to eat
    Ichidan verb, transitive verb
@@ -149,7 +153,7 @@ WHERE vocab_fts MATCH 'weather';
 | `kanjiIn(text)` | `kanji_in(text)` | the JLPT kanji in a text, in order |
 | `getGrammar(level?)` · `getGrammarById(id)` | `get_grammar(level)` · `get_grammar_by_id(id)` | grammar points |
 | `findGrammar(pattern)` · `searchGrammar(q)` | `find_grammar(pattern)` · `search_grammar(q)` | grammar lookup and search |
-| `meta()` · `posLabels()` | `meta()` · `pos_labels()` | counts, source versions · part-of-speech legend |
+| `meta()` · `posLabels()` · `miscLabels()` | `meta()` · `pos_labels()` · `misc_labels()` | counts, source versions · legends for part-of-speech and usage codes |
 | `sample(items, n)` | `sample(items, n, rng)` | random picks for flashcards and quizzes |
 | `toRubyHtml(furigana)` | `to_ruby_html(furigana)` | an example's furigana as `<ruby>` HTML |
 | — | `query(sql, params)` · `connect()` | the bundled SQLite database (read-only) |
@@ -197,7 +201,8 @@ Every entry is validated against the [JSON Schemas](https://github.com/evanclan/
 |---|---|
 | `id` | Stable ID. It is assigned once and frozen in [`sources/ids.lock.json`](https://github.com/evanclan/OpenJLPT/blob/main/sources/ids.lock.json), so it survives spelling and reading fixes. |
 | `word` · `reading` · `romaji` | Headword, kana reading (kana-only words read as themselves), and Hepburn romaji without macrons (`toukyou`). |
-| `meanings` | English glosses, most important first. |
+| `meanings` | Short English glosses for study, most important first. |
+| `senses` | The word's full JMdict entry: every sense with its own `glosses`, `pos`, and usage codes in `misc` ([legend](https://github.com/evanclan/OpenJLPT/blob/main/data/json/misc.json): `uk` means "usually written in kana"). |
 | `pos` · `jmdict_id` | JMdict part-of-speech codes for the matching sense ([legend](https://github.com/evanclan/OpenJLPT/blob/main/data/json/pos.json): `v1` means "Ichidan verb"), and the JMdict entry number. |
 | `other_forms` · `other_readings` | Other spellings (あさって → 明後日) and readings (四 → よん). Optional. |
 | `examples` | Up to two Tatoeba sentences, with `tatoeba_id` for attribution. Optional. |
@@ -309,7 +314,6 @@ them are approximations, not a guarantee of what appears on the test.
 
 ## Roadmap
 
-- [ ] Richer English meanings from JMdict alongside Waller's short glosses
 - [ ] Audio (native or TTS)
 - [ ] More example sentences for grammar points
 

@@ -8,7 +8,7 @@ import re
 from functools import lru_cache
 from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple, TypeVar, Union
 
-from ._models import Example, Grammar, Kanji, Level, Vocab
+from ._models import Example, Grammar, Kanji, Level, Sense, Vocab
 
 levels: List[Level] = ["N5", "N4", "N3", "N2", "N1"]
 """All JLPT levels, ordered from beginner to advanced."""
@@ -65,6 +65,10 @@ def _to_vocab(raw: dict) -> Vocab:
         other_forms=raw.get("other_forms", []),
         other_readings=raw.get("other_readings", []),
         examples=_examples(raw),
+        senses=[
+            Sense(glosses=s["glosses"], pos=s.get("pos", []), misc=s.get("misc", []), note=s.get("note"))
+            for s in raw.get("senses") or []
+        ],
     )
 
 
@@ -289,6 +293,12 @@ def meta() -> Dict[str, Any]:
 def pos_labels() -> Dict[str, str]:
     """Descriptions of the JMdict part-of-speech codes used in ``Vocab.pos`` (``v1`` → "Ichidan verb")."""
     return _read_json("pos.json")
+
+
+@lru_cache(maxsize=None)
+def misc_labels() -> Dict[str, str]:
+    """Descriptions of the JMdict usage codes used in ``Sense.misc`` (``col`` → "colloquial")."""
+    return _read_json("misc.json")
 
 
 _RUBY = re.compile(r"\{([^|{}]+)\|([^|{}]+)\}")

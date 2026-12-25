@@ -41,6 +41,13 @@ A correction can also move a word to another level (`"set": {"level": "N5"}`); t
 clear-cut cases such as basic greetings that Waller's lists place above N5. The build fails if a
 correction no longer matches any card, so the file can't go stale silently.
 
+If the build links a card to the wrong homonym, pin the right JMdict entry with
+`"set": {"jmdict_id": 2137720}`.
+
+`sources/corrections/examples.json` lists Tatoeba sentences never to use, by `tatoeba_id`, each with a
+reason. It is for sentences that are wrong, that take a side in a political dispute (whichever side),
+or that demean people. Sentences that merely mention a difficult topic (戦争, 死刑) stay.
+
 ## Development setup
 
 ```bash
