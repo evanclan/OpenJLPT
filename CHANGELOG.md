@@ -5,6 +5,12 @@ All notable changes to OpenJLPT are documented here. The format follows
 [semantic versioning](https://semver.org/). Data changes that alter field names or meanings
 count as breaking.
 
+## [0.3.1] — Unreleased
+
+### Changed
+- First release on npm, and the first on PyPI since 0.1.0: install with `npm install openjlpt` or
+  `pip install openjlpt`. The data and the APIs are the same as in 0.3.0.
+
 ## [0.3.0] — 2026-12-25
 
 A big data-quality release: every word is verified against JMdict, grammar grows from 100 to
@@ -80,6 +86,7 @@ A big data-quality release: every word is verified against JMdict, grammar grows
 - N5–N1 vocabulary and kanji as JSON, CSV and SQLite; Tatoeba example sentences; npm loader;
   Python package on PyPI.
 
+[0.3.1]: https://github.com/evanclan/OpenJLPT/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/evanclan/OpenJLPT/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/evanclan/OpenJLPT/commit/c42fd9f
 [0.1.0]: https://github.com/evanclan/OpenJLPT/commit/b1bd4c5
