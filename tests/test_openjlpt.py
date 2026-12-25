@@ -7,6 +7,7 @@ import sqlite3
 import pytest
 
 from openjlpt import (
+    misc_labels,
     to_ruby_html,
     Example,
     Grammar,
@@ -191,3 +192,10 @@ def test_entries_are_hashable_and_levels_normalized():
 def test_to_ruby_html_escapes_and_renders():
     assert to_ruby_html("{彼|かれ}は<b>{本|ほん}を") == "<ruby>彼<rt>かれ</rt></ruby>は&lt;b&gt;<ruby>本<rt>ほん</rt></ruby>を"
     assert to_ruby_html("ありがとう") == "ありがとう"
+
+
+def test_words_carry_full_dictionary_senses():
+    v = find_word("掛け")
+    assert len(v.senses) > 3
+    assert any("hanger" in g for s in v.senses for g in s.glosses)
+    assert misc_labels()["col"] == "colloquial"
