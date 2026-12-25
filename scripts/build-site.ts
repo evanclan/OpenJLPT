@@ -569,8 +569,8 @@ function homePage(): void {
 </div>
 <h2>Built for developers</h2>
 <p class="muted">The same data powers this site and can power your app: free to use, including commercially, under CC BY-SA 4.0.</p>
-<pre><code>npm install github:evanclan/OpenJLPT
-# or: pip install git+https://github.com/evanclan/OpenJLPT
+<pre><code>npm install openjlpt
+# or: pip install openjlpt
 
 import { findWord, getGrammar } from 'openjlpt';
 findWord('食べる');   // { reading: 'たべる', level: 'N5', pos: ['v1','vt'], examples: [...] }
@@ -652,7 +652,7 @@ ${LEVEL_NAMES.map((l) => `<tr><td>${lvl(l)}</td>${(['vocab', 'kanji', 'grammar']
 <p>Every file is served by jsDelivr — fetch it straight from a browser app:</p>
 <pre><code>const n5 = await fetch('${cdn}/data/json/vocab/n5.json').then(r =&gt; r.json());</code></pre>
 <h2>JavaScript / TypeScript</h2>
-<pre><code>npm install github:evanclan/OpenJLPT
+<pre><code>npm install openjlpt
 
 import { getVocab, findWord, findKanji, searchVocab, getGrammar } from 'openjlpt';
 getVocab('N5');            // ${meta.counts.vocab.N5} words, fully typed
@@ -662,7 +662,7 @@ getGrammar('N3');          // ${meta.counts.grammar.N3} grammar points
 
 npx openjlpt 食べる         # command-line lookup (also: kanji, grammar, quiz, random)</code></pre>
 <h2>Python</h2>
-<pre><code>pip install git+https://github.com/evanclan/OpenJLPT
+<pre><code>pip install openjlpt
 
 from openjlpt import get_vocab, find_word, search_vocab, query
 find_word("食べる").meanings          # ['to eat']

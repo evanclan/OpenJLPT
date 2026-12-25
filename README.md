@@ -77,10 +77,8 @@ Each word appears once, at the easiest level that lists it. The counts come from
 ### JavaScript / TypeScript
 
 ```bash
-npm install github:evanclan/OpenJLPT
+npm install openjlpt
 ```
-
-(Version 0.3 isn't on the npm registry yet; this installs it from GitHub under the same name, `openjlpt`.)
 
 ```ts
 import { findWord, findKanji, searchVocab, getGrammar, kanjiIn } from 'openjlpt';
@@ -103,10 +101,8 @@ const n4 = await fetch('https://cdn.jsdelivr.net/gh/evanclan/OpenJLPT@main/data/
 ### Python
 
 ```bash
-pip install git+https://github.com/evanclan/OpenJLPT
+pip install openjlpt
 ```
-
-(PyPI still has 0.1, which lacks the grammar, search and SQLite functions below.)
 
 ```python
 from openjlpt import find_word, search_vocab, get_grammar, query

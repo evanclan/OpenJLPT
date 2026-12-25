@@ -68,7 +68,7 @@ const n5 = await fetch('https://cdn.jsdelivr.net/gh/evanclan/OpenJLPT@main/data/
 ### JavaScript / TypeScript
 
 ```ts
-// npm install github:evanclan/OpenJLPT
+// npm install openjlpt
 import { findWord, findKanji, searchVocab, getGrammar } from 'openjlpt';
 
 findWord('食べる');      // { reading: 'たべる', level: 'N5', pos: ['v1', 'vt'], examples: [...] }
@@ -80,7 +80,7 @@ getGrammar('N3');        // N3 の文法 101 項目
 ### Python
 
 ```python
-# pip install git+https://github.com/evanclan/OpenJLPT
+# pip install openjlpt
 from openjlpt import find_word, query
 
 find_word("食べる").meanings   # ['to eat']

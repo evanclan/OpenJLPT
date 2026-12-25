@@ -9,7 +9,7 @@ authors:
 repository-code: "https://github.com/evanclan/OpenJLPT"
 url: "https://evanclan.github.io/OpenJLPT/"
 license: CC-BY-SA-4.0
-version: 0.3.0
+version: 0.3.1
 date-released: 2026-12-25
 keywords:
   - JLPT
