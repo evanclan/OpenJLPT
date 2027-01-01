@@ -2,7 +2,7 @@ id,word,reading,romaji,meanings,level,pos,jmdict_id,other_forms,example_ja,examp
 c3b1f16454,愛,あい,ai,love,N3,n; n-suf,1150410,,愛とは夢にまで彼女を見ることだ。,Love is seeing her in your dreams.
 d2ac37bee3,挨拶,あいさつ,aisatsu,greeting; salutation,N3,n; vs; vi,1151120,,彼女はにっこり挨拶をした。,She greeted us with a smile.
 0cb7e80d4c,愛情,あいじょう,aijou,love; affection,N3,n; adj-no,1150860,,とりわけ子供たちは愛情を必要とする。,"Above all, children need love."
-7d26b9a262,合図,あいず,aizu,sign; signal,N3,n; vs; vt; vi,1284930,,すぐにゴーの合図をしてください。,Give us the sign to go soon.
+7d26b9a262,合図,あいず,aizu,sign; signal,N3,n; vs; vt; vi,1284930,,彼は私が送った合図に反応した。,He responded to the signal I gave.
 9452242b03,アイスクリーム,アイスクリーム,aisukuriimu,ice cream,N3,n,1013980,,アイスクリームを３つください。,"Give me three ice creams, please."
 41df1c11e3,愛する,あいする,aisuru,to love,N3,vs-s; vt,1150450,,親は子を愛する。,Parents love their children.
 cab1bc201f,相手,あいて,aite,companion; partner; company,N3,n,1401000,,あなたのダンスの相手はだれですか。,Who is your dance partner?
@@ -46,7 +46,7 @@ f1869f9942,泡,あわ,awa,bubble; foam; froth; head on beer,N3,n,1517510,,くだ
 458adfb568,合わせる,あわせる,awaseru,to join together; to be opposite; to face; to unite,N3,v1; vt,1284480,,君の答えを彼の答えと合わせてみなさい。,Check your answers with his.
 e9d213fb20,哀れ,あわれ,aware,helpless; pity; sorrow; grief,N3,n,1150110,,その哀れな子供に彼女は心を痛めた。,Her heart ached for the poor child.
 55bea4f5f3,案,あん,an,plan; suffix meaning draft,N3,n; n-suf,1154770,,どちらの案がよりよいと思いますか。,Which plan do you believe is better?
-1e8e1ca3dc,暗記,あんき,anki,memorization; learning by heart,N3,n; vs; vt,1586910,,昨日は一日中英単語を暗記した。,I learned English words by heart all day yesterday.
+1e8e1ca3dc,暗記,あんき,anki,memorization; learning by heart,N3,n; vs; vt,1586910,,彼はその会話を暗記しようとした。,He tried to memorize the conversation.
 7a5bf31b8a,安定,あんてい,antei,stability; equilibrium,N3,n; vs; vi,1154120,,今日の政治状況はそれほど安定していない。,The current political situation is not very stable.
 8f735b886b,あんなに,あんなに,annani,to that extent; to that degree,N3,adv,1981450,,あんなに怒るなんて彼らしくない。,It's unlike him to get so angry.
 3f1fbec85e,あんまり,あんまり,anmari,not very; not much; remainder; rest,N3,adv,1584930,余り,この手の本はあまり読まない。,I don't read this kind of book much.
@@ -76,7 +76,7 @@ c42fa0cf5f,以前,いぜん,izen,ago; since; before; previous,N3,n-suf,1155150,,
 c435f396e3,至る,いたる,itaru,to come; to arrive,N3,v5r; vi,1311870,,その語は広い意味を持つに至った。,The word has acquired a broad meaning.
 0cbc5fcb97,いち,いち,ichi,market; fair,N3,n,1308080,市,市は月曜ごとに立つ。,The market is held every Monday.
 04d6c4bd44,位置,いち,ichi,place; situation; position; location,N3,n; vs; vi,1587310,位地,私はパレードが見えるいい位置にいた。,I was in a good position to see the parade.
-ec2ddaa910,一時,いちじ,ichiji,moment; time,N3,adv; n; adj-no,1576100,,彼は一時ここに住んでいた。,He lived here for a time.
+ec2ddaa910,一時,いちじ,ichiji,moment; time,N3,adv; n; adj-no,1576100,,彼は一時はロンドンに滞在していた。,He stayed in London for a time.
 cfaaf0ad82,一度に,いちどに,ichidoni,all at once,N3,adv,1609210,,一度に二つのことはできないよ。,I can't do two things at a time.
 56d7bebebd,市場,いちば,ichiba,(the) market (as a concept),N3,n,1308300,,私たちは市場で野菜と魚を買った。,We bought some vegetables and fish at the market.
 634490494f,一家,いっか,ikka,a house; a home; a family; a household,N3,n,1575940,,ジョンソン一家はパーティーをするのが大好きだ。,The Johnsons love to have parties.
@@ -100,7 +100,7 @@ dc23b8e07b,違反,いはん,ihan,violation (of law); transgression; infringement
 fcdd7c0d87,衣服,いふく,ifuku,clothes,N3,n,1158810,,彼らは衣服をほとんど着用しない。,They wear very little clothing.
 da1e1e97a8,居間,いま,ima,living room (western style),N3,n,1231720,,彼らは居間でお茶を飲んでいます。,They are having tea in the living room.
 207f712b62,今に,いまに,imani,before long; even now,N3,adv,1288940,,彼は今にひとかどの人物になるよ。,I'm sure he's going to be somebody someday.
-8e8763b3a8,今にも,いまにも,imanimo,at any time; soon,N3,adv,1288950,,彼女は今にも卒倒しそうだった。,She was on verge of fainting.
+8e8763b3a8,今にも,いまにも,imanimo,at any time; soon,N3,adv,1288950,,彼女は今にも泣き出しそうだった。,She was on the verge of crying.
 15d4ea5f82,否,いや,iya,no; the noes,N3,int,2857380,,いや、当初の考えはそうでした。,Or that was the idea.
 b96dc58373,以来,いらい,irai,since; henceforth,N3,n-suf,1155210,,１９８８年以来トムに会っていません。,I haven't seen Tom since 1988.
 9654422570,依頼,いらい,irai,request; commission; dispatch; dependence; trust,N3,n; vs; vt,1155710,,彼女は私の依頼を断った。,She turned down my request.
@@ -113,9 +113,9 @@ b96dc58373,以来,いらい,irai,since; henceforth,N3,n-suf,1155210,,１９８�
 54d52e6958,言わば,いわば,iwaba,so to speak,N3,adv,1264380,,この犬は言わばうちの家族の一員だ。,"This dog is, so to speak, a member of our family."
 92270be892,いわゆる,いわゆる,iwayuru,the so-called; so to speak,N3,adj-pn,1343150,所謂,これがいわゆる「天ぷら」というものです。,"This is what we call ""tempura""."
 753c588c58,インク,インク,inku,ink,N3,n,1022210,,あなたの名前はインクで書かなければならない。,You must write your name in ink.
-c943d4f77a,印刷,いんさつ,insatsu,printing,N3,n; vs; vt,1168190,,そのニュースは急いで印刷された。,The news was rushed into print.
+c943d4f77a,印刷,いんさつ,insatsu,printing,N3,n; vs; vt,1168190,,この本は英国で印刷された。,This book was printed in England.
 ddedf2e7ba,印象,いんしょう,inshou,impression,N3,n,1168390,,彼女は気の利く女の子である印象を強く受けた。,She struck me as a tactful girl.
-5514dc4a90,引退,いんたい,intai,retire,N3,n; vs; vi,1169610,,彼は商売をたたんで引退した。,He sold his business and retired.
+5514dc4a90,引退,いんたい,intai,retire,N3,n; vs; vi,1169610,,祖父は、再来年引退する予定です。,My grandfather is planning to retire the year after next.
 1c2d4445fd,引用,いんよう,in'you,quotation; citation,N3,n; vs; vt; adj-no,1169660,,ハムレットから１行引用できますか。,Can you quote a line of Hamlet?
 2f4c977989,ウイスキー,ウイスキー,uisukii,whisky,N3,n,1025140,,ウイスキーは紅茶とよく合う。,Whiskey goes very well with tea.
 b73c4e0e07,うがい,うがい,ugai,gargle; rinse mouth,N3,n; vs; vi,1577660,,熱があるので家にいたほうがいい。,"As you have a fever, you'd better stay home."
@@ -134,7 +134,7 @@ e729fb355f,訴える,うったえる,uttaeru,to sue (a person); to resort to; to
 a8a4d2c95f,馬,うま,uma,horse; promoted bishop (shogi),N3,n,1471560,,馬に乗ることができますか？,Can you ride a horse?
 1af1b6c3ed,生まれ,うまれ,umare,birth; birth-place,N3,n,1609350,,私は生まれも育ちも東京だ。,I was born and raised in Tokyo.
 8320d2162f,梅,うめ,ume,plum; plum-tree; lowest (of a three-tier ranking system),N3,n,1473460,,梅の花は今週が見頃です。,The plum blossoms are at their best this week.
-5d48460042,裏切る,うらぎる,uragiru,to betray; to turn traitor to; to double-cross,N3,v5r; vt,1550380,,私は両親の期待を裏切ってきた。,I have been a disappointment to my parents.
+5d48460042,裏切る,うらぎる,uragiru,to betray; to turn traitor to; to double-cross,N3,v5r; vt,1550380,,トムは私の期待を裏切った。,Tom disappointed me.
 ed41514a67,売れる,うれる,ureru,to be sold,N3,v1; vi,1473960,,彼の小説はよく売れた。,His novel sold well.
 9ce542fed7,上,うわ,uwa,upper; outer; surface,N3,n; pref,1352140,,,
 19d224b10d,噂,うわさ,uwasa,rumour; report; gossip; common talk,N3,n; vs; adj-no,1172590,,彼は噂を否定した。,He denied the rumor.
@@ -187,13 +187,13 @@ bd7e02e772,汚染,おせん,osen,pollution; contamination,N3,n; vs; vt; vi,11790
 c2cddd519e,お互い,おたがい,otagai,mutual; reciprocal; each other,N3,n; adj-no; adv,1979930,,お互い相性がいい。,The chemistry is right for us.
 93e1217f4a,穏やか,おだやか,odayaka,calm; gentle; quiet,N3,adj-na,1183590,,母は心穏やかではないようだった。,Mom didn't look calm enough.
 a8a06b3e15,男の人,おとこのひと,otokonohito,man,N3,exp; n,1420020,,若い男の人がドアの前で歌っています。,A young man is singing in front of the door.
-dbe7053c89,劣る,おとる,otoru,to fall behind; to be inferior to,N3,v5r; vi,1558400,,彼女は、彼より、数学において劣っている。,She is inferior to him in math.
+dbe7053c89,劣る,おとる,otoru,to fall behind; to be inferior to,N3,v5r; vi,1558400,,私は数学では彼より劣っている。,I am inferior to him in mathematics.
 ccad2b9049,鬼,おに,oni,"ogre; demon; it (i.e., in a game of tag)",N3,n,1224190,,次は僕が鬼になりたい！,I want to be it next time!
 07ced3db7b,帯,おび,obi,"band (e.g. conduction, valence)",N3,n,1410410,,彼女の着物と帯の取り合わせはおつだね。,"Her kimono and obi combination is smart, isn't it?"
 29010ee3b0,お昼,おひる,ohiru,lunch; noon,N3,n,1660100,,お昼をおごってくれたのを覚えてますか。,Do you remember buying me lunch?
 f72e4ff411,オフィス,オフィス,ofisu,office,N3,n,1034660,,いつでも私のオフィスを訪ねなさい。,Call at my office at any time.
 b5422223ea,溺れる,おぼれる,oboreru,to be drowned; to indulge in,N3,v1; vi,1437560,,彼はコカインに溺れている。,He is addicted to cocaine.
-e931649d18,おまえ,おまえ,omae,(familiar) you (sing); presence (of a high personage),N3,pn,1002290,,お前を娘の夫にしよう。,You shall be my daughter's husband.
+e931649d18,おまえ,おまえ,omae,(familiar) you (sing); presence (of a high personage),N3,pn,1002290,,お前のせいだぞ。,This is your fault.
 0ba966a4cb,おめでとう,おめでとう,omedetou,Congratulations!; an auspicious occasion!,N3,int,1270700,,クリスマスおめでとうございます。,I wish you a Merry Christmas.
 34dcc65202,お目に掛かる,おめにかかる,omenikakaru,to meet (someone of higher status),N3,exp; v5r,1535140,,家内もお目にかかることを楽しみにしておりますから。,"My wife will be glad to see you, too."
 77a024455d,思い出,おもいで,omoide,memories; recollections; reminiscence,N3,n,1589340,,この旅行はいい思い出になるでしょう。,This trip will become a pleasant memory.
@@ -224,13 +224,13 @@ f25bc9cd9e,解決,かいけつ,kaiketsu,settlement; solution; resolution,N3,n; v
 08440c8ace,外交,がいこう,gaikou,diplomacy,N3,n,1203540,,国際問題は戦争ではなく外交で解決されなければならない。,"International problems must be solved by diplomacy, not war."
 4275479fa8,開始,かいし,kaishi,start; commencement; beginning,N3,n; vs; vt; vi,1202760,,天候のためレースの開始は遅れるだろう。,The weather will delay the start of the race.
 bb3089103b,解釈,かいしゃく,kaishaku,explanation; interpretation,N3,n; vs; vt,1199010,,それは２通りに解釈できる。,That reads two different ways.
-ea99623528,外出,がいしゅつ,gaishutsu,outing; going out,N3,n; vs; vi,1203800,,ヒーターをつけたまま外出した。,I went out with the heater on.
+ea99623528,外出,がいしゅつ,gaishutsu,outing; going out,N3,n; vs; vi,1203800,,雨で外出出来なかった。,The rain prevented me from going out.
 cd41ab95cf,改善,かいぜん,kaizen,betterment; improvement,N3,n; vs; vt; vi,1200960,,辞書には改善の余地がまだたくさんある。,There's still plenty of room for improvement in dictionaries.
 b550808b0f,快適,かいてき,kaiteki,pleasant; agreeable; comfortable,N3,adj-na; n,1200120,,帰りの旅はとても快適だった。,The trip back was very comfortable.
 3af04ce9d1,回復,かいふく,kaifuku,recovery (from illness); improvement; rehabilitation; restoration,N3,n; vs; vt; vi,1199720,,彼女は長い病気から回復した。,She recovered from her long illness.
 fc5f82cc4d,飼う,かう,kau,to keep; to raise; to feed,N3,v5u; vt,1312970,,ナンシーは犬を飼いたがっていますか。,Does Nancy want to have a dog?
 2f3ce71d72,換える,かえる,kaeru,to exchange; to interchange; to substitute; to replace,N3,v1; vt,1589780,,彼は円をドルと換えた。,He exchanged yen for dollars.
-33a3172689,替える,かえる,kaeru,to exchange; to interchange; to substitute; to replace,N3,v1; vt,1589780,,お花の水を替えましょう。,Shall I change the water for the flowers?
+33a3172689,替える,かえる,kaeru,to exchange; to interchange; to substitute; to replace,N3,v1; vt,1589780,,シャツを替えなさい。とても汚いよ。,Change your shirt. It's very dirty.
 533668820b,香り,かおり,kaori,aroma; fragrance; scent; smell,N3,n,1589820,,そのバラはよい香りを発散した。,The roses gave off a nice smell.
 e904c4fcb0,画家,がか,gaka,painter; artist,N3,n,1197120,,その画家は、いわば永遠の少年だ。,The artist is eternally a boy.
 f6d4ab33ef,抱える,かかえる,kakaeru,to hold or carry under or in the arms,N3,v1; vt,1516310,,私は今たくさんの問題を抱えている。,I have a lot of problems at the moment.
@@ -286,7 +286,7 @@ f7eb9ecbff,必ずしも,かならずしも,kanarazushimo,(not) always; (not) nec
 7634c5903a,かなり,かなり,kanari,considerably; fairly; quite,N3,adv; adj-no; adj-na,1590560,,彼女はかなりの洋服を持っている。,She has quite a lot of clothes.
 2f10aed466,金,かね,kane,money,N3,n,1242590,,母は子供たちに金をわけてやった。,The mother divided the money among her children.
 06381dbe4c,金持ち,かねもち,kanemochi,rich man,N3,n,1242970,,金持ちが必ずしも幸福とは限らない。,The rich are not always happy.
-6bf6a2e393,可能,かのう,kanou,possible; practicable; feasible,N3,adj-na; n,1191060,,男の子へのしつけは可能である。,Boys can be trained to behave.
+6bf6a2e393,可能,かのう,kanou,possible; practicable; feasible,N3,adj-na; n,1191060,,彼がその川を泳いでわたるのは可能だ。,It is possible for him to swim across the river.
 562f63004e,株,かぶ,kabu,share; stock; stump (of tree),N3,n; ctr,1208920,,彼は大金を株に投資した。,He invested a lot of money in stocks.
 11ae7695a1,被る,かぶる,kaburu,to put on (one's head); to wear; to have on; to pull over (one's head),N3,v5r; vt,1484330,,その機械はほこりをかぶっていた。,The machine was coated with dust.
 f55f2622af,我慢,がまん,gaman,patience; endurance; perseverance,N3,n; vs; vt; vi,1196970,,彼は怒りを我慢して仕事を続けた。,He swallowed his anger and went on working.
@@ -298,7 +298,7 @@ ed26fceabd,神,かみ,kami,god,N3,n,1364440,,人間は神ほど万能ではな�
 5929a15e3a,火曜,かよう,kayou,(abbreviation) Tuesday,N3,n,1194280,,火曜の朝までにすべて終えなければならないのです。,We must finish everything before Tuesday morning.
 8ce4616a78,空,から,kara,emptiness; being empty,N3,n; adj-no,1245280,,ほとんど空なのでガソリンを入れなくてはなりません。,"I need to put some gas in the car, as it's almost empty."
 2bbdd79021,刈る,かる,karu,to cut (hair); to mow (grass); to harvest,N3,v5r; vt,1209540,,彼らはジャックの髪の刈り方をひやかした。,They made fun of Jack's haircut.
-5c1b91aae6,河,かわ,kawa,river; stream,N3,n,1390020,,セーヌ川はパリを流れている。,The Seine flows through Paris.
+5c1b91aae6,河,かわ,kawa,river; stream,N3,n,1390020,,この河はニューオリンズまで続いている。,This river flows all the way to New Orleans.
 3fcbb04d16,革,かわ,kawa,leather,N3,n,1483805,,くつは革でつくられている。,The shoes are made of leather.
 39baa3eb87,皮,かわ,kawa,skin; hide; leather; fur; pelt; bark; shell,N3,n,1483800,,動物の皮は毛でおおわれている。,The skin of animals is covered with hair.
 9ace958be5,かわいそう,かわいそう,kawaisou,poor; pitiable; pathetic,N3,adj-na; n,1590740,可哀想,彼女は可哀想に思って、その子達の面倒をみた。,She cared for the children out of charity.
@@ -320,16 +320,16 @@ c2dcadfe14,感情,かんじょう,kanjou,emotion(s); feeling(s); sentiment,N3,n;
 b333744018,感じる,かんじる,kanjiru,to feel; to sense; to experience,N3,v1; vt; vi,1212260,,私は彼の親切をしみじみ感じた。,His kindness touched my heart.
 847a57a03d,感心,かんしん,kanshin,admiration; Well done!,N3,n; vs; vi,1212450,,私は君の仕事に非常に感心しています。,I'm very impressed by your work.
 4072da73db,関心,かんしん,kanshin,concern; interest,N3,n,1215870,,私は美術に非常な関心を抱いています。,I am deeply interested in art.
-556dac7db6,関する,かんする,kansuru,to concern; to be related,N3,vs-s,1215790,,モーテルに関する情報をください。,I'd like some information on motels.
+556dac7db6,関する,かんする,kansuru,to concern; to be related,N3,vs-s,1215790,,彼女は動物に関する本を書いた。,She wrote a book about animals.
 a380b73ffa,完成,かんせい,kansei,complete; completion; perfection; accomplishment,N3,n; vs; vt; vi,1211490,,この建物は完成間近だ。,This building is near completion.
 51ed2ee220,完全,かんぜん,kanzen,perfection; completeness,N3,adj-na; adj-no; n,1211510,,地球は完全な球体ではない。,The earth is not a perfect globe.
-90ae05137c,感動,かんどう,kandou,being deeply moved; excitement; impression; deep emotion,N3,n; vs; vi,1212570,,その小説を読んで深く感動した。,I was deeply moved by that novel.
+90ae05137c,感動,かんどう,kandou,being deeply moved; excitement; impression; deep emotion,N3,n; vs; vi,1212570,,彼はその話に深く感動した。,He was deeply moved by the story.
 13e4d7359c,監督,かんとく,kantoku,supervision; control; superintendence,N3,n; vs; vt,1213720,,その店は警察の監督のもとにある。,The shop is kept under police supervision.
 8a5bd5d9d1,管理,かんり,kanri,control; management (e.g. of a business),N3,n; vs; vt,1214200,,その大きな土地をどう管理してよいか私にはわからない。,I don't know how to manage that large estate.
 d3adca2034,完了,かんりょう,kanryou,completion; conclusion,N3,n; vs; vt; vi,1211630,,５日たてば仕事が完了するだろう。,We should be able to complete the work in five days.
 a3438025b5,関連,かんれん,kanren,relation; connection; relevance,N3,n; vs; vi,1216060,,この事実はお互いに関連し合っている。,These facts are mutually related.
 49827ea986,議員,ぎいん,giin,member of the Diet; congress or parliament,N3,n,1226020,,私もまた、議員の一人です。,"I'm a councillor, too."
-e5ea476418,記憶,きおく,kioku,memory; recollection; remembrance,N3,n; vs; vt,1223150,,私はその日の記憶を呼び覚まそうとした。,I tried to call on my memories of that day.
+e5ea476418,記憶,きおく,kioku,memory; recollection; remembrance,N3,n; vs; vt,1223150,,彼女は記憶を新たにするためにその写真を見た。,She looked at the picture to refresh her memory.
 6b3917013d,気温,きおん,kion,temperature,N3,n,1221950,,気温が下がると関節が痛むんだ。,My joints ache when it gets cold.
 086990d912,機械,きかい,kikai,machine; mechanism,N3,n,1220810,,彼はその新しい機械を試してみた。,He tried out that new machine.
 180d018762,議会,ぎかい,gikai,Diet; congress; parliament,N3,n,1226040,,議会はさいごにけんかになった。,The argument ended in a fight.
@@ -347,22 +347,22 @@ b921696612,効く,きく,kiku,to be effective,N3,v5k; vi,1591100,,ブレーキ�
 a70c18ed83,傷,きず,kizu,wound; injury; hurt; cut,N3,n,1580260,,ここに傷があるので安くしてください。,There's a scratch here. Could you give me a discount?
 a4974412ed,期待,きたい,kitai,expectation; anticipation; hope,N3,n; vs; vt; vi,1220570,,とにかく万事うまくいくように期待しよう。,Let's hope for the best anyway.
 01fdd309f5,帰宅,きたく,kitaku,returning home,N3,n; vs; vi,1221430,,いつ帰宅しますか。,When will you come home?
-7660474b4f,貴重,きちょう,kichou,precious; valuable,N3,adj-na; n,1223520,,時間ほど貴重な物はない。,Nothing is so precious as time.
+7660474b4f,貴重,きちょう,kichou,precious; valuable,N3,adj-na; n,1223520,,あれは貴重な経験だった。,That was a valuable experience.
 7456693bdd,議長,ぎちょう,gichou,chairman,N3,n,1226140,,彼らはスミスさんを議長に任命した。,They appointed Miss Smith chairperson.
 a4e6e6b186,きちんと,きちんと,kichinto,precisely; accurately,N3,adv; vs,1003400,,彼にはその仕事をきちんとこなす能力がない。,He doesn't have the ability to do the work properly.
 4ab4064451,きつい,きつい,kitsui,tight; close; intense,N3,adj-i,1003450,,トムは頭にきつい一発を受けた。,Tom received a heavy blow on the head.
 7157da92eb,気付く,きづく,kizuku,to notice; to recognize; to become aware of,N3,v5k; vi,1591330,,彼が気付くと、公園で横になっていた。,"When he came to, he was lying in the park."
 1b3b057ef9,気に入る,きにいる,kiniiru,to be pleased with; to suit,N3,exp; v5r,1221740,,彼は新しい車が気に入っている。,He is pleased with his new car.
-9cd0baed59,記入,きにゅう,kinyuu,entry; filling in of forms,N3,n; vs; vt,1223330,,この紙に記入するのを手伝ってください。,Please help me fill out this form.
+9cd0baed59,記入,きにゅう,kinyuu,entry; filling in of forms,N3,n; vs; vt,1223330,,この用紙に記入しなさい。,Fill in this form.
 1426fbe4ea,記念,きねん,kinen,commemoration; memory,N3,n; vs; vt,1223340,,アメリカ旅行のよい記念になります。,This will be a good souvenir of my trip around the United States.
 9f8aac6311,機能,きのう,kinou,function; faculty,N3,n; vs; vi,1221130,,ブレーキの機能は車を止めることだ。,The function of the brake is to stop the car.
 175ca187e3,気の毒,きのどく,kinodoku,pitiful; a pity,N3,adj-na; n,1221770,,お気の毒ですが、番号違いです。,"Sorry, but you must have the wrong number."
 371182f1b5,寄付,きふ,kifu,contribution; donation,N3,n; vs; vt,1591400,,彼女は赤十字に寄付した。,She contributed to the Red Cross.
-1ce18444af,希望,きぼう,kibou,hope; wish; aspiration,N3,n; vs; vt,1219910,,これが彼のたった一つの希望であった。,This was his one and only hope.
+1ce18444af,希望,きぼう,kibou,hope; wish; aspiration,N3,n; vs; vt,1219910,,あまり希望がない。,There is not much hope.
 8de918380d,基本,きほん,kihon,foundation; basis; standard,N3,n; adj-no,1219190,,衣食住は生活の基本です。,"Food, clothing and shelter are the basis of life."
 be0db681fa,決まり,きまり,kimari,settlement; conclusion; regulation; rule,N3,n; adj-no,1609660,,学校の決まりは守らないといけないぞ。,You must follow school rules.
 49b6490720,気味,きみ,kimi,sensation; feeling,N3,n,1222640,,その事件には何となく気味の悪いところがあった。,There was something weird about the incident.
-14a3436b7e,奇妙,きみょう,kimyou,strange; queer; curious,N3,adj-na; n,1219490,,これはとても奇妙な手紙です。,This is a very strange letter.
+14a3436b7e,奇妙,きみょう,kimyou,strange; queer; curious,N3,adj-na; n,1219490,,彼女は奇妙な帽子をかぶっていた。,She had a strange hat on.
 a7b7b6282f,義務,ぎむ,gimu,duty; obligation; responsibility,N3,n,1225900,,このような義務があるなんて知らなかった。,I never knew about such a duty.
 8e2ffbbcc1,疑問,ぎもん,gimon,question; problem; doubt; guess,N3,n; adj-na,1225630,,子供には疑問がたくさんあります。,There are many doubts to a child.
 9b26978fc7,逆,ぎゃく,gyaku,reverse; opposite,N3,adj-no; adj-na; n,1226960,,,
@@ -377,7 +377,7 @@ d183c55e59,急激,きゅうげき,kyuugeki,sudden; precipitous; radical,N3,adj-n
 c7f4f73ace,吸収,きゅうしゅう,kyuushuu,absorption; suction; attraction,N3,n; vs; vt,1228330,,この布は水をよく吸収する。,This cloth absorbs water well.
 23010891c3,救助,きゅうじょ,kyuujo,relief; aid; rescue,N3,n; vs; vt,1229200,,彼はおぼれている少年を救助した。,He rescued a boy from drowning.
 094660be3e,急速,きゅうそく,kyuusoku,rapid (e.g. progress),N3,adj-na; n,1228890,,日本経済は急速に成長した。,The Japanese economy developed rapidly.
-a6aca833ca,急に,きゅうに,kyuuni,swiftly; rapidly; quickly; immediately,N3,adv,2269050,,気苦労で彼は急にふけた。,Care aged him quickly.
+a6aca833ca,急に,きゅうに,kyuuni,swiftly; rapidly; quickly; immediately,N3,adv,2269050,,道は橋のところで急に曲がっています。,The path turns sharply at the bridge.
 ec6103d8e8,給料,きゅうりょう,kyuuryou,salary; wages,N3,n,1230360,,労働者が給料をもらうのは当然だ。,It stands to reason that workers are paid.
 edda4a4d10,器用,きよう,kiyou,skillful; handy,N3,adj-na; n,1218960,,マックスは手先が器用だ。,Max is clever with his fingers.
 939f77d3f0,教科書,きょうかしょ,kyoukasho,text book,N3,n,1237020,,教科書はどうしたらいいんでしょうか。,Where do we get the textbooks?
@@ -394,15 +394,15 @@ d207be5049,共通,きょうつう,kyoutsuu,commonness; community,N3,adj-no; adj-
 21b3678651,強力,きょうりょく,kyouryoku,powerful; strong,N3,adj-na; n,1236600,,彼らはより強力な武器を作った。,They made more powerful arms.
 9fe814581c,許可,きょか,kyoka,permission; approval,N3,n; vs; vt,1232880,,ここでの喫煙は許可されていません。,Smoking is not permitted here.
 ab46c02abb,局,きょく,kyoku,bureau; department,N3,n; n-suf,1239560,,この地区では三局受信できます。,We can get three stations in this area.
-db79e0b5b4,巨大,きょだい,kyodai,huge; gigantic; enormous,N3,adj-na; n,1232180,,巨大なタンカーがついに今し方出港した。,The huge tanker has just left the dock.
+db79e0b5b4,巨大,きょだい,kyodai,huge; gigantic; enormous,N3,adj-na; n,1232180,,あの飛行船はなんて巨大なんだろう。,How huge that airship is!
 81706342c1,嫌う,きらう,kirau,to hate; to dislike; to loathe,N3,v5u; vt,1257250,,彼女は人前で話をするのを嫌う。,She detests speaking in public.
 2c83788ca8,霧,きり,kiri,fog; mist,N3,n,1531110,,濃い霧のために私たちの飛行機は遅れた。,A thick fog delayed our flight.
-32bd2e24f7,切れ,きれ,kire,cloth; piece; cut; chop,N3,n,1384840,,私はその犬に肉を２切れやった。,I gave the dog two pieces of meat.
+32bd2e24f7,切れ,きれ,kire,cloth; piece; cut; chop,N3,n,1384840,,肉は何切れにしましょうか。,How many slices of meat would you like?
 3dcb8b1eaf,切れる,きれる,kireru,to cut well; to be sharp; to break (off),N3,v1; vi,1384860,,ガソリンが切れかかっている。,We're running out of gas.
 3549d49781,記録,きろく,kiroku,record; minutes; document,N3,n; vs; vt,1223440,,その記録は一般に公開されていない。,Those records are not accessible to the public.
 2abdb504c3,議論,ぎろん,giron,argument; discussion; dispute,N3,n; vs; vt,1226160,,議論を続けましょう。,Let's carry on the discussion.
 dedefd0d0c,銀,ぎん,gin,silver; silver coin; silver paint,N3,n,1595090,,金より銀の指輪の方が好きです。,I prefer silver rings to gold ones.
-235bb74e62,禁煙,きんえん,kin'en,No Smoking!,N3,exp,1241490,,映画館内は禁煙です。,Smoking is not permitted in the cinema.
+235bb74e62,禁煙,きんえん,kin'en,No Smoking!,N3,exp,1241490,,この部屋は禁煙です。,Smoking is not allowed in this room.
 1cbf803ac6,金額,きんがく,kingaku,amount of money,N3,n,1242700,,彼は彼女にかなりの金額を与えた。,He gave her a considerable sum of money.
 71229cb421,金庫,きんこ,kinko,safe; vault; treasury; provider of funds,N3,n,1242850,,貴重品は金庫にしまっておきなさい。,Put your valuables in the safe.
 53432207ab,禁止,きんし,kinshi,prohibition; ban,N3,n; vs; vt,1241550,,ここでは煙草は禁止されています。,You are not supposed to smoke here.
@@ -445,8 +445,8 @@ cd86540645,クリスマス,クリスマス,kurisumasu,Christmas,N3,n,1044830,,�
 db6bc1eecf,苦しむ,くるしむ,kurushimu,to suffer; to groan; to be worried,N3,v5m; vi,1244350,,彼は頭痛で苦しんでいる。,He is suffering from a headache.
 628ac894ab,暮れ,くれ,kure,year end; sunset; nightfall; end,N3,n; adv; adj-no; n-suf,1514950,,彼女はどうして良いか途方に暮れた。,She was at a loss for what to do.
 08ca0a613f,苦労,くろう,kurou,troubles; hardships,N3,n; vs; vt; vi,1244680,,子供のことでは苦労が絶えない。,I am never free from worries about my child.
-7aaf7b56d7,加える,くわえる,kuwaeru,to append; to sum up; to add (up),N3,v1; vt,1189960,,３を４に加えると７になる。,"If you add three to four, you get seven."
-d6448fea52,詳しい,くわしい,kuwashii,knowing very well; detailed; full; accurate,N3,adj-i,1351730,,このあたりはお詳しいですか。,Are you familiar with this area?
+7aaf7b56d7,加える,くわえる,kuwaeru,to append; to sum up; to add (up),N3,v1; vt,1189960,,ビーバーは人に危害を加えることはめったにない。,Beavers rarely inflict damage on people.
+d6448fea52,詳しい,くわしい,kuwashii,knowing very well; detailed; full; accurate,N3,adj-i,1351730,,もっと詳しい情報が欲しい。,I want more detailed information.
 bc1d83a773,加わる,くわわる,kuwawaru,to join in; to accede to; to increase; to gain in (influence),N3,v5r; vi,1189980,,あなたはどちらのグループに加わりたいですか。,Which group do you want to join?
 52377d2422,訓,くん,kun,native Japanese reading of a Chinese character,N3,n,1956150,,漢字の読み方には、音と訓の2通りがあるの。,There are two ways to pronounce kanji: the Chinese-derived reading and the Japanese reading.
 a3bb21b401,軍,ぐん,gun,army; force; troops,N3,n,1247660,,戦争は連合軍の勝利に終わった。,The war ended in victory for the Allied Powers.
@@ -457,16 +457,16 @@ ecf1cc2a23,敬意,けいい,keii,respect; honour,N3,n,1250720,,親に対して�
 80d351fd10,経営,けいえい,keiei,management; administration,N3,n; vs; vt,1251130,,彼の息子が工場の経営を引き受けた。,His son took on the management of the factory.
 aa8c18adb8,景気,けいき,keiki,condition; state; business (condition),N3,n,1250830,,コンピューター業界は景気がいい。,The computer industry is enjoying a boom.
 793da2875f,傾向,けいこう,keikou,tendency; trend; inclination,N3,n,1249470,,その傾向はアメリカ人に強いようですね。,That tendency is strong among Americans.
-b326211b65,警告,けいこく,keikoku,warning; advice,N3,n; vs; vt,1252360,,彼は私の警告に全く注意を払わなかった。,He paid no attention to my warning.
+b326211b65,警告,けいこく,keikoku,warning; advice,N3,n; vs; vt,1252360,,彼らは警告に注意を払わなかった。,They did not regard the warning.
 fff0dc0674,計算,けいさん,keisan,calculation; reckoning,N3,n; vs; vt,1252140,,彼は計算が早い。,He is quick at figures.
 7aa085a782,刑事,けいじ,keiji,criminal case; (police) detective,N3,n,1249660,,その泥棒は刑事を見ると走って逃げた。,The thief ran away at the sight of a detective.
 21a489e0c0,掲示,けいじ,keiji,notice; bulletin,N3,n; vs; vt,1250620,,掲示には「全席予約済み」とあった。,"""Fully booked"" was on the notice."
 3191964869,芸術,げいじゅつ,geijutsu,(fine) art; the arts,N3,n,1253060,,彼は芸術のために大金を寄付した。,He contributed a lot of money for the sake of art.
-077c9dde2c,契約,けいやく,keiyaku,contract; compact; agreement,N3,n; vs; vt,1250190,,契約はかなりいいかげんなものだった。,The contract was rather loose.
+077c9dde2c,契約,けいやく,keiyaku,contract; compact; agreement,N3,n; vs; vt,1250190,,彼女は本を書くことを契約した。,She is engaged in writing a book.
 2c814ebdd8,経由,けいゆ,keiyu,go by the way; via,N3,n; vs; vi,1251670,,彼は日本を経由してインドにいった。,He went to India by way of Japan.
 970f95c9c4,ケース,ケース,keesu,case,N3,n,1047880,,,
 b3310e5721,ゲーム,ゲーム,geemu,game,N3,n,1048400,,私達はいろいろなゲームをした。,We played many kinds of games.
-1f3f0c4bb0,怪我,けが,kega,injury (to animate object); hurt,N3,n; vs; vt; vi,1200220,,ラグビーをしているとき、彼はけがをした。,"Playing rugby, he got injured."
+1f3f0c4bb0,怪我,けが,kega,injury (to animate object); hurt,N3,n; vs; vt; vi,1200220,,彼は左手にけがをした。,He hurt his left hand.
 083108d865,劇,げき,geki,drama; play,N3,n,1253310,,劇はちょうど定刻に始まった。,The play began exactly on time.
 f002b6a695,劇場,げきじょう,gekijou,theatre; playhouse,N3,n,1253410,,さあ劇場に着いたぜ。,Here we are at the theater.
 b76277df15,化粧,けしょう,keshou,make-up (cosmetic),N3,n; vs; vt; vi,1577040,,こってり化粧した顔は異様である。,A face with too much make up looks strange.
@@ -510,14 +510,14 @@ d53bd6b878,恋,こい,koi,love; tender passion,N3,n,1558670,,それは片思い�
 72529375f7,講演,こうえん,kouen,lecture; address,N3,n; vs; vt; vi,1282240,,講師は公害問題について講演した。,The lecturer spoke on pollution problems.
 aa8bd6f038,効果,こうか,kouka,effect; effectiveness; efficacy; result,N3,n; adj-no,1275130,,その新薬はすぐに効果を示した。,The new medicine demonstrated an immediate effect.
 f77ef3c0e5,硬貨,こうか,kouka,coin,N3,n,1280530,,これらの硬貨はほとんど価値がない。,These coins are of little value.
-8fa27fc74c,高価,こうか,kouka,high price,N3,adj-na; n,1283300,,そんな高価な本は買えないよ。,I can't buy a book this expensive.
+8fa27fc74c,高価,こうか,kouka,high price,N3,adj-na; n,1283300,,彼はとても高価な腕時計を持っている。,He has a very expensive watch.
 83efbaf7bc,豪華,ごうか,gouka,wonderful; gorgeous; splendor; pomp; extravagance,N3,adj-na; n,1285520,,私は豪華なホテルでは落ち着かない。,I can not feel at home in a luxurious hotel.
 5075cd7c3a,合格,ごうかく,goukaku,success; passing (e.g. exam); eligibility,N3,n; vs; vi,1284600,,彼女は試験に合格した。,She passed the examination.
 5fd3da8fb5,交換,こうかん,koukan,exchange; interchange; reciprocity,N3,n; vs; vt,1271750,,あなたと席を交換しよう。,Let me exchange seats with you.
 2418b0bd40,航空,こうくう,koukuu,aviation; flying,N3,n,1281270,,航空料金の方が鉄道料金より高い。,The cost of the air fare is higher than of the rail fare.
 5099ac7aef,光景,こうけい,koukei,scene; spectacle,N3,n,1272950,,その光景を見てぎょっとした。,I was frightened at the sight.
 87062c3230,合計,ごうけい,goukei,sum total; total amount,N3,n; vs; vt,1284740,,この数字の列を合計しなさい。,Add up this column of figures.
-30498eff96,攻撃,こうげき,kougeki,attack; strike; offensive; criticism; censure,N3,n; vs; vt,1279170,,みんなが僕の意見を攻撃した。,Everyone attacked my opinion.
+30498eff96,攻撃,こうげき,kougeki,attack; strike; offensive; criticism; censure,N3,n; vs; vt,1279170,,急所を除くすべての攻撃を認める。,I'm allowing all attacks except on vital organs.
 af7b17d479,貢献,こうけん,kouken,contribution; services,N3,n; vs; vi,1282410,,彼は経済学に相当な貢献をした。,He made a substantial contribution to economics.
 a7c4dfbb71,広告,こうこく,koukoku,advertisement,N3,n; vs; vt,1278510,,その商品はテレビで広告された。,The goods were advertised on TV.
 a32b605031,交際,こうさい,kousai,company; friendship; association; society; acquaintance,N3,n; vs; vi,1271990,,その男は妻と交際し始めた。,The man took up with his wife.
@@ -555,9 +555,9 @@ fe42a234e2,穀物,こくもつ,kokumotsu,grain; cereal; corn,N3,n; adj-no,128728
 1337b1b9ec,国境,こっきょう,kokkyou,national or state border,N3,n,1286320,,明日中には国境を越えます。,We'll be across the border by tomorrow.
 b3edaebb52,骨折,こっせつ,kossetsu,bone fracture,N3,n; vs; vt,1288640,,私はスキーをしていて足を骨折した。,I broke my leg while skiing.
 3c2e8a5848,小包,こづつみ,kozutsumi,parcel; package,N3,n,1593290,,この小包を船便で送ってください。,Please send this parcel by surface mail.
-28bac43acc,異なる,ことなる,kotonaru,to differ; to vary; to disagree,N3,v5r; vi,1157510,,食習慣は国により異なる。,Eating habits differ from country to country.
+28bac43acc,異なる,ことなる,kotonaru,to differ; to vary; to disagree,N3,v5r; vi,1157510,,彼らの意見は私のとは異なっている。,Their opinions differ from mine.
 5b0d9b6282,諺,ことわざ,kotowaza,proverb; maxim,N3,n,1264600,,このことわざが使われるのを聞いた事があります。,I have heard this proverb used.
-6cd948ec5d,断る,ことわる,kotowaru,to refuse; to decline; to dismiss,N3,v5r; vt,1419570,,なぜ彼の申し出を断ったのですか。,Why did you turn down his offer?
+6cd948ec5d,断る,ことわる,kotowaru,to refuse; to decline; to dismiss,N3,v5r; vt,1419570,,彼女は彼の招待を断った。,She turned down his invitation.
 1551075c08,粉,こな,kona,flour; meal; powder,N3,n,1504770,,この小麦は粉にされる。,This wheat is made into flour.
 a513d2c3ad,好み,このみ,konomi,liking; taste; choice,N3,n; adj-no,1277500,,特にお好みの色とかおありですか。,Is there any particular color that you are interested in?
 02122dbf6e,好む,このむ,konomu,to like; to prefer,N3,v5m; vt,1277520,,彼は小説よりも詩を好む。,He prefers poetry to fiction.
@@ -570,7 +570,7 @@ e731b88993,これら,これら,korera,these,N3,pn,1004830,これ等; 此れ等,�
 9c146d3363,転ぶ,ころぶ,korobu,to fall down; to fall over,N3,v5b; vi,1582130,,どっちに転んでも君の負けだよ。,"Either way, you lose."
 37bb355b59,今回,こんかい,konkai,now; this time; lately,N3,n; adv,1289070,,今回はしくじれないぞ。,You cannot fail this time.
 690e64a697,今後,こんご,kongo,from now on; hereafter,N3,n; adv,1289140,,今後気をつけなくてはなりません。,You must be careful from now on.
-d9f933bfc3,混雑,こんざつ,konzatsu,confusion; congestion,N3,n; vs; vi,1290390,,その道は車で混雑している。,The roads are jammed with cars.
+d9f933bfc3,混雑,こんざつ,konzatsu,confusion; congestion,N3,n; vs; vi,1290390,,その電車は人々で混雑していた。,The train was crowded with people.
 ced987ab59,こんなに,こんなに,konnani,so; like this; in this way,N3,adv,1004890,,どうして帰りがこんなに遅くなったの。,Why did you come home so late?
 a873a6e522,困難,こんなん,konnan,difficulty; distress,N3,n; adj-na,1289620,,彼の言ってる事を理解するのは困難だ。,I found it difficult to understand what he was saying.
 380bf1226c,今日,こんにち,konnichi,today; this day,N3,n; adv,1579110,,彼は宿題を今日終えねばならない。,He must finish his homework today.
@@ -623,7 +623,7 @@ e32542ef92,更に,さらに,sarani,furthermore; again; after all; more and more;
 0a2e1c93de,猿,さる,saru,monkey,N3,n,1177390,,彼は猿のように木によじ登った。,He climbed up the tree like a monkey.
 8190d9ad28,去る,さる,saru,to leave; to go away,N3,v5r; vi,1231650,,冬が去り、春が来た。,Winter has gone. Spring has come.
 813ca3b6fc,騒ぎ,さわぎ,sawagi,uproar; disturbance,N3,n; n-suf,1403020,,この騒ぎはどうしたの。,What is all this bother about?
-ce2ba9fec2,参加,さんか,sanka,participation,N3,n; vs; vi,1302090,,あなたは競技に参加しましたか。,Did you take part in the game?
+ce2ba9fec2,参加,さんか,sanka,participation,N3,n; vs; vi,1302090,,彼女は美人コンテストに参加した。,She participated in the beauty contest.
 731e27d6bb,参考,さんこう,sankou,reference; consultation,N3,n,1302280,,参考のためにカタログをお送りください。,Please send me a catalogue for review.
 575f9c66e6,賛成,さんせい,sansei,approval; agreement; support; favour,N3,n; vs; vi; adj-no,1304200,,私たちの計画に賛成してくれますか。,Are you agreeable to our plan?
 f4b9298167,酸素,さんそ,sanso,oxygen,N3,n,1304350,,酸素が無ければ生きられない。,You can't live without oxygen.
@@ -639,7 +639,7 @@ f263ebe6ea,詩,し,shi,poem; verse of poetry,N3,n,1929950,,この詩は誰が書
 0894c700f3,直,じき,jiki,soon; in a moment; before long; shortly,N3,adj-na; adv; n,1581790,,彼女はじきよくなるだろう。,She will get well soon.
 2453d64002,支給,しきゅう,shikyuu,payment; allowance,N3,n; vs; vt,1310130,,私たちは制服を支給された。,We were supplied with uniforms.
 a39cf53f66,しきりに,しきりに,shikirini,frequently; repeatedly; incessantly; eagerly,N3,adv,1005480,頻りに,トムはしきりに新車を買いたがっている。,Tom is eager to buy a new car.
-98d66e7abc,刺激,しげき,shigeki,stimulus; impetus; incentive,N3,n; vs; vt,1594190,,光が刺激となって花が咲く。,Light is the stimulus that causes a flower to open.
+98d66e7abc,刺激,しげき,shigeki,stimulus; impetus; incentive,N3,n; vs; vt,1594190,,金利が低下したことが自動車の市場を刺激した。,Falling interest rates have stimulated the automobile market.
 6711714ac5,資源,しげん,shigen,resources,N3,n,1312720,,海は各種の資源を与えてくれる。,The ocean affords various kinds of resources.
 f8acb92221,事件,じけん,jiken,event; affair; incident,N3,n,1313830,,この事件に手を貸してください。,Give me a hand with this case.
 d15a9f3445,時刻,じこく,jikoku,instant; time; moment,N3,n,1316220,,そろそろ寝る時刻だ。,It's almost time to go to bed.
@@ -653,21 +653,21 @@ bf4dea448b,自身,じしん,jishin,by oneself; personally,N3,n; n-suf,1318000,,�
 6b381a57b1,自然,しぜん,shizen,nature; spontaneous,N3,n,1318090,,夫婦が愛し合うのは全く自然である。,It is quite natural the couple should love each other.
 b7517a4f00,思想,しそう,shisou,thought; idea,N3,n,1309560,,彼には思想の理想がかけている。,His thoughts are empty of idea.
 6a521aa0cd,舌,した,shita,tongue,N3,n,1387010,,コーヒーは舌が焼けるほど熱かった。,The coffee was so hot that I nearly burned my tongue.
-a8dbeaa8a0,次第,しだい,shidai,order; precedence; circumstances; immediate(ly),N3,n,1316680,,空港に着き次第、電話します。,I'll phone you as soon as I get to the airport.
+a8dbeaa8a0,次第,しだい,shidai,order; precedence; circumstances; immediate(ly),N3,n,1316680,,決まり次第教えてください。,Please let me know as soon as it's decided.
 372efcc496,事態,じたい,jitai,situation; present state of affairs,N3,n,1595240,,事態はかなり切迫している。,The matter is really pressing.
 658adc9590,従う,したがう,shitagau,to abide (by the rules); to obey; to follow; to accompany,N3,v5u; vi,1335210,,君は規則に従うべきだ。,You should conform to the rules.
 7d18731cba,したがって,したがって,shitagatte,therefore; consequently; in accordance with,N3,conj,1335230,従って,したがって生産費を削る必要がある。,"Therefore, it is necessary to reduce the cost."
 65b4a1f58b,親しい,したしい,shitashii,intimate; close (e.g. friend),N3,adj-i,1365050,,犬は人間の最も親しい友達である。,Dogs are man's closest friends.
 50e11fed01,質,しつ,shitsu,quality; nature (of person),N3,n,1320640,,お茶の質は下がりつつある。,The quality of tea is going down.
 758bbc40fb,失業,しつぎょう,shitsugyou,unemployment,N3,n,1319860,,この地域の失業はほぼないに等しい。,Unemployment in this part of the country is virtually nonexistent.
-ae3fd65f95,実験,じっけん,jikken,experiment,N3,n; vs; vt,1320970,,私は動物に実験を行った。,I experimented on animals.
+ae3fd65f95,実験,じっけん,jikken,experiment,N3,n; vs; vt,1320970,,この実験では不注意は許されない。,You can't afford to be careless in this experiment.
 1ad20880d6,実現,じつげん,jitsugen,implementation; materialization; realization,N3,n; vs; vt; vi,1321020,,あなたの夢がみんな実現されますように。,May all your dreams come true!
 6bfc102fca,実行,じっこう,jikkou,practice; performance; execution (e.g. program); realization,N3,n; vs; vt,1321040,,このスクリプトを実行して下さい。,Please run this script.
 5782695fa6,実際,じっさい,jissai,practical; actual condition; status quo,N3,n; adj-no,1321110,,人間は実際自然のなすがままである。,Man is indeed at the mercy of nature.
-34dbafcd1c,実施,じっし,jisshi,enforcement; enact; put into practice; carry out; operation,N3,n; vs; vt,1321140,,その計画は実施された。,The plan was put into operation.
+34dbafcd1c,実施,じっし,jisshi,enforcement; enact; put into practice; carry out; operation,N3,n; vs; vt,1321140,,新しい税制は、来年から実施される。,The new tax system comes into effect next year.
 622adb5718,じっと,じっと,jitto,fixedly; firmly; patiently; quietly,N3,adv; vs,1005870,,小さいおうちはお金で売れなかったのでじーとそこにとどまったままながめつづけていました。,"She couldn't be sold for gold or silver, so she just stayed there and watched."
-96bd500096,実に,じつに,jitsuni,indeed; truly; surely,N3,adv,2820720,,今日は実によい天気だ。,It is truly a nice day today.
-fffb310ed7,実は,じつは,jitsuwa,as a matter of fact; by the way,N3,exp; adv,1320830,,実はそれはただのうわさだったよ。,"Actually, it was just a rumour."
+96bd500096,実に,じつに,jitsuni,indeed; truly; surely,N3,adv,2820720,,彼女は実にいい子だ。,She's a really nice girl.
+fffb310ed7,実は,じつは,jitsuwa,as a matter of fact; by the way,N3,exp; adv,1320830,,実はお願いがあるのです。,"Actually, I have a favor to ask of you."
 64d280f093,失望,しつぼう,shitsubou,disappointment; despair,N3,n; vs; vi,1320170,,私はその結果に失望した。,I was disappointed at the results.
 1eb7a41a47,支店,してん,shiten,branch store (office),N3,n,1310230,,新しい支店が来月シカゴに開店する。,A new branch will be opened in Chicago next month.
 7adcba85aa,指導,しどう,shidou,leadership; guidance; coaching,N3,n; vs; vt,1309950,,彼は指導されなくても学ぶことができた。,He could learn without instruction.
@@ -678,7 +678,7 @@ fffb310ed7,実は,じつは,jitsuwa,as a matter of fact; by the way,N3,exp; adv,
 f687c4a424,しばしば,しばしば,shibashiba,often; again and again; frequently,N3,adv,1005580,屡,彼はしばしば恋に落ちる。,He often falls in love.
 9a8a4d8fa3,芝生,しばふ,shibafu,lawn,N3,n,1321650,,彼らは芝生の上に横になっていた。,They were lying on the grass.
 cc69ac8fc3,支払,しはらい,shiharai,payment,N3,n,1594480,,料金はここでお支払いください。,Pay your fare here.
-c91a6e26c5,支払う,しはらう,shiharau,to pay,N3,v5u; vt,1310300,,クレジットカードで支払いたいのですが。,I'd like to pay by credit card.
+c91a6e26c5,支払う,しはらう,shiharau,to pay,N3,v5u; vt,1310300,,私はその本に３ドル支払った。,I paid 3 dollars for the book.
 f91414aac2,死亡,しぼう,shibou,death; mortality,N3,n; vs; vi,1310950,,彼は母親が死亡したという電報を受け取った。,He received a telegram saying that his mother had died.
 519deff273,資本,しほん,shihon,funds; capital,N3,n,1312780,,彼らには次の工場を建設するだけの資本がある。,They have enough capital to build a second factory.
 5e5a5dfee9,しまい,しまい,shimai,sisters,N3,n,1579490,姉妹,彼の姉妹は二人とも美人です。,Both his sisters are beautiful.
@@ -687,7 +687,7 @@ e0d7c68759,しまう,しまう,shimau,to finish; to close; to do something compl
 7ef7ecde78,自慢,じまん,jiman,pride; boast,N3,n; vs; vt; adj-no,1318680,,われわれは体力を自慢した。,We took pride in our strength.
 99dc3e9d67,事務,じむ,jimu,business; office work,N3,n,1314270,,退職する前に彼は事務を渡した。,"Before he retired, he had handed over charge of his office."
 bab0ffb17a,示す,しめす,shimesu,to denote; to show; to point out; to indicate,N3,v5s; vt,1317110,,赤信号は、「止まれ」を示す。,"The red traffic light indicates ""stop""."
-f797ab74cc,占める,しめる,shimeru,to comprise; to account for; to make up (of); to hold; to occupy,N3,v1; vt,1389460,,広告費はこの会社の経費の約７％を占めている。,Advertising makes up about 7% of this company's expenses.
+f797ab74cc,占める,しめる,shimeru,to comprise; to account for; to make up (of); to hold; to occupy,N3,v1; vt,1389460,,彼は会社で重要な地位を占めている。,He occupies a prominent position in the firm.
 b341907305,霜,しも,shimo,frost,N3,n,1402930,,今朝、地面は霜で覆われていた。,The ground was covered with frost this morning.
 823b048f98,じゃあ,じゃあ,jaa,well; well then,N3,conj,1005900,,じゃあパーティーで会いましょう。,See you at the party.
 0bd00cd76e,借金,しゃっきん,shakkin,debt; loan; liabilities,N3,n; vs; vt,1323940,,友人から借金しないほうがよい。,I advise you not to borrow money from your friends.
@@ -696,7 +696,7 @@ ba60eb30d1,州,しゅう,shuu,"state (of the US, Australia, India, Germany, etc.
 34502f33ca,週,しゅう,shuu,week,N3,n; n-suf,1333450,,それはその前の週に買ったものでした。,I had bought it the week before.
 832f591208,銃,じゅう,juu,gun,N3,n,1337000,,警察は簡単に銃を使ってはいけない。,Police can't be trigger happy.
 fe4cf66fc4,周囲,しゅうい,shuui,surroundings; circumference; environs,N3,n; adj-no,1331030,,この木は周囲３メートルある。,This tree measures three meters around.
-2f1fe65bc6,収穫,しゅうかく,shuukaku,harvest; crop; ingathering,N3,n; vs; vt,1330510,,私たちはみな収穫の手伝いをした。,We all helped with the harvest.
+2f1fe65bc6,収穫,しゅうかく,shuukaku,harvest; crop; ingathering,N3,n; vs; vt,1330510,,今年はよい収穫を期待している。,We're expecting a good harvest this year.
 86d6931c5b,週間,しゅうかん,shuukan,week; weekly,N3,n,1333500,,もう２週間たったら帰ります。,I will be back in another two weeks.
 3a24c44422,宗教,しゅうきょう,shuukyou,religion,N3,n,1331400,,その両国は宗教と文化が違っている。,The two countries differ in religion and culture.
 60a04003e4,重視,じゅうし,juushi,importance; stress; serious consideration,N3,n; vs; vt,1336260,,彼は口語英語を非常に重視した。,He put great emphasis on spoken English.
@@ -707,7 +707,7 @@ ec1934d7b5,就職,しゅうしょく,shuushoku,finding employment; inauguration,
 4ac6ac022d,重大,じゅうだい,juudai,serious; important; grave; weighty,N3,adj-na; n,1336500,,彼は重大な発見をした。,He made an important discovery.
 b1905d8e82,住宅,じゅうたく,juutaku,resident; housing,N3,n,1334150,,どちらかといえば木造住宅に住みたい。,I'd rather live in a wooden house.
 ff42db8965,集団,しゅうだん,shuudan,group; mass,N3,n,1333730,,君はいまやエリート集団の一員だ。,You are now among the elite.
-f427f2ab2d,集中,しゅうちゅう,shuuchuu,concentration; focusing the mind,N3,n; vs; vt; vi,1333750,,私は読書に集中していた。,I was concentrating on reading.
+f427f2ab2d,集中,しゅうちゅう,shuuchuu,concentration; focusing the mind,N3,n; vs; vt; vi,1333750,,彼は勉強に集中した。,He concentrated on his studies.
 a1ee5baecb,収入,しゅうにゅう,shuunyuu,income; receipts; revenue,N3,n,1330790,,収入以上の生活をするな。,Do not live above your income.
 7c391cdd2b,住民,じゅうみん,juumin,citizens; inhabitants; residents; population,N3,n,1334210,,住民の半数以上はその計画に反対だ。,More than half the residents are opposed to the plan.
 bc3d5a165c,重要,じゅうよう,juuyou,important; momentous; essential; principal; major,N3,adj-na,1336820,,彼は重要な役割を演じた。,He played an important part.
@@ -736,7 +736,7 @@ d22b11ab41,賞,しょう,shou,prize; award,N3,n; n-suf,1351910,,期待された�
 2897f44098,障害,しょうがい,shougai,obstacle; impediment (fault); damage,N3,n; vs; vt,1352060,,彼は予期せぬ障害に出会った。,He met an unexpected obstacle.
 d0cc9588b9,奨学金,しょうがくきん,shougakukin,scholarship,N3,n,1347530,,奨学金を１００万ドル借りてるんだ。,I owe $1 million for my student loans.
 fb2679c1c0,乗客,じょうきゃく,joukyaku,passenger,N3,n,1580490,,乗客はどちらの側にも４人すわっていた。,The passengers sat four aside.
-042e41d200,上京,じょうきょう,joukyou,proceeding to the capital (Tokyo),N3,n; vs; vi,1352980,,彼は商用で上京した。,He came up to Tokyo on business.
+042e41d200,上京,じょうきょう,joukyou,proceeding to the capital (Tokyo),N3,n; vs; vi,1352980,,彼女は１８歳のときに上京した。,She came up to Tokyo at eighteen.
 b465e5e854,状況,じょうきょう,joukyou,state of affairs; situation; circumstances,N3,n,1356700,,状況をお知らせください。,Please let me know the status.
 3c936d0cf2,条件,じょうけん,jouken,conditions; terms,N3,n,1356510,,そちらの条件を受け入れましょう。,We will accept your conditions.
 12c19005ea,正午,しょうご,shougo,noon; mid-day,N3,n; adv,1377080,,彼は正午までここにいるでしょう。,He'll be here until noon.
@@ -745,9 +745,9 @@ b465e5e854,状況,じょうきょう,joukyou,state of affairs; situation; circum
 17c0d3a658,少女,しょうじょ,shoujo,daughter; young lady; virgin; maiden; little girl,N3,n,1580290,,あのかわいい少女は私の妹です。,That pretty girl is my sister.
 86e70a4d27,少々,しょうしょう,shoushou,just a minute; small quantity,N3,adv; n,1594930,,ぼくは少々君に腹が立っているんだ。,I'm a little angry with you.
 0336d92dcd,症状,しょうじょう,shoujou,symptoms; condition,N3,n,1351030,,よくこういう症状が起きますか。,Do you have this symptom often?
-00598d28f9,生じる,しょうじる,shoujiru,to produce; to yield; to result from; to arise; to be generated,N3,v1; vi,1378650,,新しい困難が生じた。,A new difficulty has arisen.
+00598d28f9,生じる,しょうじる,shoujiru,to produce; to yield; to result from; to arise; to be generated,N3,v1; vi,1378650,,事故は不注意から生じる。,Accidents arise from carelessness.
 ab8c8581e1,状態,じょうたい,joutai,condition; situation; circumstances; state,N3,n,1356730,,その古家はひどい状態であった。,The old house was in bad shape.
-6b76d20f62,上達,じょうたつ,joutatsu,improvement; advance; progress,N3,n; vs; vi,1353850,,彼の英語は著しく上達した。,He made remarkable progress in English.
+6b76d20f62,上達,じょうたつ,joutatsu,improvement; advance; progress,N3,n; vs; vi,1353850,,君の英語は上達している。,Your English is improving.
 140a214a45,冗談,じょうだん,joudan,jest; joke,N3,n,1355540,,冗談はもうたくさんだ。,"No more of your jokes, please."
 bc8296f44e,上等,じょうとう,joutou,superiority; first class; very good,N3,adj-no; adj-na; n,1354030,,上等じゃないか！,Bring it on!
 77d12d0c77,衝突,しょうとつ,shoutotsu,collision; conflict,N3,n; vs; vi,1351560,,日米の利害がこの点で衝突した。,Japanese and American interests clashed on this point.
@@ -759,7 +759,7 @@ c8ba548f8f,少年,しょうねん,shounen,boys; juveniles,N3,n,1349170,,少年�
 76ca545a40,商品,しょうひん,shouhin,commodity; article of commerce; goods; stock; merchandise,N3,n,1347310,,商人は商品を売り買いする人だ。,A merchant is a person who buys and sells goods.
 9d02c51185,消防,しょうぼう,shoubou,fire fighting; fire department,N3,n,1350340,,彼が言うには、消防の仕事というのは大忙しか全く暇かのいずれかだそうだ。,He says firefighting is a feast or famine job.
 59d3bcdf1e,情報,じょうほう,jouhou,information; (military) intelligence,N3,n,1356370,,この情報は正しいか。,Is this information right?
-9b7a976736,証明,しょうめい,shoumei,proof; verification,N3,n; vs; vt,1351680,,私が間違っていない事を証明しよう。,I'll show you that I am right.
+9b7a976736,証明,しょうめい,shoumei,proof; verification,N3,n; vs; vt,1351680,,それを証明できますか？,Can you prove it?
 e2dc364bee,女王,じょおう,joou,queen,N3,n,1345020,,英国では女王は君臨するが、支配はしない。,"In England, the queen reigns but does not rule."
 47dd731c9f,職,しょく,shoku,employment,N3,n; n-suf,1357480,,職探しはどうなったの？,How is your job hunting going?
 8d570a517c,職業,しょくぎょう,shokugyou,occupation; business,N3,n,1357510,,婦人に開放されている職業は多い。,There are many careers open to women.
@@ -773,7 +773,7 @@ c4b2e7a3a3,食料,しょくりょう,shokuryou,food,N3,n,1358670,,彼らはじ�
 d83bc64e48,書斎,しょさい,shosai,study,N3,n,1344030,,このドアは書斎に通じている。,This door leads to the study.
 0596cdc023,女子,じょし,joshi,woman; girl,N3,n,1345140,,この学校は男子よりも女子が多い。,There are more girls than boys in this school.
 d64b87f0c2,助手,じょしゅ,joshu,helper; helpmeet; assistant; tutor,N3,n,1344650,,姉は大学の先生の助手として働いている。,My sister works as an assistant to a college professor.
-107fb6f26b,徐々に,じょじょに,jojoni,slowly; little by little; gradually; steadily; quietly,N3,adv,1595480,,父は徐々に回復しています。,My father is getting better by degrees.
+107fb6f26b,徐々に,じょじょに,jojoni,slowly; little by little; gradually; steadily; quietly,N3,adv,1595480,,列車は徐々にスピードを上げた。,The train gained speed gradually.
 cfd38a2853,署名,しょめい,shomei,signature,N3,n; vs; vi,1343640,,この手紙には署名がない。,This letter bears no signature.
 88947a7f87,書物,しょもつ,shomotsu,books,N3,n,1344150,,私たちは、書物から楽しみを得ることができる。,We can derive pleasure from books.
 1e1cd4e481,女優,じょゆう,joyuu,actress,N3,n,1345430,,その女優はせりふを台なしにした。,The actress murdered her lines.
@@ -821,7 +821,7 @@ b250983bb5,姿,すがた,sugata,figure; shape; appearance,N3,n,1307710,,和服�
 0b36d0c00b,スキー,スキー,sukii,skiing,N3,n,1067770,,あなたは毎年何回スキーに行きますか。,How many times a year do you go skiing?
 5a0d393100,救う,すくう,sukuu,to rescue from; to help out of,N3,v5u; vt,1229060,,その犬は少女の命を救った。,The dog saved the girl's life.
 87985bf157,優れる,すぐれる,sugureru,to surpass; to outstrip; to excel,N3,v1; vi,1539080,,彼女は現代の最も優れた画家の一人である。,She is among the best artists of today.
-69257fa105,スケート,スケート,sukeeto,skate(s); skating,N3,n; vs,1068770,,とても寒いからスケートが出来るよ。,It's cold enough to skate.
+69257fa105,スケート,スケート,sukeeto,skate(s); skating,N3,n; vs,1068770,,私はスケートをしに湖に行った。,I went skating on the lake.
 5569286656,少しも,すこしも,sukoshimo,anything of; not one bit,N3,adv,1348900,,事態は少しも変わっていない。,The situation hasn't changed at all.
 ea15f9f78a,過ごす,すごす,sugosu,to pass; to spend; to go through; to tide over,N3,v5s; vt,1196000,,いいクリスマスを過ごしましたか。,Did you have a nice Christmas?
 ef97fe9600,筋,すじ,suji,muscle; string; line,N3,n,1241750,,その小説の筋はわからない。,I don't understand this novel's plot.
@@ -876,20 +876,20 @@ f5a8d92a63,整理,せいり,seiri,sorting; arrangement; adjustment; regulation,N
 f755485505,積極的,せっきょくてき,sekkyokuteki,positive; active; proactive,N3,adj-na,1383030,,彼に父の持っている積極的が全然ない。,He has none of his father's aggressiveness.
 e394e09d00,設計,せっけい,sekkei,plan; design,N3,n; vs; vt,1386020,,私の設計にしたがって、作ってもらいました。,I had it made after my own plan.
 fe228bbe40,絶対,ぜったい,zettai,absolute; unconditional; absoluteness,N3,adj-no,1386840,,アーア、絶対うまくいくと思ったのになあ。,Oh man! I was sure this was going to work out.
-65dfe9149d,セット,セット,setto,set,N3,n,1074600,,すぐにテーブルをセットしなさい。,Set the table at once.
+65dfe9149d,セット,セット,setto,set,N3,n,1074600,,目覚ましを７時にセットしよう。,I'll set the alarm for seven o'clock.
 140ef1e848,設備,せつび,setsubi,equipment; device; facilities; installation,N3,n; vs; vt,1386070,,その実験室には最新式の設備がある。,The laboratory has the most up-to-date equipment.
 2848d83eb7,絶滅,ぜつめつ,zetsumetsu,destruction; extinction,N3,n; vs; vi,1386990,,絶滅は進化の一部である。,Extinction is part of evolution.
 8c406cea71,節約,せつやく,setsuyaku,economising; saving,N3,n; vs; vt,1386350,,バーゲンセールを利用してお金を節約しよう。,Let's take advantage of the bargain sale and save money.
 4008d80f82,責める,せめる,semeru,to condemn; to blame; to criticize,N3,v1; vt,1383160,,彼はその男が盗んだといって責めた。,He accused the man of stealing.
 ff077d041a,善,ぜん,zen,good; goodness; right; virtue,N3,n,1394250,,競争それ自体は善でも悪でもない。,Competition is neither good nor evil in itself.
-d2a6a01df9,全,ぜん,zen,all; whole; entire; complete; overall; pan,N3,pref,1394770,,全新聞がその事件を大きく取り上げた。,All the papers featured the case.
+d2a6a01df9,全,ぜん,zen,all; whole; entire; complete; overall; pan,N3,pref,1394770,,その辞書は全２巻です。,The dictionary comes in two volumes.
 9af40a4fd4,全員,ぜんいん,zen'in,all members (unanimity); all hands; the whole crew,N3,n; adv,1394840,,学生のほとんど全員英語が好きだ。,Almost all the students like English.
 5c723266c3,専攻,せんこう,senkou,major subject; special study,N3,n; vs; vt; adj-no,1389780,,私はフランス語を専攻するつもりです。,I am going to major in French.
 cbe69abc51,全国,ぜんこく,zenkoku,country-wide; nation-wide; whole country; national,N3,n,1581180,,その報道は全国に行き渡った。,The news report spread all over the country.
 0ab1c9e916,先日,せんじつ,senjitsu,the other day; a few days ago,N3,n; adv,1388300,,先日小学校のクラス会に出席した。,The other day I attended a class reunion of my elementary school.
 ec83c27906,前者,ぜんしゃ,zensha,the former,N3,n,1393090,,前者より後者の方がいい。,The former is better than the latter.
 72f846250a,選手,せんしゅ,senshu,player (in game); team,N3,n,1392250,,アキラは上手なテニス選手です。,Akira is a good tennis player.
-c3426903e6,前進,ぜんしん,zenshin,advance; drive; progress,N3,n; vs; vi,1393350,,彼らは川まで前進した。,They advanced to the river.
+c3426903e6,前進,ぜんしん,zenshin,advance; drive; progress,N3,n; vs; vi,1393350,,彼は前進も後退もすまいと決めた。,He decided neither to advance nor to retreat.
 fee426e7d0,センター,センター,sentaa,a center,N3,n,1075040,,学生センターは話をするのに良いところだ。,The student center is a good place to strike up conversations.
 c0d834ed70,全体,ぜんたい,zentai,whole; entirety; whatever (is the matter),N3,n; adj-no; adv,1395660,,私はその話の全体を知っている。,I know the whole of the story.
 a17498ab62,選択,せんたく,sentaku,selection; choice,N3,n; vs; vt,1392290,,私たちは難しい選択に直面している。,We are faced with a difficult choice.
@@ -903,7 +903,7 @@ e9efbc296d,相続,そうぞく,souzoku,succession; inheritance,N3,n; vs; vt,1401
 814b2c6fa4,相当,そうとう,soutou,suitable; fair; tolerable; proper,N3,adj-na; adj-no,1401240,,その場所は今は相当建て込んでいる。,The place is very much built up now.
 30381aa09c,速度,そくど,sokudo,speed; velocity; rate,N3,n,1405050,,その男は一定の速度で車を運転した。,The man drove his car at a uniform speed.
 fb8c3bd96c,底,そこ,soko,bottom; sole,N3,n,1436050,,彼は腹の底まで腐ったやつだ。,He is a thoroughly dishonest character.
-f0070e59ed,そこで,そこで,sokode,so (conj); accordingly; now; then; thereupon,N3,conj,1406090,其処で,そこで私は自分の計画を断念した。,Accordingly I gave up my plans.
+f0070e59ed,そこで,そこで,sokode,so (conj); accordingly; now; then; thereupon,N3,conj,1406090,其処で,そこで他人との相互作用が大切になる。,Then interaction with others becomes important.
 98a2034477,組織,そしき,soshiki,organization; structure; construction; tissue; system,N3,n; vs; vt; vi,1397630,,彼らは政党を組織した。,They organized a political party.
 1655402893,そして,そして,soshite,and,N3,conj,1006730,然して,そして世はこの方によって造られた。,And the world was made through him.
 fb77f8ffbb,注ぐ,そそぐ,sosogu,to pour (into); to irrigate; to pay; to fill; to feed (e.g. a fire),N3,v5g; vt,1581730,,彼は友人を助けることに全力を注いだ。,He concentrated his energies on helping his friend.
@@ -921,10 +921,10 @@ dd28831d22,それでも,それでも,soredemo,but (still); and yet; nevertheless
 d90edf318b,それと,それと,soreto,and then; in addition to that; also; even so,N3,conj,2396190,,それと俺がホモだとしたら、罪になるわけ？,"And if I were gay, would that be a crime?"
 b13a18ea0f,それとも,それとも,soretomo,or; or else,N3,conj,1007010,,トムはやるの？それともやらないの？,Will Tom do it or not?
 84e820e672,損,そん,son,loss; disadvantage,N3,n; adj-na; vs; vi,1406660,,高望みをするとかえって損をする。,You may go farther and fare worse.
-d234fd8e97,損害,そんがい,songai,damage; injury; loss,N3,n; vs; vt,1406710,,その暴風雨は大損害をもたらした。,The storm brought heavy losses.
+d234fd8e97,損害,そんがい,songai,damage; injury; loss,N3,n; vs; vt,1406710,,彼女はその損害でジョンを非難した。,She blamed the damage on John.
 953ee41aed,尊敬,そんけい,sonkei,respect; esteem; reverence; honour,N3,n; vs; vt,1406400,,あなたはだれからも尊敬されている。,You're respected by everybody.
 b1170de661,存在,そんざい,sonzai,existence; being,N3,n; vs; vi,1406150,,神は存在すると思いますか。,Do you believe that God exists?
-9429f093fb,尊重,そんちょう,sonchou,respect; esteem; regard,N3,n; vs; vt,1406460,,私は君の判断を尊重する。,I defer to your judgement.
+9429f093fb,尊重,そんちょう,sonchou,respect; esteem; regard,N3,n; vs; vt,1406460,,少数意見も尊重しなければならない。,You must also respect the opinions of the minority.
 7adaa6336c,他,た,ta,other (esp. places and things),N3,adv; n; adj-no,1949190,,己も生き他も生かせ。,Live and let live.
 3fdcce9a17,田,た,ta,rice field,N3,n,1442730,,彼女は田んぼの方に進んだ。,She made for a rice field.
 1935a3f544,対,たい,tai,versus; against; vs.; v.,N3,n,1409800,,試合は6対6で引き分けに終わった。,The match ended in a 6-6 draw.
@@ -953,12 +953,12 @@ e13f41237b,タイプライター,タイプライター,taipuraitaa,typewriter,N3
 421097f58e,逮捕,たいほ,taiho,arrest; apprehension; capture,N3,n; vs; vt,1411470,,その男性はスパイとして逮捕された。,The man was arrested as a spy.
 771ae04338,ダイヤ,ダイヤ,daiya,dyer; diagram; (railway) schedule; diamond,N3,n,2855660,,列車はダイヤどおりに動いている。,Trains are running on schedule.
 a7bc912ad3,太陽,たいよう,taiyou,sun; solar,N3,n,1408370,,マリーゴールドは太陽とともに起きる。,The marigold rises with the sun.
-010f5bf635,平ら,たいら,taira,flatness; level; smooth; calm; plain,N3,adj-na,1506930,,あの山の頂上は平らだ。,The top of that mountain is flat.
-f5cb9d932e,代理,だいり,dairi,representation; agency; proxy; deputy; agent,N3,n; vs; vt; adj-no,1412400,,彼は父親の代理をした。,He substituted for his father.
+010f5bf635,平ら,たいら,taira,flatness; level; smooth; calm; plain,N3,adj-na,1506930,,その表面は鏡のように平らだった。,Its surface was as flat as a mirror.
+f5cb9d932e,代理,だいり,dairi,representation; agency; proxy; deputy; agent,N3,n; vs; vt; adj-no,1412400,,私が不在の時は彼が私の代理です。,He will be my deputy while I am away.
 de0215662e,大陸,たいりく,tairiku,continent,N3,n; adj-no,1415150,,移住者は大陸から日本海を渡ってきた。,Migrants from the continent crossed the Japan sea.
 20119e5c9b,倒す,たおす,taosu,to throw down; to beat; to bring down; to blow down,N3,v5s; vt,1445770,,座席の背を倒してもいいですか。,May I put my seat back?
 4fbf3d9b7a,タオル,タオル,taoru,(hand) towel,N3,n,1076170,,タオルは全く役に立たなかった。,The towel wasn't useful at all.
-a3c0999c5c,だが,だが,daga,but; however; (and) yet; nevertheless,N3,conj,2055530,,だが、ビルは「バナナ」と言った。,"However, Bill said ""banana."""
+a3c0999c5c,だが,だが,daga,but; however; (and) yet; nevertheless,N3,conj,2055530,,だがすでに、賽は投げられた。,"However, the die had already been cast."
 c1ec09619d,互い,たがい,tagai,mutual; reciprocal,N3,n; adj-no,1268770,,この二人の兄弟は互いに似ている。,These two brothers resemble each other.
 3cffc75454,宝,たから,takara,treasure,N3,n,1516160,,富は一生の宝、知は万代の宝。,Wisdom is better than gold or silver.
 bf35e6a2e6,宅,たく,taku,house; home; husband,N3,n; n-suf,1415750,,ワシントン市の友人宅に泊まります。,I'm staying at my friend's house in Washington City.
@@ -989,7 +989,7 @@ a7ca4ae607,束,たば,taba,handbreadth; bundle,N3,n; n-suf; ctr,1404450,,彼は�
 9cac7f9475,偶,たま,tama,occasional; rare; infrequent,N3,adj-no; adj-na; n,2068840,,友理子はたまの逢瀬を心行くまで楽しんでしまいました。,Yuriko thoroughly enjoyed her occasional secret meetings with her lover.
 42fbc7ed06,弾,たま,tama,bullet; shot; shell,N3,n,1240530,,弾が彼の頬をかすめた。,The bullet grazed his cheek.
 086ada9b06,たまたま,たまたま,tamatama,casually; unexpectedly; accidentally; by chance,N3,adv,1597180,偶々,彼はたまたまそこにいた。,He happened to be there.
-2b5e5351b0,たまらない,たまらない,tamaranai,intolerable; unbearable; unendurable,N3,exp; adj-i,1211340,堪らない,あのカメラが欲しくてたまらない。,I'm dying for that camera.
+2b5e5351b0,たまらない,たまらない,tamaranai,intolerable; unbearable; unendurable,N3,exp; adj-i,1211340,堪らない,冷えたビールがあればたまらないね。,A cold beer would hit the spot!
 bce12bb5a5,黙る,だまる,damaru,to be silent,N3,v5r; vi,1534930,,彼は一日中黙っていた。,He kept silent all day.
 a913d4b1f6,試し,ためし,tameshi,trial; test,N3,n,1312250,,私は試しにその山に登ってみた。,I tried climbing the mountain.
 9b1f1d7515,試す,ためす,tamesu,to attempt; to test,N3,v5s; vt,1312260,,彼はその新しい機械を試してみた。,He tried out that new machine.
@@ -997,16 +997,16 @@ a733c62080,便り,たより,tayori,news; tidings; information; correspondence; l
 593919cd0f,頼る,たよる,tayoru,to rely on; to have recourse to; to depend on,N3,v5r; vi; vt,1597200,,あまり人に頼ってはいけない。,Don't rely too much on others.
 7f7ef4abe8,誰か,だれか,dareka,someone; somebody,N3,pn,1416840,,誰かがドアをノックした。,Someone knocked on the door.
 a22c0d6a0e,段,だん,dan,step; stair; flight of steps; grade; rank; level,N3,n; ctr,1633690,,彼は階段を一度に三段ずつかけあがった。,He jumped up the steps three at a time.
-938fc7e369,単位,たんい,tan'i,unit; denomination; credit (in school),N3,n,1417040,,私は週単位で支払われる。,I am paid by the week.
+938fc7e369,単位,たんい,tan'i,unit; denomination; credit (in school),N3,n,1417040,,この科目は何単位ですか。,How many credits is this course?
 b91001d17a,単語,たんご,tango,word; vocabulary; (usually) single-character word,N3,n,1417330,,これらの単語を一つずつ覚えなさい。,"Learn these words, one by one."
 16c16727fb,男子,だんし,danshi,youth; young man,N3,n,1420070,,このクラスは女子が男子より多いです。,There are more girls than boys in this class.
 c98a6b2988,単純,たんじゅん,tanjun,simplicity,N3,adj-na; n,1417550,,それを信じるなんて君は単純だね。,It's naive of you to believe that.
 d09ecbe5b0,誕生,たんじょう,tanjou,birth,N3,n; vs; vi,1419080,,生命はいつ誕生したのですか。,When did life come into being?
-59dd72cefc,ダンス,ダンス,dansu,dance,N3,n; vs; vi,1077250,,ダンスはスタイルをよくするのにいい。,Dancing is good for the figure.
+59dd72cefc,ダンス,ダンス,dansu,dance,N3,n; vs; vi,1077250,,ダンスは好きですか。,Do you like dancing?
 ce509fd4c7,団体,だんたい,dantai,organization; association,N3,n,1419270,,彼女はこの団体の会員である。,She is a member of this organization.
 e587e8c18a,担当,たんとう,tantou,(in) charge,N3,n; vs; vt,1418160,,担当の方はどなたですか。,Who is the person in charge?
 c7e318382a,単なる,たんなる,tannaru,mere; simple; sheer,N3,adj-pn,1417020,,それは単なる偶然だと思う。,I think it is a mere coincidence.
-28e78ea570,単に,たんに,tanni,simply; merely; only; solely,N3,adv,1417030,,幸福は単に富にあるのではない。,Happiness does not consist simply in wealth.
+28e78ea570,単に,たんに,tanni,simply; merely; only; solely,N3,adv,1417030,,彼は単に好奇心からそれをしただけだ。,He did it simply out of curiosity.
 20bef3d13c,地,ち,chi,earth,N3,n; n-suf,1420730,,彼は地に足がついていない。,He doesn't have his feet on the ground.
 a4766630c6,地位,ちい,chii,(social) position; status,N3,n,1420780,,彼は会社で高い地位にあります。,He holds a high position at the company.
 d74252cb1f,地域,ちいき,chiiki,area; region,N3,n,1420800,,この地域は雨が続くでしょう。,This area will continue to be rainy.
@@ -1015,11 +1015,11 @@ ed560b721e,チーズ,チーズ,chiizu,cheese,N3,n,1077330,,ジョージは朝に
 4dc1084ef7,知恵,ちえ,chie,wisdom; wit; sagacity; sense; intelligence; advice,N3,n,1420530,,彼は知恵のある人だ。,He is a man of wisdom.
 79d117da8a,地下,ちか,chika,basement; underground,N3,n; adj-no,1420840,,彼は地下活動の疑いをかけられた。,He was suspected of underground action.
 c6bc56d6df,違い,ちがい,chigai,difference; discrepancy,N3,n,1158870,,番号違いのようですが。,I am afraid you have the wrong number.
-ce7946728d,違いない,ちがいない,chigainai,(phrase) sure; no mistaking it; for certain,N3,exp; adj-i,1610740,,再婚した今、彼はもっと幸福に違いない。,He must be happier now after having remarried.
+ce7946728d,違いない,ちがいない,chigainai,(phrase) sure; no mistaking it; for certain,N3,exp; adj-i,1610740,,彼の話は本当に違いない。,His story must be true.
 7d4f4be7f4,近頃,ちかごろ,chikagoro,lately; recently; nowadays,N3,adv; n; adj-no,1242300,,近ごろ彼女から便りがない。,I have not heard from her recently.
 88fa4babd2,地球,ちきゅう,chikyuu,the earth,N3,n,1420970,,彼らは地球が平らであると信じた。,They believed that the earth was flat.
 cdb26b7f16,地区,ちく,chiku,district; section; sector,N3,n,1421020,,あなたはこの地区をよく知っていますか。,Are you familiar with this area?
-44dc289889,遅刻,ちこく,chikoku,lateness; late coming,N3,n; vs; vi,1422050,,遅刻するのではないかと心配した。,I was afraid I might be late.
+44dc289889,遅刻,ちこく,chikoku,lateness; late coming,N3,n; vs; vi,1422050,,学校に遅刻しそう！,I'll be late for school!
 f86edd9d41,知事,ちじ,chiji,prefectural governor,N3,n,1420580,,彼は知事と長年の付き合いです。,He is the governor's longtime companion.
 ae8e7129b1,知識,ちしき,chishiki,knowledge; information,N3,n,1420590,,私のドイツ語の知識は貧弱です。,My knowledge of German is poor.
 3f98b61203,父親,ちちおや,chichioya,father,N3,n,1497680,,その少年は父親に似ている。,The boy takes after his father.
@@ -1028,9 +1028,9 @@ e0d0db3ebf,知能,ちのう,chinou,intelligence; brains,N3,n,1420680,,イルカ�
 fbeac8c220,地方,ちほう,chihou,area; locality; district; region; the coast,N3,n,1421450,,彼は今年の夏、東北地方を旅行した。,He traveled through the Tohoku district this summer.
 1255ad0e6f,茶,ちゃ,cha,tea,N3,n,1422570,,わたしはコーヒーよりも茶をこのむ。,I prefer tea to coffee.
 c28e06990a,チャンス,チャンス,chansu,chance; opportunity,N3,n,1078040,,お願いだ！俺にチャンスをくれ。,Come on! Give me a chance.
-5c3831a496,ちゃんと,ちゃんと,chanto,perfectly; properly; exactly,N3,adv; vs,1007720,,彼はちゃんと約束を守る人です。,He is a man of his word.
+5c3831a496,ちゃんと,ちゃんと,chanto,perfectly; properly; exactly,N3,adv; vs,1007720,,彼はいつだってちゃんと勉強している。,He always studies hard.
 06b85de79a,中,ちゅう,chuu,inside; middle; among,N3,n,1620400,,彼は旅行中に病気になった。,He got sick during the trip.
-ee972bb89d,注,ちゅう,chuu,annotation; explanatory note,N3,n; vs; vt,1426520,,このテキストにはたくさんの注がついている。,This textbook has a lot of notes.
+ee972bb89d,注,ちゅう,chuu,annotation; explanatory note,N3,n; vs; vt,1426520,,注はページの下欄についている。,The notes are at the bottom of the page.
 0f75eb5711,中央,ちゅうおう,chuuou,centre; central; center; middle,N3,n; adj-no,1423430,,私たちはその部屋の中央に座った。,We sat in the center of the room.
 510004b9a1,中学,ちゅうがく,chuugaku,middle school; junior high school,N3,n,1423640,,彼は中学時代小説ばかり読んでいた。,He did nothing but read novels in his junior high school days.
 ebe5867327,中古,ちゅうこ,chuuko,used; second-hand; old,N3,adj-no,1424150,,その中古の冷蔵庫はひどい代物だった。,That used refrigerator was a real dog.
@@ -1039,9 +1039,9 @@ ebe5867327,中古,ちゅうこ,chuuko,used; second-hand; old,N3,adj-no,1424150,,
 80c8c02c83,昼食,ちゅうしょく,chuushoku,lunch; midday meal,N3,n,1602330,,今日は昼食をとる時間がない。,I don't have enough time to eat lunch today.
 47dad745df,中心,ちゅうしん,chuushin,center; core; heart; pivot; emphasis; balance,N3,n; adj-no,1424550,,その町の中心にすてきな公園がある。,There is a nice park in the center of the town.
 2d7d2562d4,注目,ちゅうもく,chuumoku,notice; attention; observation,N3,n; vs; vt; vi,1426670,,私達は彼の発言に注目した。,We took notice of his remark.
-842b23c9fd,注文,ちゅうもん,chuumon,order; request,N3,n; vs; vt,1426650,,あなたのためにデザートを注文した。,I've ordered you some dessert.
+842b23c9fd,注文,ちゅうもん,chuumon,order; request,N3,n; vs; vt,1426650,,その本を注文しましたか。,Did you order the book?
 bcbf5309e2,長期,ちょうき,chouki,long time period,N3,adj-no; n,1429850,,長期にわたる病気のあとでジェーンはカウチ・ポテトになった。,"After being ill for a long time, Jane turned into a couch potato."
-4dc252fa39,調査,ちょうさ,chousa,investigation; examination; inquiry; survey,N3,n; vs; vt,1429120,,その調査は進行中です。,The investigation is under way.
+4dc252fa39,調査,ちょうさ,chousa,investigation; examination; inquiry; survey,N3,n; vs; vt,1429120,,警察は調査を続けた。,The police continued their investigation.
 94696ff83d,調子,ちょうし,choushi,tune; tone; key,N3,n,1429170,,この調子では家は買えそうにないな。,"At this rate, we won't be able to buy a house."
 d19e1e7cb4,頂上,ちょうじょう,choujou,top; summit; peak,N3,n; adj-no,1430220,,私達はついに頂上へたどり着いた。,"At last, we reached the summit."
 3ce84453e7,ちょうだい,ちょうだい,choudai,please do for me (preceded by -te); reception; being given; get,N3,exp,1430230,,市民の皆様の御意見をちょうだいする予定です。,We plan to elicit opinions from the public.
@@ -1049,7 +1049,7 @@ d19e1e7cb4,頂上,ちょうじょう,choujou,top; summit; peak,N3,n; adj-no,1430
 d6e26a0b9f,直接,ちょくせつ,chokusetsu,direct; immediate; personal; firsthand,N3,adj-na; n; adj-no; adv,1431110,,彼女に直接言ったらどうですか。,Why don't you tell her directly?
 5441f9df9d,著者,ちょしゃ,chosha,author; writer,N3,n,1427110,,この本の著者は誰ですか。,Who is the author of this book?
 6e524d6fdc,塵,ちり,chiri,dust; dirt,N3,n,1369910,,１年が過ぎ、彼の死体は塵と化した。,A year had passed by and his body turned to dust.
-2e1b2d5c37,遂に,ついに,tsuini,finally; at last,N3,adv,1372630,,彼はついに真実を明かそうとはしなかった。,He would not tell the truth after all.
+2e1b2d5c37,遂に,ついに,tsuini,finally; at last,N3,adv,1372630,,ついに彼女は来なかった。,She didn't turn up after all.
 a1d4ed495c,通過,つうか,tsuuka,passage through; passing,N3,n; vs; vi,1433070,,通過する車に気をつけなさい。,Watch out for passing cars.
 6082d893b1,通学,つうがく,tsuugaku,commuting to school,N3,n; vs; vi,1433090,,彼は自転車で通学する。,He goes to school by bicycle.
 048a8dade7,通行,つうこう,tsuukou,passage; passing,N3,n; vs; vi,1433180,,ここは大型車の通行は禁止されている。,There is no passage for big vehicles here.
@@ -1059,7 +1059,7 @@ f144cdb49c,通信,つうしん,tsuushin,correspondence; communication; news; sig
 331fc42604,掴む,つかむ,tsukamu,to seize; to catch; to grasp,N3,v5m; vt,1433650,,彼はロープをつかんだ。,He caught hold of the rope.
 e6e567643f,疲れ,つかれ,tsukare,tiredness; fatigue,N3,n,1483730,,疲れが彼女の顔に見えた。,Fatigue showed on her face.
 7044f13335,付き合い,つきあい,tsukiai,association; socializing; fellowship,N3,n,1495640,,彼は知事と長年の付き合いです。,He is the governor's longtime companion.
-9edfc06f0c,次々,つぎつぎ,tsugitsugi,in succession; one by one,N3,adv; adv-to; n,1597850,,次々に動物が死んだ。,"One after another, the animals died."
+9edfc06f0c,次々,つぎつぎ,tsugitsugi,in succession; one by one,N3,adv; adv-to; n,1597850,,彼らは次々と出発した。,They started one after another.
 d5a89e32c4,就く,つく,tsuku,"to settle in (place); to take (seat, position); to study (under teacher)",N3,v5k; vi,1331530,,友人の好意で職に就くことができた。,I was able to get a job through the good offices of my friend.
 af699ddbb2,付ける,つける,tsukeru,to attach; to join; to add; to append,N3,v1; vt,1495770,,君この車に高い値を付けすぎだよ。,You are asking too much for this car.
 8d3ff79d95,土,つち,tsuchi,earth; soil,N3,n,1445270,,種の上に少し土をかぶせなさい。,Cover the seeds with a little earth.
@@ -1068,10 +1068,10 @@ c327a33164,包み,つつみ,tsutsumi,bundle; package; parcel; bale,N3,n,1515340,
 b30b244443,勤め,つとめ,tsutome,service; duty; business; responsibility; task; Buddhist religious services,N3,n,1240810,,お勤めはどちらですか。,Who do you work for?
 b30544a54e,務め,つとめ,tsutome,service; duty; Buddhist religious services,N3,n,1240810,,お勤めはどちらですか。,Who do you work for?
 e629f70aca,繋ぐ,つなぐ,tsunagu,to tie; to fasten; to connect; to transfer (phone call),N3,v5g; vt,1251900,,ボスに電話をつないで下さい。,"Put me through to the boss, please."
-43f9074428,常に,つねに,tsuneni,always; constantly,N3,adv,1355970,,常に疲労感があります。,I always have a tired feeling.
+43f9074428,常に,つねに,tsuneni,always; constantly,N3,adv,1355970,,法が常に公平であるとは限らない。,The law is not always fair.
 778765a79e,角,つの,tsuno,horn,N3,n,1206120,,カタツムリがすっと角を出した。,The snail shot out its horns.
 526a0047ad,翼,つばさ,tsubasa,wings,N3,n,1547530,,それは翼の全長が約４インチある。,It has a wingspan of about four inches.
-9a7106c569,つまり,つまり,tsumari,in short; in brief; in other words,N3,adv,1610430,詰まり,つまり君が責任を取るべきだったのだ。,"In brief, you should have accepted the responsibility."
+9a7106c569,つまり,つまり,tsumari,in short; in brief; in other words,N3,adv,1610430,詰まり,つまり、彼が間違ってたのよ。,"In short, he was wrong."
 fc43373a26,罪,つみ,tsumi,crime; fault; indiscretion,N3,n; adj-na; adj-no,1296680,,ビルはその罪を犯していなかった。,Bill did not commit the crime.
 236e0b11a0,詰める,つめる,tsumeru,to pack; to shorten; to work out (details),N3,v1; vt,1226510,,丈を少し詰めていただけますか。,Could you make it a little shorter for me?
 d870dff504,積もる,つもる,tsumoru,to pile up,N3,v5r; vi,1382990,,雪が地面に厚く積もっている。,Snow lies thick on the ground.
@@ -1088,11 +1088,11 @@ dad6329f85,定期,ていき,teiki,fixed term,N3,n,1435490,,彼らは定期旅客
 46cd2cf7a5,提出,ていしゅつ,teishutsu,presentation; submission; filing,N3,n; vs; vt,1436410,,彼は辞表を提出した。,He handed in his resignation.
 dfb2d21193,程度,ていど,teido,degree; amount; grade; standard; of the order of (following a number),N3,n; adv; n-suf,1436540,,この程度のお金じゃ長くは持たないだろう。,This sum of money won't go far.
 bad69dcdd2,停留所,ていりゅうじょ,teiryuujo,bus or tram stop,N3,n,1435080,,バスの停留所まで競争しよう。,I'll race you to the bus stop.
-9a64047c66,デート,デート,deeto,date; go on a date,N3,n; vs; vi,1081430,,アンディはけっしてデートにおくれたことはない。,Andy is never late for a date.
+9a64047c66,デート,デート,deeto,date; go on a date,N3,n; vs; vi,1081430,,私は彼女をデートに誘った。,I asked her for a date.
 371f1b3f39,敵,てき,teki,enemy; rival,N3,n,1582000,,彼は敵に不意打ちを食わせた。,He surprised his opponent.
 f1250de70c,出来事,できごと,dekigoto,incident; affair; happening; event,N3,n,1340570,,このようのしてその出来事は起こった。,This is how the incident happened.
 ca16268bbb,適する,てきする,tekisuru,to fit; to suit,N3,vs-s; vi,1437340,,この靴は走るのに適していない。,These shoes are not suitable for running.
-d2dbd78eca,適切,てきせつ,tekisetsu,pertinent; appropriate; adequate; relevance,N3,adj-na; n,1437430,,あれはどうも適切な発言ではなかった。,That was not at all an appropriate remark.
+d2dbd78eca,適切,てきせつ,tekisetsu,pertinent; appropriate; adequate; relevance,N3,adj-na; n,1437430,,それは討論に適切な論題ではない。,It's not a suitable topic for discussion.
 752d199c2e,適度,てきど,tekido,moderate,N3,adj-na; adj-no; n,1437440,,私はいつも適度なスピードで運転しています。,I always drive at a moderate speed.
 27c52f37c2,適用,てきよう,tekiyou,applying,N3,n; vs; vt,1437500,,この法律はすべての人に適用される。,This law applies to everybody.
 df68a4c0c8,できれば,できれば,dekireba,if possible,N3,exp,2825960,,出来れば明日までに帰ります。,"I'll be back by tomorrow, if possible."
@@ -1121,7 +1121,7 @@ ab3d3e2bd7,同一,どういつ,douitsu,identity; sameness; similarity,N3,adj-no;
 0197af118e,当時,とうじ,touji,at that time; in those days,N3,n; adv,1449090,,その当時を回想すれば夢のようだ。,"When I look back upon those days, it all seems like a dream."
 271ffb6876,動詞,どうし,doushi,verb,N3,n,1451380,,この動詞の変化を言えますか。,Can you conjugate this verb?
 4e4e228253,同時,どうじ,douji,simultaneous(ly); concurrent; same time; synchronous,N3,adj-f,1452500,,お菓子を持っていたり同時に食べたりはできない。,"You cannot have your cake and eat it, too."
-b9f82a4617,どうしても,どうしても,doushitemo,by all means; at any cost; no matter what,N3,exp; adv,1466950,如何しても,残念ですが、あなたの名前をどうしても覚えられない。,I'm sorry to say I don't remember your name.
+b9f82a4617,どうしても,どうしても,doushitemo,by all means; at any cost; no matter what,N3,exp; adv,1466950,如何しても,私はこのテストにどうしても受からなくてはならない。,"I must pass this exam, no matter what."
 c85827d209,到着,とうちゃく,touchaku,arrival,N3,n; vs; vi,1449870,,その列車は予定どおりに到着した。,The train arrived on schedule.
 5c2b71ef11,道徳,どうとく,doutoku,morals,N3,n,1454240,,彼は道徳力に欠けていた。,He was lacking in moral fiber.
 17dc7366d9,投票,とうひょう,touhyou,voting; poll,N3,n; vs; vi,1447320,,私はケンに投票した。,I gave my vote to Ken.
@@ -1130,10 +1130,10 @@ d2fd46f58a,同僚,どうりょう,douryou,coworker; colleague; associate,N3,n,14
 f6da4441b7,道路,どうろ,douro,road; highway,N3,n,1454290,,その崖は道路の上に突き出ている。,The cliff hangs over the road.
 8d8001f8cf,通す,とおす,toosu,to let pass; to overlook; to continue,N3,v5s; vt,1432900,,彼はその訪問者を居間に通した。,He let the visitor into the living room.
 6763e0f981,通り,とおり,toori,in accordance with ~; following ~; ~ Street; ~ Avenue,N3,n,1432920,,この煙突は通りが悪くなった。,This chimney has begun to draw badly.
-c1ddd6b914,通り過ぎる,とおりすぎる,toorisugiru,to pass; to pass through,N3,v1; vi,1432980,,彼はその家を通り過ぎました。,He walked past the house.
+c1ddd6b914,通り過ぎる,とおりすぎる,toorisugiru,to pass; to pass through,N3,v1; vi,1432980,,バスはバス停を通り過ぎてしまった。,The bus went past the bus stop.
 bba3ad9899,都会,とかい,tokai,city,N3,n; adj-no,1444970,,あの人達は都会の生活にあこがれている。,They are longing for city life.
 ff30b33097,時,とき,toki,time; hour; occasion; moment,N3,n,1315840,,彼はいわゆる時の人だ。,He is what we call the man of the hour.
-a14ba106bc,解く,とく,toku,to unfasten,N3,v5k; vt,1198890,,誤解を解いてくださってありがとう。,Thank you for clearing up the misunderstanding.
+a14ba106bc,解く,とく,toku,to unfasten,N3,v5k; vt,1198890,,誤解を解くためにこれを書いています。,This is to clear up the misunderstanding.
 9ed2e741fa,毒,どく,doku,poison; toxicant,N3,n,1455500,,酒は百薬の長というが、飲み過ぎは体に毒だ。,"They say that alcohol is the best medicine, but drinking too much is poisonous to the body."
 f57860a6ca,得意,とくい,tokui,pride; triumph; prosperity,N3,n; adj-na; adj-no,1454510,,あなたは数学が得意ですか。,Are you good at mathematics?
 d45a4669a3,読書,どくしょ,dokusho,reading,N3,n; vs; vi,1456420,,母はメガネなしでは読書できない。,My mother can't read without glasses.
@@ -1145,30 +1145,30 @@ d45a4669a3,読書,どくしょ,dokusho,reading,N3,n; vs; vi,1456420,,母はメ�
 dce7ebe444,どこか,どこか,dokoka,somewhere; anywhere,N3,n; adv,1189000,何処か,どこかおかしいと一目で私にはわかりました。,I could tell at a glance that something was wrong.
 4fa73fd5b1,ところが,ところが,tokoroga,however; while; even if,N3,conj,1008570,所が,ところが実はどうすることもできないのです。,"As it is, I can do nothing."
 af617a11ed,ところで,ところで,tokorode,by the way; even if; no matter what,N3,prt; conj,1343110,所で,ところで、ちょっと話があるんだ。,"By the way, I have something to tell you."
-adddc0dcc8,登山,とざん,tozan,mountain-climbing,N3,n; vs; vi,1444780,,その靴は登山には向かないよ。,Those shoes won't do for climbing.
+adddc0dcc8,登山,とざん,tozan,mountain-climbing,N3,n; vs; vi,1444780,,トムは登山に興味がある。,Tom is interested in mountaineering.
 142b45f619,都市,とし,toshi,town; city; municipal; urban,N3,n; adj-no,1444990,,この都市の面積はどれくらいか。,What is the area of this city?
 54e840405e,年月,としつき,toshitsuki,months and years,N3,n,1582870,,あれだけのコインを収集するのにどれだけの年月がかかりましたか。,How long did it take you to collect so many coins?
 c660f5b541,図書,としょ,tosho,books,N3,n,1370410,,私のところの図書は自由にお使い下さい。,You're welcome to any book in my library.
 2af3aed135,年寄,としより,toshiyori,old people; the aged,N3,n; adj-no,1598750,年寄り,お年寄りをからかってはいけません。,Don't make fun of old people.
-e599741fb6,閉じる,とじる,tojiru,"to close (e.g. book, eyes); to shut",N3,v1; vt; vi,1508550,,彼は目を閉じました。,He closed his eyes.
+e599741fb6,閉じる,とじる,tojiru,"to close (e.g. book, eyes); to shut",N3,v1; vt; vi,1508550,,本を閉じなさい。,Close your book.
 5b36334b8a,途端,とたん,totan,"just (now, at the moment, etc.)",N3,n; adv,1610870,,これをきいたとたん、彼は真っ青になった。,"On hearing this, he turned pale."
 30dc28fcf5,土地,とち,tochi,plot of land; lot; soil,N3,n,1445470,,新しい土地に慣れるには、時間がかかるものですよね。,It always takes time to get used to a new place.
 b0fe689407,突然,とつぜん,totsuzen,abruptly; suddenly; unexpectedly; all at once,N3,adj-no; adj-na; adv,1457040,,すべて突然起こった。,Everything happened all at once.
 7ea8d83553,トップ,トップ,toppu,top,N3,n,1085030,,彼はもう少しの所でトップの部にはいるところだった。,He ranked close to the top.
 37b92c0329,届く,とどく,todoku,to reach,N3,v5k; vi,1457200,,私あての手紙は届いていますか？,Have any letters arrived for me?
 5f300646e4,とにかく,とにかく,tonikaku,anyhow; at any rate; anyway; somehow or other; generally speaking; in any case,N3,adv,1443990,兎に角,とにかく、試験が終わってほっとしたよ。,"Anyhow, I'm relieved the test is over."
-d07f542720,飛ばす,とばす,tobasu,to skip over; to omit,N3,v5s; vt,1485230,,トムは社命でボストンに飛ばされた。,Tom was sent by his company to Boston.
+d07f542720,飛ばす,とばす,tobasu,to skip over; to omit,N3,v5s; vt,1485230,,私たちはその鳥を飛ばした。,We let the bird fly.
 b4d7ffd3f9,飛び出す,とびだす,tobidasu,to jump out; to rush out; to fly out,N3,v5s; vi,1485350,,猫が部屋から飛び出した。,A cat dashed out of the room.
 4591eb1d00,留める,とめる,tomeru,to fasten; to turn off; to detain,N3,v1; vt,1310670,,彼は私を気にも留めなかった。,He took no notice of me.
 8b4138b415,友,とも,tomo,friend; companion; pal,N3,n,1539980,,まさかの時の友こそ真の友。,A friend in need is a friend indeed.
 89564cdaf0,共に,ともに,tomoni,sharing with; participate in,N3,adv,1234260,,私と共に来てくれませんか。,Would you mind coming with me?
 94cd75297e,土曜,どよう,doyou,Saturday,N3,n,1445580,,土曜に学校がありますか。,Do you go to school on Saturday?
 7feb0c183f,虎,とら,tora,tiger,N3,n,1267610,,万一虎がおりから出てきたらどうしますか。,"If a tiger should come out of the cage, what would you do?"
-87d53d42f3,ドライブ,ドライブ,doraibu,drive; trip by car; driving,N3,n,1088580,,ドライブするのはどうですか。,How about going for a drive?
+87d53d42f3,ドライブ,ドライブ,doraibu,drive; trip by car; driving,N3,n,1088580,,私は新しい高速道路をドライブして楽しかった。,I enjoyed driving on the new highway.
 42d999cbab,トラック,トラック,torakku,truck; (running) track,N3,n,1085760,,,
 bcadb9720d,ドラマ,ドラマ,dorama,drama,N3,n,1088830,,ナポレオンの一生はすばらしいドラマだった。,Napoleon's life was a great drama.
 e4e30dab43,トランプ,トランプ,toranpu,playing cards (lit: trump),N3,n,1086410,,トランプでごまかすのはよくないことだ。,It is wrong to cheat at cards.
-142fcb9705,取り上げる,とりあげる,toriageru,to take up; to pick up; to disqualify; to confiscate; to deprive,N3,v1; vt,1326800,,彼女はガラスの花瓶を取り上げた。,She picked up one of the glass vases.
+142fcb9705,取り上げる,とりあげる,toriageru,to take up; to pick up; to disqualify; to confiscate; to deprive,N3,v1; vt,1326800,,そのテレビ番組は新しい問題をよく取り上げる。,New problems are often brought up on that TV programme.
 15f5aaa2cc,努力,どりょく,doryoku,great effort; exertion; endeavour; effort,N3,n; vs; vi,1445130,,彼は競争に勝とうと努力した。,He endeavored to win the contest.
 e8e0e10e57,ドレス,ドレス,doresu,dress,N3,n,1089280,,あのドレスは彼女によく似合う。,That dress really becomes her.
 58c5df73fd,取れる,とれる,toreru,to come off; to be taken off; to be removed,N3,v1; vi,1326990,,オリーブの実から油が取れます。,Oil is extracted from olives.
@@ -1195,7 +1195,7 @@ de314c95de,なぜなら,なぜなら,nazenara,because,N3,conj,1009410,何故な�
 8b63615acb,納得,なっとく,nattoku,consent; assent; understanding,N3,n; vs; vt; vi,1470080,,私は全然納得していない。,I'm not convinced at all.
 9d47958486,何,なに,nani,what,N3,pn,1577100,,今のアナウンスは何だったのですか。,What did the announcement just say?
 08f3d1eb54,何か,なにか,nanika,something,N3,pn,1188270,,何か、全部、こじつけって感じがするんだけど・・・。,"Somehow, all those reasons sound rather far fetched."
-5efa5daa2b,なにも,なにも,nanimo,nothing,N3,exp,1188490,何も,過ちのない者は何も作り出せない。,He who makes no mistakes makes nothing.
+5efa5daa2b,なにも,なにも,nanimo,nothing,N3,exp,1188490,何も,何も変わらない。,That won't change anything.
 9ede43e44c,鍋,なべ,nabe,saucepan; pot,N3,n,1459720,,夏に鍋なんか食べたくない。,I don't want to eat such things like hotpot in summer.
 04f80af544,生,なま,nama,draft (beer); raw; unprocessed,N3,n,1378450,,あの試合は生で見たよ。,I saw the game live.
 6e5fe06358,怠ける,なまける,namakeru,to be idle; to neglect,N3,v1; vi,1410660,,怠けていて母にしかられた。,I was scolded by my mother for being lazy.
@@ -1203,14 +1203,14 @@ cae492d243,波,なみ,nami,wave,N3,n,1470970,,船は波のなすがままにな�
 037925a6d6,涙,なみだ,namida,tear,N3,n,1555930,,２粒の涙が彼女のほおを流れ落ちた。,Two tears fell down her cheeks.
 7f56822dfc,悩む,なやむ,nayamu,to be worried; to be troubled,N3,v5m; vi,1469870,,彼は何か悩んでいるようだ。,He seems to be worried about something.
 0989459c37,縄,なわ,nawa,rope; hemp,N3,n,1459830,,彼は縄で木に縛り付けられた。,He was tied to the tree with a rope.
-2d389db4db,何で,なんで,nande,Why?; What for?,N3,adv,1611020,,何でわたしなの？,Why me?
+2d389db4db,何で,なんで,nande,Why?; What for?,N3,adv,1611020,,何で彼女はそんなことをしたのか。,What made her do so?
 9ebc3edd19,何でも,なんでも,nandemo,by all means; everything,N3,exp,1611030,,この犬は何でもほとんど食べます。,This dog eats almost anything.
 39dd361425,何とか,なんとか,nantoka,somehow; anyhow; one way or another,N3,adv; vs,1188420,,何とかできると思うよ。,I think I can handle it.
 395b9a867b,似合う,にあう,niau,to suit; to match; to become; to be like,N3,v5u; vi,1314680,,あのドレスは彼女によく似合う。,That dress really becomes her.
 b01e686ddf,苦手,にがて,nigate,poor (at); weak (in); dislike (of),N3,adj-na; n,1244470,,私は水泳が苦手です。,I am poor at swimming.
 d0ffc4ad62,握る,にぎる,nigiru,to grasp; to seize; to mould sushi,N3,v5r; vt,1152720,,彼は両手でロープをしっかり握っていた。,He grasped the rope with two hands.
 b115c24eac,日,にち,nichi,day (of the month); counter for days; Sunday (abbreviation),N3,suf,2083100,,土日月の午前１０時半から午後４時まで開館。,"Open from 10:30am to 4pm on Sat, Sun, and Mon."
-8906b928b2,日常,にちじょう,nichijou,ordinary; regular; everyday; usual,N3,adj-no; n; adv,1464180,,日常の運動はあなたのためになる。,Moderate exercise is good for you.
+8906b928b2,日常,にちじょう,nichijou,ordinary; regular; everyday; usual,N3,adj-no; n; adv,1464180,,これらの話は口語体の日常の言葉で語られる。,These stories are told in colloquial and everyday language.
 183905b21d,日曜,にちよう,nichiyou,Sunday,N3,n,1464880,,銀行は日曜にはやってません。,The bank isn't open on Sundays.
 2128a2cade,日光,にっこう,nikkou,sunlight,N3,n,1464030,,この部屋はあまり日光が当たらない。,This room gets little sunshine.
 fca12641c2,にっこり,にっこり,nikkori,smile sweetly; smile; grin,N3,adv; adv-to; vs,1632320,,彼女はにっこり笑ってそういった。,She said so with a smile.
@@ -1248,7 +1248,7 @@ a5cf314cf9,残す,のこす,nokosu,"to leave (behind, over); to bequeath; to sav
 8d2c6575c2,望み,のぞみ,nozomi,wish; desire; (a) hope,N3,n,1519620,,あなたの望みが実現するといいですね。,I hope your wish will come true.
 767cb5e2e6,望む,のぞむ,nozomu,to desire; to wish for; to see; to command (a view of),N3,v5m; vt,1519630,,全国民が平和を望んでいる。,The whole nation wants peace.
 aeff3c4d96,後,のち,nochi,afterwards; since then; in the future,N3,n; adv; adj-no,1269330,,晴れ後曇りでした。,"It was sunny, then cloudy."
-4850008747,ノック,ノック,nokku,knock; fungo (baseball),N3,n; vs; vt,1093920,,ノックをせずに私の部屋に入ってくるな。,Don't come into my room without knocking.
+4850008747,ノック,ノック,nokku,knock; fungo (baseball),N3,n; vs; vt,1093920,,誰かがドアをノックした。,Someone knocked on the door.
 ad88f57a3e,伸ばす,のばす,nobasu,to lengthen; to stretch; to reach out; to grow (beard),N3,v5s; vt,1600290,,私はズボンのしわをアイロンで伸ばした。,I ironed out the wrinkles in my pants.
 d5c6b153f1,伸びる,のびる,nobiru,"to stretch; to extend; to make progress; to grow (beard, body height)",N3,v1; vi,1358870,,彼女は急速に英語力が伸びた。,Her proficiency in English rapidly improved.
 703453c2a3,述べる,のべる,noberu,to state; to express; to mention,N3,v1; vt,1340820,,私は客に別れのあいさつを述べた。,I bade farewell to the guests.
@@ -1265,13 +1265,13 @@ f33e48aa94,パイプ,パイプ,paipu,pipe; tube; channels; official or otherwise
 66d7ecadb1,俳優,はいゆう,haiyuu,actor; actress; player; performer,N3,n,1471970,,彼は俳優になるべきだった。,He ought to have been an actor.
 b937b60491,パイロット,パイロット,pairotto,pilot,N3,n,1101260,,私の夢はパイロットになることです。,My dream is to become a pilot.
 2ebc49d99b,墓,はか,haka,grave; tomb,N3,n,1514840,,私は彼の墓を立ち去り難かった。,I hesitated to leave his grave.
-9d6bea343d,馬鹿,ばか,baka,fool; idiot; trivial matter; folly,N3,n,1601260,,なんという馬鹿なことだろう。,What a piece of folly!
+9d6bea343d,馬鹿,ばか,baka,fool; idiot; trivial matter; folly,N3,n,1601260,,ボルトがバカになってる。,The bolt is not working.
 5b445da9d8,博士,はかせ,hakase,doctorate; PhD,N3,n; n-suf,1474620,,彼は心理学博士の学位を持っている。,He has a doctor's degree in psychology.
 6b741662df,計る,はかる,hakaru,to measure; to weigh; to survey,N3,v5r; vt,1600650,,さあ、あなたの体温を計りましょう。,"Now, I'll take your temperature."
 ee21222664,吐く,はく,haku,to breathe; to tell (lies); to vomit; to disgorge,N3,v5k; vt,2646460,,吐いてしまいました。,I threw up my food.
-00612a587a,拍手,はくしゅ,hakushu,clapping hands; applause,N3,n; vs; vi,1474820,,その公演は万雷の拍手を受けた。,The performance was received with applause.
+00612a587a,拍手,はくしゅ,hakushu,clapping hands; applause,N3,n; vs; vi,1474820,,観客はその女優に拍手を送った。,The audience applauded the actress.
 978071c13d,莫大,ばくだい,bakudai,enormous; vast,N3,adj-na,1476060,,ジョンは莫大な財産を相続した。,John inherited a large fortune.
-30f0623cca,爆発,ばくはつ,bakuhatsu,explosion; detonation; eruption,N3,n; vs; vi,1475910,,そのニュースは彼の怒りを爆発させた。,The news caused him to explode with anger.
+30f0623cca,爆発,ばくはつ,bakuhatsu,explosion; detonation; eruption,N3,n; vs; vi,1475910,,ガスタンクが突然爆発した。,The gas tank suddenly blew up.
 24194e1918,博物館,はくぶつかん,hakubutsukan,museum,N3,n,1474720,,あの博物館はくるに値する。,That museum is worth visiting.
 049907be5e,激しい,はげしい,hageshii,violent; vehement; intense,N3,adj-i,1600720,,その２チームは激しく戦った。,The two teams fought very hard.
 c4b4192429,はさみ,はさみ,hasami,scissors,N3,n,1573820,鋏,ジェイはその古いはさみを拾い上げた。,Jay picked up the old scissors.
@@ -1289,21 +1289,21 @@ f4fd9f8f66,畑,はたけ,hatake,field,N3,n,1476520,,春になると畑をほり�
 7a68fa62f5,バッグ,バッグ,baggu,bag; bug,N3,n,1099100,,バッグはどこに置けばいいですか。,Where can I put my bag?
 b9edd7963b,発見,はっけん,hakken,discovery; detection; finding,N3,n; vs; vt,1477310,,彼は新しい星を発見した。,He discovered a new star.
 7b2ac42cba,発行,はっこう,hakkou,issue (publications),N3,n; vs; vt,1477390,,この地方新聞は週に１回発行される。,This local newspaper is published once a week.
-215a642747,発車,はっしゃ,hassha,departure of a vehicle,N3,n; vs; vi,1477500,,列車は五時ちょうどに発車した。,The train left at five o'clock to the minute.
-b57a219b43,罰する,ばっする,bassuru,to punish; to penalize,N3,vs-s; vt,1478080,,どうしてあなたは彼らを罰しているのですか。,What are you punishing them for?
+215a642747,発車,はっしゃ,hassha,departure of a vehicle,N3,n; vs; vi,1477500,,バスは五分後に発車します。,The bus leaves in five minutes.
+b57a219b43,罰する,ばっする,bassuru,to punish; to penalize,N3,vs-s; vt,1478080,,ホワイト先生は少年を試験のカンニングで罰した。,Mr White punished the boy for cheating on the examination.
 7bf9f0076e,発達,はったつ,hattatsu,development; growth,N3,n; vs; vi,1477680,,彼の精神発達は遅かった。,His mental development was slow.
 1038a70c3e,ばったり,ばったり,battari,with a clash (thud); with a bang; plump; flop,N3,adv; adv-to,1632430,,道でばったり彼女に会いましてね。,I just ran into her on the street.
 b5b2724a2f,発展,はってん,hatten,development; growth,N3,n; vs; vi,1477720,,商業は都市の発展をもたらした。,Commerce led to the development of cities.
 738eff46a4,発表,はっぴょう,happyou,announcement; publication,N3,n; vs; vt,1477840,,２人は婚約を発表した。,They have announced their engagement.
 d9d15cf734,発明,はつめい,hatsumei,invention,N3,n; vs; vt,1477910,,エジソンが電球を発明した。,Edison invented the light bulb.
-cc409e931a,話し合う,はなしあう,hanashiau,to discuss; to talk together,N3,v5u; vt,1562310,,ここでその問題について話し合いましょう。,Let's discuss the matter here.
+cc409e931a,話し合う,はなしあう,hanashiau,to discuss; to talk together,N3,v5u; vt,1562310,,私たちは将来の計画を話し合った。,We discussed our plans for the future.
 aa0b4f216c,放す,はなす,hanasu,to separate; to set free,N3,v5s; vt,1516460,,その犬はボールを放そうとしなかった。,The dog wouldn't let go of the ball.
 156957f2ed,離す,はなす,hanasu,to part; divide; separate,N3,v5s; vt,1550830,,油は火から離しておきなさい。,Keep oil away from the fire.
 0024055e8e,離れる,はなれる,hanareru,to be separated from; to leave; to go away; to be a long way off,N3,v1; vi,1550840,,彼女は夕食後テーブルを離れた。,She left the table after dinner.
 a101c852f4,羽,はね,hane,feather; plume; down,N3,n,1171680,羽根,同じ色の羽の鳥は共に集まるものだ。,Birds of a feather flock together.
 3fe84c43ef,幅,はば,haba,width; breadth,N3,n,1500880,,この川の幅が１マイルある。,This river is one mile across.
 0caca661c5,母親,ははおや,hahaoya,mother,N3,n,1515120,,その女の子は彼女の母親と似ている。,The girl resembles her mother.
-a38cde5655,省く,はぶく,habuku,to omit; to eliminate; to curtail; to economize,N3,v5k; vt,1351040,,この単語を省きなさい。,Leave out this word.
+a38cde5655,省く,はぶく,habuku,to omit; to eliminate; to curtail; to economize,N3,v5k; vt,1351040,,この機械は多くの労力を省いてくれる。,This machine saves us a lot of labor.
 f7a2ae495f,場面,ばめん,bamen,scene; setting (e.g. of novel),N3,n,1355910,,特にこの場面が好きですねえ。,I like this scene in particular.
 3d1e878581,原,はら,hara,field; plain; prairie; tundra; moor; wilderness,N3,n,1261140,,私達がよく野球をして遊んだ原は今すっかり家が建て込んでしまった。,The field where we used to play ball is now all built up.
 676b358d1e,腹,はら,hara,abdomen; belly; stomach,N3,n,1501110,,あの人は口と腹が反対だ。,He says one thing and means another.
@@ -1314,7 +1314,7 @@ cb012edb7f,バン,バン,ban,bun; van (caravan); VAN (value-added network),N3,n,
 01dda94e77,範囲,はんい,han'i,extent; scope; sphere; range,N3,n,1481890,,それらの範囲や形は不明確である。,Their scope and shape is unclear.
 8bc52096d2,反抗,はんこう,hankou,opposition; resistance,N3,n; vs; vi,1480380,,このごろ彼は親に反抗する。,These days he disobeys his parents.
 5c93fedd45,犯罪,はんざい,hanzai,crime,N3,n,1481590,,戦争は人類に対する犯罪だ。,War is a crime against humanity.
-ba9c96795d,ハンサム,ハンサム,hansamu,handsome,N3,adj-na,1096560,,あのハンサムな男の子を見て。,Look at that good-looking boy.
+ba9c96795d,ハンサム,ハンサム,hansamu,handsome,N3,adj-na,1096560,,彼はハンサムな若者です。,He is a handsome young man.
 3b88931b34,判断,はんだん,handan,judgement; decision,N3,n; vs; vt,1478620,,人を見かけで判断してはいけない。,You should not judge people by their appearance.
 bd0d639908,犯人,はんにん,hannin,offender; criminal,N3,n,1481630,,その犯人はまだつかまっていない。,The criminal is still at large.
 f568334fa2,販売,はんばい,hanbai,sale; selling; marketing,N3,n; vs; vt,1481800,,あの店では果物と野菜を販売している。,They deal in fruit and vegetables at that store.
@@ -1333,15 +1333,15 @@ b0073ea226,非常,ひじょう,hijou,emergency; extraordinary; unusual,N3,adj-na
 91d73df989,日付,ひづけ,hizuke,date; dating,N3,n,1464340,,その手紙の日付はいつですか。,What's the date of the letter?
 b52e17197f,必死,ひっし,hisshi,inevitable death; desperation; frantic; inevitable result,N3,n,1601890,,彼は名声を守ろうと必死だった。,He was desperate to defend his reputation.
 1bd65d97c5,ぴったり,ぴったり,pittari,exactly; neatly; sharp,N3,adv; adv-to; vs,1010900,,彼は７時ぴったりに家に着いた。,He got home at seven sharp.
-b94c212dad,引っ張る,ひっぱる,hipparu,to pull; to draw; to stretch; to drag; to pull the ball (baseball),N3,v5r; vt,1601900,,その子供は母親のコートを引っ張った。,The young boy pulled on his mother's coat.
-0422a82e00,否定,ひてい,hitei,negation; denial; repudiation,N3,n; vs; vt,1482990,,その事実は否定できない。,The fact cannot be denied.
+b94c212dad,引っ張る,ひっぱる,hipparu,to pull; to draw; to stretch; to drag; to pull the ball (baseball),N3,v5r; vt,1601900,,この引用文はどこから引っ張ってきたの？,Where does this quote come from?
+0422a82e00,否定,ひてい,hitei,negation; denial; repudiation,N3,n; vs; vt,1482990,,彼は彼女に会ったことを否定した。,He denied having met her.
 16c5e91008,ビデオ,ビデオ,bideo,video,N3,n,1105360,,ビデオで映画を見ました。,I watched a movie on video.
 df6f68109a,一言,ひとこと,hitokoto,single word,N3,n; vs; vt; vi,1575990,,彼は一言も言わなかった。,He didn't say a word.
 5ac7d3cf22,人込み,ひとごみ,hitogomi,crowd of people,N3,n,1367680,,私は人込みを割って前進した。,I made my way through the crowd.
 71f52e4f3e,等しい,ひとしい,hitoshii,equal,N3,adj-i,1449330,,１ヤードは３フィートに等しい。,A yard is equal to three feet.
 5cc54de84b,独り,ひとり,hitori,alone; unmarried,N3,n,1576150,,私は一人の弟がいます。,I have one brother.
 f675c4ff49,一人一人,ひとりひとり,hitorihitori,one by one; each; one at a time,N3,adv; n,1612530,,彼は息子たち一人一人にお金をやった。,He gave money to each of his sons.
-d7032c88c5,批判,ひはん,hihan,criticism; judgement; comment,N3,n; vs; vt,1483420,,彼は批判に神経過敏だ。,He is sensitive to criticism.
+d7032c88c5,批判,ひはん,hihan,criticism; judgement; comment,N3,n; vs; vt,1483420,,彼女は批判をとても気にする。,She is very sensitive to criticism.
 6997e916e3,批評,ひひょう,hihyou,criticism; review; commentary,N3,n; vs; vt,1483440,,先生は学生たちの作文を批評した。,The teacher criticized his students' compositions.
 c3d0c7fa43,秘密,ひみつ,himitsu,secret; secrecy,N3,n; adj-na; adj-no,1484150,,私は彼女に取り入ってうまく秘密を聞き出した。,I charmed a secret out of her.
 233a387b5d,微妙,びみょう,bimyou,delicate; subtle,N3,adj-na; n,1486170,,二人の考えには微妙な違いがあった。,There was a subtle difference between their views.
@@ -1377,7 +1377,7 @@ b7bd2b9ad8,無事,ぶじ,buji,safety; peace; quietness,N3,n; adj-na,1530030,,彼
 05eba33435,夫人,ふじん,fujin,wife; Mrs; madam,N3,n; n-suf,1496540,,ヤング夫人は、私が突然訪ねても気にしないでしょう。,Mrs. Young wouldn't mind my dropping in on her unexpectedly.
 d60c9a1ed3,婦人,ふじん,fujin,woman; female,N3,n,1496670,,あなたに面会したいという婦人がいます。,There's a lady asking for you.
 a221781150,不正,ふせい,fusei,injustice; unfairness,N3,n; adj-na; adj-no,1493370,,不正には抗議せざるをえない。,You must speak out against injustice.
-a2dd9b9c3f,防ぐ,ふせぐ,fusegu,to defend (against); to protect; to prevent,N3,v5g; vt,1520190,,何としても戦争は防がねばならない。,We must prevent war at any cost.
+a2dd9b9c3f,防ぐ,ふせぐ,fusegu,to defend (against); to protect; to prevent,N3,v5g; vt,1520190,,彼女は寒気を防ぐために厚いコートを着ていた。,She was wearing a thick coat against the chill.
 070cf68b21,不足,ふそく,fusoku,insufficiency; shortage; deficiency; lack; dearth,N3,n; vs; vi; adj-na,1493700,,住宅不足は深刻だ。,The housing shortage is very acute.
 2e83a59cd5,舞台,ぶたい,butai,stage (theatre),N3,n,1499150,,最高の舞台だった。,The performance was excellent.
 3303a98af1,双子,ふたご,futago,twins; a twin,N3,n,1398750,,その双子は全くよく似ている。,The twins are very much alike.
@@ -1423,7 +1423,7 @@ b696809e2d,ベンチ,ベンチ,benchi,bench,N3,n,1120280,,私たちは公園の�
 9dda296d47,方,ほう,hou,side,N3,n,1516930,,ジョンの方が二人のうちで背が高い。,John is the taller of the two.
 e7344aa7e1,法,ほう,hou,Act (law: the X Act),N3,n; n-suf,1517150,,すべての人は法の前に平等です。,Everybody is equal before the law.
 b780931140,棒,ぼう,bou,pole; rod; stick,N3,n,1519750,,この棒は先がとがっている。,This pole is sharp at the end.
-d6ee5e0b7d,冒険,ぼうけん,bouken,risk; venture; adventure,N3,n; vs; vi,1519830,,彼は冒険を求めて旅に出た。,He went traveling in search of adventure.
+d6ee5e0b7d,冒険,ぼうけん,bouken,risk; venture; adventure,N3,n; vs; vi,1519830,,人生は冒険に満ちている。,Life is full of adventure.
 fcbac4861d,方向,ほうこう,houkou,direction; course; way,N3,n,1516990,,彼女は私たちの努力を正しい方向に導いてくれた。,She steered our efforts in the right direction.
 88fc5e477e,報告,ほうこく,houkoku,report; information,N3,n; vs; vt,1515670,,彼の報告は本当には思えない。,His report does not sound true.
 cd34099f98,宝石,ほうせき,houseki,gem; jewel,N3,n,1516220,,彼は宝石を盗んだといわれている。,He is alleged to have stolen the jewelry.
@@ -1445,7 +1445,7 @@ bd7dce62ae,骨,ほね,hone,bone,N3,n,1288550,,この問題は理解するのが�
 2afa66abdb,炎,ほのお,honoo,flame,N3,n,1177070,,その少女は炎を見て悲鳴を上げた。,The girl screamed when she saw the flames.
 867e9165fc,頬,ほほ,hoho,cheek (of face),N3,n,1584160,,涙が彼女の頬を伝って流れた。,Tears trickled down her cheeks.
 fa769c0e9b,ほぼ,ほぼ,hobo,almost; roughly; approximately,N3,adv,1551940,,,
-702cecd159,微笑む,ほほえむ,hohoemu,to smile,N3,v5m; vi,1486030,,私は赤ちゃんを見ると微笑まずにはいられない。,I cannot help smiling at babies.
+702cecd159,微笑む,ほほえむ,hohoemu,to smile,N3,v5m; vi,1486030,,彼女は微笑んで私を迎えてくれた。,She greeted me with a smile.
 1151601f8e,濠,ほり,hori,moat,N3,n,1522060,,,
 3f544e7ada,本人,ほんにん,honnin,the person himself,N3,n,1522750,,あなた本人が彼女に話さなければならない。,You must talk to her in person.
 3067b8986a,本物,ほんもの,honmono,genuine article,N3,n; adj-no,1523180,,これは本物のダイヤではないかもしれない。,This may not be a real diamond.
@@ -1455,15 +1455,15 @@ fa769c0e9b,ほぼ,ほぼ,hobo,almost; roughly; approximately,N3,adv,1551940,,,
 ea7888aea6,マーケット,マーケット,maaketto,market,N3,n,1126190,,マーケットが開いたとたんに火事がおきた。,Scarcely had the market opened when the fire broke out.
 97ddf0dc45,マイク,マイク,maiku,mike,N3,n,1126590,,さっきなぜかマイクが入らなかった。,For some reason the microphone didn't work earlier.
 6262822f7e,迷子,まいご,maigo,lost (stray) child,N3,n,1532750,,彼らはみんなで迷子を探した。,They all sought for the lost child.
-da87fe49d1,任せる,まかせる,makaseru,to entrust to another; to leave to,N3,v1; vt,1467150,,彼はいっさいを運に任せた。,He left everything to chance.
+da87fe49d1,任せる,まかせる,makaseru,to entrust to another; to leave to,N3,v1; vt,1467150,,ご想像にお任せします。,I'll leave it up to your imagination.
 b08a90a19e,幕,まく,maku,curtain; bunting; act (in play),N3,n; ctr,1524750,,音楽会は国歌で幕となった。,The concert concluded with the national anthem.
 190905e79b,負け,まけ,make,defeat; loss; losing (a game),N3,n,1497960,,どっちに転んでも君の負けだよ。,"Either way, you lose."
 e008354e7b,孫,まご,mago,grandchild,N3,n,1406230,,彼は孫への愛におぼれている。,He dotes on his grandson.
 524a699a99,まさか,まさか,masaka,by no means,N3,int,1363540,,まさか彼に会えるとは思わなかった。,He was the last person I expected to see.
-379f6158b5,まさに,まさに,masani,correctly; surely,N3,adv,1376640,正に,私はまさに家を出ようとしていた。,I was about to leave my house.
+379f6158b5,まさに,まさに,masani,correctly; surely,N3,adv,1376640,正に,太陽がまさに沈むところだった。,The sun was about to set.
 6a1d67f659,増す,ます,masu,to increase; to grow,N3,v5s; vi; vt,1403120,,その知らせで彼の不安が増した。,The news added to his anxiety.
 b718c116a2,貧しい,まずしい,mazushii,poor; needy,N3,adj-i,1490740,,われわれは貧しい人あざ笑ってはいけない。,We must not laugh at the poor.
-363e985c77,マスター,マスター,masutaa,"proprietor; manager; barowner; master (e.g. arts, science)",N3,n,1127970,,英語をマスターすることは難しい。,To master English is difficult.
+363e985c77,マスター,マスター,masutaa,"proprietor; manager; barowner; master (e.g. arts, science)",N3,n,1127970,,外国語をマスターするには何年もかかる。,It takes years to master a foreign language.
 f1bbdd1149,ますます,ますます,masumasu,increasingly; more and more,N3,adv,1603950,益々,彼はますます有名になった。,He became more and more famous.
 f91eb72b15,街,まち,machi,town; street; road,N3,n,1603990,,町が一面すっぽり雪をかぶった。,Snow completely covered the town.
 bcc0ebf62f,間違い,まちがい,machigai,mistake,N3,n,1215320,,この本は間違いだらけだ。,This book is full of mistakes.
@@ -1473,10 +1473,10 @@ ec9831dc0c,真っ赤,まっか,makka,deep red; flushed (of face),N3,adj-na; n,13
 c53570cabd,祭,まつり,matsuri,festival; feast,N3,n,1604130,,その大学は大学祭でにぎわっていた。,The university was alive with a festival.
 8208cbb873,学ぶ,まなぶ,manabu,to study (in depth); to learn; to take lessons in,N3,v5b; vt,1206530,,いくつになっても学ぶことはある。,One is never too old to learn.
 59b359ba79,真似,まね,mane,mimicry; imitation; behavior; pretense,N3,n; vs; vt; vi,1363740,,子供みたいな真似はやめなさい。,Stop acting like a child.
-19edd800f0,招く,まねく,maneku,to invite,N3,v5k; vt,1349590,,私たちはジェーンとエレンを招くつもりだ。,We are going to invite Jane and Ellen.
+19edd800f0,招く,まねく,maneku,to invite,N3,v5k; vt,1349590,,彼は私を家に招いた。,He invited me to his house.
 3efa32e22e,ママ,ママ,mama,Mama,N3,n,1129240,,台所でママのお手伝いをしたの。,I helped Mommy in the kitchen.
 4f949d1f9d,豆,まめ,mame,beans; peas,N3,n,1450030,,チョコレートはココアの豆から作られる。,Chocolate is made from cocoa beans.
-b517bb8180,守る,まもる,mamoru,to protect; to obey; to guard; to abide (by the rules),N3,v5r; vt,1327120,,いったん約束したのであれば、守らなければならない。,"Once you have made a promise, you must keep it."
+b517bb8180,守る,まもる,mamoru,to protect; to obey; to guard; to abide (by the rules),N3,v5r; vt,1327120,,ゴーグルは砂ぼこりから目を守ってくれる。,The goggles protect your eyes from dust.
 070c3ea238,丸,まる,maru,circle; full (month); perfection; purity; suffix for ship names,N3,suf,1216250,,大東丸は４時に出港の予定です。,The Daito-maru is scheduled to sail at 4:00.
 b556900c26,まるで,まるで,marude,quite; entirely; completely,N3,adv,1216280,丸で,まるで夢を見ているようだよ。,I feel as if I were dreaming.
 c3d0f24680,回す,まわす,mawasu,to turn; to revolve,N3,v5s; vt,1199350,,メモを読んで回してください。,Please pass the note around.
@@ -1486,7 +1486,7 @@ a4f0b205a3,満足,まんぞく,manzoku,satisfaction,N3,n; adj-na; vs; vt; vi,152
 ad70550f9b,実,み,mi,fruit; nut; seed; content; good result,N3,n,1320810,,木は果実のみの重さでたわんだ。,The tree bent down beneath their weight of fruit.
 6ebe370c91,身,み,mi,body; main part; oneself; sword,N3,n,1365520,,ベッドに身を横たえた。,He laid himself on the bed.
 604e1446f4,見送り,みおくり,miokuri,seeing one off; farewell; escort,N3,n,1259820,,私は空港へ母を見送りに行った。,I went to the airport to see my mother off.
-8e820edd3b,味方,みかた,mikata,friend; ally; supporter,N3,n; adj-no,1527070,,その議論で私は彼に味方した。,I took his side in the argument.
+8e820edd3b,味方,みかた,mikata,friend; ally; supporter,N3,n; adj-no,1527070,,彼女は常に弱者に味方する。,She always sides with the weak.
 ace0cb1202,見事,みごと,migoto,splendid; magnificent; beautiful; admirable,N3,adj-na; adv,1259620,,そのオーロラは実に見事だった。,The aurora was truly remarkable.
 62682a6308,ミス,ミス,misu,"miss (mistake, error, failure); Miss",N3,n; vs; vi; vt,1130650,,,
 38321ff824,満ちる,みちる,michiru,to be full; to rise (tide); to mature; to expire,N3,v1; vi,1604540,,ユリの香りが部屋に満ちていた。,A smell of lilies filled the room.
@@ -1520,7 +1520,7 @@ bd59d43a89,無料,むりょう,muryou,free; no charge,N3,adj-no; n,1531040,,こ�
 f523e4118d,命令,めいれい,meirei,order; command; decree; directive; (software) instruction,N3,n; vs; vt,1532160,,彼は私に起立するように命令した。,He ordered me to stand up.
 c6c155ada8,迷惑,めいわく,meiwaku,trouble; bother; annoyance,N3,n; adj-na,1532800,,迷惑にならないようにしなさい。,Never make a nuisance of yourself.
 ba21b41503,飯,めし,meshi,(slang) meals; food,N3,n,1482010,,一週間メシ抜きだったよ。,I went without food for a week.
-24e21e954d,滅多に,めったに,mettani,rarely (with neg. verb); seldom,N3,adv,1612000,,彼はめったに腹を立てない。,Seldom does he get angry.
+24e21e954d,滅多に,めったに,mettani,rarely (with neg. verb); seldom,N3,adv,1612000,,今、私はめったに映画を見に行きません。,Now I seldom go to the movies.
 c13f4ea321,メモ,メモ,memo,memorandum,N3,n; vs; vt,1133830,,彼は私にメモをそっと渡した。,He slipped me a note.
 9fbf209387,綿,めん,men,cotton; padding,N3,n,1533330,,この綿のシャツは洗濯がよく効く。,This cotton shirt washes well.
 c40902d092,面,めん,men,face; mug; surface; facial features; mask; face guard; side or facet; corner; page,N3,n,1584695,,その男はトラの面をかぶっていた。,The man wore a mask of a tiger.
@@ -1542,7 +1542,7 @@ b8f720cf6d,燃える,もえる,moeru,to burn,N3,v1; vi,1469570,,彼女は怒り�
 0f4b2590f6,基,もと,moto,basis,N3,n,1260670,,その事務員は過労がもとで死んだ。,The clerk died from overwork.
 f5b7534060,元,もと,moto,origin; original; former,N3,n,1260670,,やってしまったことは元に戻らない。,What is done cannot be undone.
 aa6e296421,素,もと,moto,origin; source; beginning,N3,n,1260670,,その事務員は過労がもとで死んだ。,The clerk died from overwork.
-b1ba670b85,戻す,もどす,modosu,to restore; to put back; to return,N3,v5s; vt,1535850,,昨夜、3回も戻しちゃった。,I threw up three times last night.
+b1ba670b85,戻す,もどす,modosu,to restore; to put back; to return,N3,v5s; vt,1535850,,その本を棚に戻しておきなさい。,Put the book back on the shelf.
 725adb9c35,基づく,もとづく,motozuku,to be grounded on; to be based on; to be due to; to originate from,N3,v5k; vi,1605270,,この物語は事実に基づいている。,This story is founded on fact.
 bd2ba94516,求める,もとめる,motomeru,to seek; to request; to demand; to want; to wish for; to search for; to pursue (pleasure); to hunt (a job),N3,v1; vt,1229350,,彼は職を求めて東京へやって来た。,He came to Tokyo in search of employment.
 ae498d63bc,者,もの,mono,person,N3,n,1322990,,じっくり彼に耳を貸す者はいない。,No one stops to listen to him.
@@ -1553,7 +1553,7 @@ e810d0494c,物事,ものごと,monogoto,things; everything,N3,n,1502550,,ある�
 0e7597cf73,文句,もんく,monku,phrase; complaint,N3,n,1505260,,そんなことは君が文句を言う理由にはならないよ。,That doesn't give you grounds for complaining.
 eb2bf568d9,やがて,やがて,yagate,before long; soon; at length,N3,adv,1012730,軈て,やがて彼はその事件のことを忘れた。,By and by he forgot that affair.
 396f83701d,役,やく,yaku,use; service; role; position,N3,n,1537970,,彼が重要な役を果たした。,He played an important part.
-abfa120074,約,やく,yaku,approximately; about; some,N3,adv,1538100,,その値段は約５０ドルだった。,The price was in the neighbourhood of 50 dollars.
+abfa120074,約,やく,yaku,approximately; about; some,N3,adv,1538100,,その市は約４００万の人口がある。,The city has a population of about four million.
 02424c2277,役割,やくわり,yakuwari,part; assigning (allotment of) parts; role; duties,N3,n,1538000,,彼は意思決定でほとんど何の役割も演じていない。,He plays little part in the decision-making.
 0e1d889990,家賃,やちん,yachin,rent,N3,n,1192270,,家賃は月いくらですか。,How much is the rent per month?
 5f249ce2ae,厄介,やっかい,yakkai,trouble; burden; care; bother,N3,adj-na; n,1537820,,私は今医者のやっかいになっています。,I am now under a doctor's care.
@@ -1568,7 +1568,7 @@ ea7b6990d3,唯一,ゆいいつ,yuiitsu,only; sole; unique,N3,adj-no; n; adv,1538
 1b04830825,勇気,ゆうき,yuuki,courage; bravery; valour; nerve; boldness,N3,n,1539740,,彼女に電話する勇気はありますか。,Dare you call her?
 8f41bba826,有効,ゆうこう,yuukou,validity; availability; effectiveness,N3,adj-na; n,1541290,,その切符は一週間有効です。,The ticket is valid for a week.
 9c2ecc46b9,優秀,ゆうしゅう,yuushuu,superiority; excellence,N3,adj-na; n,1539230,,彼女は作文が優秀だ。,She is excellent in composition.
-03c4975c1c,優勝,ゆうしょう,yuushou,overall victory; championship,N3,n; vs; vi,1539280,,トムが優勝したんでしょう。,"Tom got first prize, didn't he?"
+03c4975c1c,優勝,ゆうしょう,yuushou,overall victory; championship,N3,n; vs; vi,1539280,,幸運にも彼は優勝した。,"Luckily, he won the championship."
 1192e07fed,友情,ゆうじょう,yuujou,friendship; fellowship,N3,n,1540130,,彼には友情というもののよさが理解できない。,He cannot appreciate friendship.
 95203a9427,友人,ゆうじん,yuujin,friend,N3,n,1540150,,私の友人の１人が私に会いにきました。,A friend of mine came to see me.
 568b987a90,有能,ゆうのう,yuunou,able; capable; efficient; skill,N3,adj-na; n,1541570,,彼女は有能で頼りになる助手だ。,She is an efficient and reliable assistant.
@@ -1586,20 +1586,20 @@ b434efd06b,夜明け,よあけ,yoake,dawn; daybreak,N3,n,1537150,,私は、突�
 ae7eaba50f,よい,よい,yoi,good; nice; pleasant; ok,N3,adj-i,1605820,良い; 好い,このボタンを押すだけでよい。,All you have to do is to push this button.
 72fe9b634b,酔う,よう,you,to get drunk; to become intoxicated,N3,v5u; vi,1372650,,彼女は幸福に酔っている。,She is drunk with happiness.
 bcab821414,様,よう,you,way; manner; kind,N3,n-suf; n,1605840,,彼はそれについて知っている様だ。,It seems that he knows about it.
-120086e720,容易,ようい,youi,easy; simple; plain,N3,adj-na; n,1545350,,ココの知能指数を調べるのは容易ではない。,Testing Koko's IQ is not easy.
+120086e720,容易,ようい,youi,easy; simple; plain,N3,adj-na; n,1545350,,彼女は容易に試験にとおると思う。,I expect her to pass the examination easily.
 e96372be15,陽気,ようき,youki,season; weather; cheerfulness,N3,n,1546990,,ナンシーはとても陽気でかわいらしい性格だ。,Nancy has a very lively and sweet temperament.
 7b812f29c4,要求,ようきゅう,youkyuu,request; demand; requisition,N3,n; vs; vt,1546680,,要求されたものは全て送りました。,Everything that was asked for has now been sent.
 6693cfdf82,用心,ようじん,youjin,care; precaution; guarding; caution,N3,n; vs; vt; vi,1546310,,火には、用心しなさい。,Be on your guard against fire.
 571736e080,様子,ようす,yousu,aspect; state; appearance,N3,n,1545820,,そちらの学校の様子を手紙で知らせてください。,Please write to me about conditions at your school.
-0910eee377,要するに,ようするに,yousuruni,in a word; after all; the point is ..; in short ..,N3,exp; adv,1546620,,彼女は要するにおしゃべりなんだ。,"She is, in brief, a chatterbox."
+0910eee377,要するに,ようするに,yousuruni,in a word; after all; the point is ..; in short ..,N3,exp; adv,1546620,,要するに彼が間違っていたのです。,"In brief, he was wrong."
 b6f29d6b8e,要素,ようそ,youso,element,N3,n,1546800,,教育は重大な要素である。,Education is a critical element.
 654dd204be,要点,ようてん,youten,gist; main point,N3,n,1546820,,彼はその要点を理解させようとした。,He tried to make his point.
 72afed9688,曜日,ようび,youbi,day of the week,N3,n,1545770,,フランス語を習い始めてもう３年なんだけど、未だに曜日すら覚えてないんだよね。,"I've been learning French for three years, and I still haven't even memorized the days of the week."
 bb4b5f7ee0,ヨーロッパ,ヨーロッパ,yooroppa,Europe,N3,n,1137570,,彼女は先月ヨーロッパへ旅行した。,She made a trip to Europe last month.
 8c36af4c9f,予期,よき,yoki,expectation; assume will happen; forecast,N3,n; vs; vt,1542920,,ここでお目に掛かれるとは全然予期しませんでした。,I little expected to see you here.
 dfec3a3604,横切る,よこぎる,yokogiru,to cross (e.g. arms); to traverse,N3,v5r; vt,1180860,,私は彼女が通りを横切るのを見た。,I saw her crossing the street.
-d7dea8a506,予算,よさん,yosan,estimate; budget,N3,n; vs,1543000,,うちの予算ではそういうぜいたくはできません。,Our budget won't allow that luxury.
-9054323c74,止す,よす,yosu,to cease; to abolish; to resign; to give up,N3,v5s; vt,1310600,,テニスをするのはよしましょう。,Let's not play tennis.
+d7dea8a506,予算,よさん,yosan,estimate; budget,N3,n; vs,1543000,,委員会は予算を承認した。,The committee approved the budget.
+9054323c74,止す,よす,yosu,to cease; to abolish; to resign; to give up,N3,v5s; vt,1310600,,そんな難しい質問はよしてくれよ。,Don't ask me such a hard question.
 908b44a04b,予測,よそく,yosoku,prediction; estimation,N3,n; vs; vt,1543200,,何が起こるか予測できない。,We cannot predict what will happen.
 82611a8f51,ヨット,ヨット,yotto,yacht,N3,n,1137620,,そのヨットはブイを回って航行した。,The yacht sailed round a buoy.
 19a41952db,夜中,よなか,yonaka,midnight; dead of night,N3,n; adv,1536930,,私は夜中に３度目が覚めた。,I awoke three times in the night.
@@ -1655,5 +1655,5 @@ e7eeb8eff1,話題,わだい,wadai,topic; subject,N3,n,1562400,,彼女はその�
 40312166c1,笑い,わらい,warai,laugh; laughter; smile,N3,n,1351280,,ぎこちない笑いをした店員が答えた。,The smirking male clerk replied.
 733619e0ef,割る,わる,waru,to divide; to cut; to break; to halve,N3,v5r; vt,1208000,,ブランデーは割らないのが好きだ。,I like my brandy straight.
 b440e7ed66,悪口,わるくち,warukuchi,abuse; insult; slander; evil speaking,N3,n,1575730,,,
-3fc07b1856,我々,われわれ,wareware,we,N3,pn,1607050,,しかし我々は彼なしで続行した。,But we carried on without him.
+3fc07b1856,我々,われわれ,wareware,we,N3,pn,1607050,,我々は戦争に反対だ。,We are against war.
 ef9bb7868b,湾,わん,wan,bay; gulf; inlet,N3,n; n-suf,1562800,,川は山から下って湾に注いでいる。,The river descends from the mountains to the bay below.

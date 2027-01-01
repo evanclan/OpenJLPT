@@ -17,8 +17,8 @@ d4d89391b7,揚げる,あげる,ageru,to lift; to fry,N2,v1; vt,2864817,,この�
 c6ff7af051,足跡,あしあと,ashiato,footprints,N2,n,1581330,,行方不明の子供の足跡はありますか。,Is there any trace of the missing child?
 e62d8e80cc,味わう,あじわう,ajiwau,to taste; to savor; to relish,N2,v5u; vt,1527010,,ついに彼らは勝利の喜びを味わった。,"At last, they experienced the joy of victory."
 eafba17b69,預かる,あずかる,azukaru,to keep in custody; to receive on deposit; to take charge of,N2,v5r; vt,1544970,,留守中犬を預かりましょう。,I'll take care of the dog while you are out.
-4d006aea23,暖まる,あたたまる,atatamaru,to warm up; to get warm,N2,v5r; vi,1586430,,ここにお掛けになって暖まってください。,Sit down here and warm yourself.
-a7a7a09d5d,暖める,あたためる,atatameru,to warm; to heat,N2,v1; vt,1586440,,彼はストーブで体を暖めた。,He warmed himself at the stove.
+4d006aea23,暖まる,あたたまる,atatamaru,to warm up; to get warm,N2,v5r; vi,1586430,,暖まるまでエンジンをかけておきなさい。,Run the engine till it gets warm.
+a7a7a09d5d,暖める,あたためる,atatameru,to warm; to heat,N2,v1; vt,1586440,,ミルクを温めてくれませんか。,"Will you warm the milk, please?"
 ac69e2e6fa,あたりまえ,あたりまえ,atarimae,usual; common; ordinary,N2,adj-no; adj-na; n,1448800,当たり前,それは今では当たり前になっている。,It has become quite common.
 18818a506e,あちらこちら,あちらこちら,achirakochira,here and there,N2,pn; adv; vs,1612620,,ヨーロッパをあちらこちら旅行した。,I traveled about Europe.
 a059581841,厚かましい,あつかましい,atsukamashii,impudent; shameless; brazen,N2,adj-i,1275330,,厚かましいなぁ。,You're shameless.
@@ -57,7 +57,7 @@ f90c31a922,言い出す,いいだす,iidasu,to start talking; to speak; to tell;
 c6399cbbfd,生き生き,いきいき,ikiiki,vividly; lively,N2,adv; adv-to; vs,1609130,,休み時間になると彼は生き生きとしている。,He is lively during recess.
 ad6b4ebbf6,いきなり,いきなり,ikinari,abruptly; suddenly; all of a sudden; without warning,N2,adv; adj-no,1282000,行き成り,いきなりドア開けるのやめてください。,Please stop opening the door without knocking.
 3308b2d953,育児,いくじ,ikuji,childcare; nursing; upbringing,N2,n; vs; vi,1160630,,育児のために仕事を辞めようと考えたことはありますか？,Have you ever considered quitting your job to raise your children?
-363c73e228,幾分,いくぶん,ikubun,somewhat,N2,adv; n,1220060,,この問題は私にとっては幾分難しい。,This problem is difficult for me to some degree.
+363c73e228,幾分,いくぶん,ikubun,somewhat,N2,adv; n,1220060,,そのケーキは幾分レモンの味がした。,There was some taste of lemon in the cake.
 85d99f2057,生け花,いけばな,ikebana,flower arrangement,N2,n,1587180,,彼女は生け花の大家になった。,She has made herself master of flower arranging.
 e73024b2eb,以後,いご,igo,after this; from now on; hereafter; thereafter,N2,n; adv,1155100,,以後こんなことはいたしません。,I'll never do this again.
 f485f00a3a,以降,いこう,ikou,on and after; hereafter; thereafter,N2,n; adv,1155110,,それ以降彼は辛い一生を送った。,He led a hard life after that.
@@ -98,7 +98,7 @@ c7ba433c9d,植木,うえき,ueki,garden shrubs; trees; potted plant,N2,n,1587970
 c20bb40c25,飢える,うえる,ueru,to starve,N2,v1; vi,1224080,,世界では多くの人が飢えている。,A lot of people are starving in the world.
 155ca82293,浮かぶ,うかぶ,ukabu,to float; to rise to surface; to come to mind,N2,v5b; vi,1497430,,浮かんだと思うとまた沈む。,"Now it rises, now it sinks."
 0fd77d7f82,浮かべる,うかべる,ukaberu,"to float; to express; to look (sad, glad)",N2,v1; vt,1497360,,彼は小さな船を水に浮かべている。,He is sailing a little boat on the water.
-3d9613a286,浮く,うく,uku,to float; to become merry; to become loose,N2,v5k; vi,1497420,,白い雲が夏の青空に浮いている。,A white cloud is floating in the blue summer sky.
+3d9613a286,浮く,うく,uku,to float; to become merry; to become loose,N2,v5k; vi,1497420,,どうして浮かない顔してるの？,Why the long face?
 a4847f22e0,承る,うけたまわる,uketamawaru,(humble) to hear; to be told; to know,N2,v5r; vt,1349440,,どんなご意見でもありがたく承ります。,Any comments will be gratefully appreciated.
 503bf9a13e,受取,うけとり,uketori,receipt,N2,n,1329770,受け取り,お受け取りくださって幸いに存じます。,It was gracious of you to accept.
 7b66979a25,受け持つ,うけもつ,ukemotsu,to take (be in) charge of,N2,v5t; vt,1329640,,その先生は３年のクラスを受け持っている。,The teacher is in charge of the third-year class.
@@ -107,15 +107,15 @@ a4847f22e0,承る,うけたまわる,uketamawaru,(humble) to hear; to be told; t
 40a3c95ccf,打合せ,うちあわせ,uchiawase,business meeting; previous arrangement; appointment,N2,n; vs; vt,1588140,打ち合わせ,打ち合わせは来週に延期になった。,The meeting was put off until next week.
 4a25e28103,打ち消す,うちけす,uchikesu,to deny; to negate; to contradict,N2,v5s; vt,1609310,,彼はうわさを打ち消したわよ。,He denied the rumor.
 1abb6e796a,討つ,うつ,utsu,to attack; to avenge,N2,v5t; vt,1478010,,彼は父親のあだを討った。,He avenged his father.
-079b23ed2d,うっかり,うっかり,ukkari,carelessly; thoughtlessly; inadvertently,N2,adv; adv-to; vs,1001010,,うっかりそれを忘れるところだったわ。,I almost forgot all about that.
+079b23ed2d,うっかり,うっかり,ukkari,carelessly; thoughtlessly; inadvertently,N2,adv; adv-to; vs,1001010,,ついうっかり花瓶を落としてしまった。,I carelessly dropped a vase.
 6cfaa71596,映す,うつす,utsusu,to project; to reflect; to cast (shadow),N2,v5s; vt,1588330,,山が湖に影を映している。,The mountains are reflected in the lake.
 46b2bb8278,映る,うつる,utsuru,to be reflected; to harmonize with; to come out (photo),N2,v5r; vi,1173710,,湖に山の影が映っていた。,We could see the reflection of the mountains in the lake.
 8d45108aac,写る,うつる,utsuru,to be photographed; to be projected,N2,v5r; vi,1321820,,写真に写っている人は皆にこにこしている。,Everybody in the picture is smiling.
 10adbed302,うどん,うどん,udon,noodles (Japanese),N2,n,1574470,饂飩,そばはそば粉から、うどんやきしめんは普通の小麦粉からできてるの。,"Soba is made of buckwheat flour, and udon and kishimen are made of plain wheat flour."
 27a6e0b315,有無,うむ,umu,yes or no; existence; flag indicator (comp); presence or absence marker,N2,n,1541610,,排卵の有無を調べる方法はありますか？,Is there some way to check for ovulation?
-04779b98e7,埋める,うめる,umeru,"to bury; to fill up; to fill (a seat, a vacant position)",N2,v1; vt,1524500,,犬はよく骨を地面に埋める。,Dogs often bury bones.
+04779b98e7,埋める,うめる,umeru,"to bury; to fill up; to fill (a seat, a vacant position)",N2,v1; vt,1524500,,あいつの損を埋めてやらなくちゃならないんだ。,I have to cover his loss.
 d95334bf4d,敬う,うやまう,uyamau,to show respect; to honour,N2,v5u; vt,1250700,,私は、年上の人を敬うように教えられた。,I was taught to respect my elders.
-27cd0cb3fc,裏返す,うらがえす,uragaesu,to turn inside out; to turn (something) over,N2,v5s; vt,1550630,,彼はシャツを裏返しに着ていた。,He had his shirt on inside out.
+27cd0cb3fc,裏返す,うらがえす,uragaesu,to turn inside out; to turn (something) over,N2,v5s; vt,1550630,,ベストを裏返さなくちゃ。表裏逆ですよ。,You need to reverse your vest. It's inside-out!
 01cfbc11d9,裏口,うらぐち,uraguchi,backdoor; rear entrance,N2,n,1550270,,彼女は見つからないように裏口から入ってきた。,She came in through the back door lest she be seen.
 5ba9e0b071,占う,うらなう,uranau,to forecast; to predict,N2,v5u; vt,1389430,,私は運勢を占ってもらった。,I had my fortune told.
 598e1dd07c,恨み,うらみ,urami,resentment,N2,n,1289740,,リサはスタンに恨みがある。,Lisa bears a grudge against Stan.
@@ -126,7 +126,7 @@ d40a8e4a7f,羨ましい,うらやましい,urayamashii,envious; enviable,N2,adj-
 f892df3605,売り切れ,うりきれ,urikire,sold-out,N2,adj-no; n,1473870,,切符はすべて売り切れです。,All the tickets are sold out.
 399dac0917,売り切れる,うりきれる,urikireru,to be sold out,N2,v1; vi,1473880,,切符はたちまち売り切れた。,The tickets were sold out in a moment.
 d5a063f643,売れ行き,うれゆき,ureyuki,sales,N2,n,1588590,,売れ行きは目標に達しなかった。,Sales fell short of their goal.
-159326fcca,うろうろ,うろうろ,urouro,loiteringly; aimless wandering,N2,adv; adv-to,1001060,,今日一日当ても無くうろうろした。,I wandered about aimlessly all day.
+159326fcca,うろうろ,うろうろ,urouro,loiteringly; aimless wandering,N2,adv; adv-to,1001060,,繁華街を当てもなくウロウロした。,We wandered aimlessly around the shopping district.
 5fd1b52022,運河,うんが,unga,canal; waterway,N2,n,1172710,,この船は大きすぎて運河を通れない。,This ship is too big to pass through the canal.
 b3f892f900,うんと,うんと,unto,a great deal; very much,N2,adv,2007420,,彼は金がうんとあって使えない。,He has more money than he can use.
 aa9dd05f1c,英文,えいぶん,eibun,sentence in English,N2,n,1174620,,彼は英文の手紙の書き方をしりません。,He doesn't know how to write a letter in English.
@@ -141,13 +141,13 @@ ec666f2c30,宴会,えんかい,enkai,party; banquet,N2,n,1176320,,宴会はた�
 f428a460b7,園芸,えんげい,engei,horticulture; gardening,N2,n; adj-no,1176260,,彼女は園芸の入門書を読んでいる。,She is reading a manual on gardening.
 ac4aba9167,演劇,えんげき,engeki,play (theatrical),N2,n; adj-no,1176860,,私はイギリス演劇を勉強しています。,I'm studying the English drama.
 d098b11716,円周,えんしゅう,enshuu,circumference,N2,n; adj-no,1175860,,円周から直径を求めることは可能ですか？,Is it possible to determine the diameter from the circumference?
-75fef7ef0d,遠足,えんそく,ensoku,trip; hike; picnic,N2,n; vs; vi,1178260,,私たちのクラスは箱根へ遠足に行った。,Our class went on an excursion to Hakone.
+75fef7ef0d,遠足,えんそく,ensoku,trip; hike; picnic,N2,n; vs; vi,1178260,,全体として、遠足は楽しかった。,"All in all, the excursion was pleasant."
 dba326f5ee,延長,えんちょう,enchou,extension; elongation; prolongation; lengthening,N2,n; vs; vt; vi,1176510,,宿泊をもう一晩延長できますか。,Can I extend my stay one more night?
 af2a981df0,煙突,えんとつ,entotsu,chimney,N2,n,1177320,,あの煙突はとても高い。,That chimney is very high.
 06424536bc,追い掛ける,おいかける,oikakeru,to chase or run after someone; to run down; to pursue,N2,v1; vt,1608720,,犬が猫を追いかけていた。,A dog was running after a cat.
 6e96d24d68,追い越す,おいこす,oikosu,to pass (e.g. car); to outdistance; to outstrip,N2,v5s; vt,1432280,,うさぎはかめに追い越された。,The hare was outdistanced by the tortoise.
 45c88476cd,オイル,オイル,oiru,oil; engine oil; kerosene,N2,n,1033900,,新しいオイル・タンカーが進水した。,A new oil tanker was launched.
-f4d4c5dfdf,応援,おうえん,ouen,aid; assistance; help; reinforcement,N2,n; vs; vt,1179840,,何事が起ころうとも、君を応援するよ。,I will stand by you whatever happens.
+f4d4c5dfdf,応援,おうえん,ouen,aid; assistance; help; reinforcement,N2,n; vs; vt,1179840,,大した力にはならないかもしれませんけど、応援します。,"It might not be worth much, but you have my support."
 dcd1a67561,王女,おうじょ,oujo,princess,N2,n,1181560,,王女があくどい化粧をしていた。,The princess was wearing too much makeup.
 f70dc7b6aa,応ずる,おうずる,ouzuru,to answer; to respond; to meet; to satisfy; to accept,N2,vz; vi,1609380,,,
 91061f3fb6,応接,おうせつ,ousetsu,reception,N2,n; vs; vt; vi,1179930,,,
@@ -173,9 +173,9 @@ df8ac0dd2f,屋外,おくがい,okugai,outdoors,N2,n; adj-no,1182680,,彼らは�
 328692d4b2,送り仮名,おくりがな,okurigana,part of word written in kana,N2,n,1402640,,この漢字、送り仮名が間違ってるよ。,The okurigana on this kanji is wrong.
 91b50bd069,おげんきで,おげんきで,ogenkide,take care; stay well (said when parting),N2,,,,彼女が私に近づいてきて「おげんきですか」と言った。,"She came up to me and said ""How are you?"""
 ca8c4f4dbf,怠る,おこたる,okotaru,to neglect; to be off guard; to be feeling better,N2,v5r; vt,1410710,,歯磨きを怠って、その子は虫歯になった。,The boy had bad teeth because he neglected to brush them.
-adc42eab65,押える,おさえる,osaeru,to stop; to restrain; to seize; to repress; to suppress; to press down,N2,v1; vt,1589080,押さえる,私は彼が私の悪口を言っているところを押さえた。,I caught him speaking ill of me.
+adc42eab65,押える,おさえる,osaeru,to stop; to restrain; to seize; to repress; to suppress; to press down,N2,v1; vt,1589080,押さえる,彼女はしっかり耳をおさえていた。,She held her hands tightly over her ears.
 b1173f76cf,おさきに,おさきに,osakini,before; ahead; previously,N2,adv,1002280,お先に,どうぞ、お先に！,Go ahead!
-758801b3ed,治める,おさめる,osameru,to govern; to manage; to subdue,N2,v1; vt,1316830,,その王は島を治めた。,The king reigned over the island.
+758801b3ed,治める,おさめる,osameru,to govern; to manage; to subdue,N2,v1; vt,1316830,,その王がその国を治めていた。,The king governed the country.
 1be15a39e4,納める,おさめる,osameru,to obtain; to reap; to pay; to supply; to accept,N2,v1; vt,1589090,,私たちは税金を納めなければならない。,We must pay the tax.
 4a0fdf436f,惜しい,おしい,oshii,regrettable; disappointing; precious,N2,adj-i,1382280,,これはまだ捨てるには惜しい。,This is still too good to be thrown away.
 c364c3f779,御辞儀,おじぎ,ojigi,bow,N2,n; vs; vi,1002030,,どの子も先生にお辞儀した。,Every child bowed to the teacher.
@@ -183,7 +183,7 @@ ea45ce4bc8,叔父さん,おじさん,ojisan,middle-aged gentleman; uncle,N2,n,22
 b6e9e55b54,小父さん,おじさん,ojisan,middle-aged gentleman; uncle,N2,n,2261490,,あなたの叔父さんと話し合いたい。,I want to talk with your uncle.
 997f2be694,伯父さん,おじさん,ojisan,middle-aged gentleman; uncle,N2,n,2261490,,あなたの叔父さんと話し合いたい。,I want to talk with your uncle.
 547660574d,おじゃまします,おじゃまします,ojamashimasu,Excuse me for disturbing you,N2,exp,1002050,お邪魔します,お邪魔します。,"Hello, sorry for any trouble."
-2b78635457,おしゃれ,おしゃれ,oshare,smartly dressed; someone smartly dressed; fashion-conscious,N2,adj-na,1002770,お洒落,彼女はオシャレだ。,She's fashionable.
+2b78635457,おしゃれ,おしゃれ,oshare,smartly dressed; someone smartly dressed; fashion-conscious,N2,adj-na,1002770,お洒落,今日のあなたはとってもおしゃれ。,You're very stylish today.
 acbef70f9e,教わる,おそわる,osowaru,to be taught,N2,v5r; vt,1236940,,私は外国語を二つ教わっている。,I am learning two foreign languages.
 37a019cc4b,おだいじに,おだいじに,odaijini,Take care of yourself,N2,exp,1002390,お大事に,くれぐれもお体をお大事に。,Please take good care of yourself.
 6985ce368b,落着く,おちつく,ochitsuku,to calm down; to settle down,N2,v5k; vi,1589220,,痛みはちょっと落ち着いたよ。,The pain has lessened a bit.
@@ -192,7 +192,7 @@ acbef70f9e,教わる,おそわる,osowaru,to be taught,N2,v5r; vt,1236940,,私�
 3744253331,おどかす,おどかす,odokasu,to threaten; to coerce,N2,v5s; vt,1578070,脅かす,彼女は猫を脅かして追い払った。,She scared the cat away.
 449d9624b4,落し物,おとしもの,otoshimono,lost property,N2,n,1589250,,落とし物カウンターはどこですか？,Where is the lost and found?
 69338b8c5a,おとなしい,おとなしい,otonashii,obedient; docile; quiet,N2,adj-i,1414190,大人しい,牛は大きくて、おとなしく見えました。,The cows looked big and docile.
-2f1d00b80b,驚かす,おどろかす,odorokasu,to surprise; to frighten; to create a stir,N2,v5s; vt,1238650,,その靴の値段の高さには驚かされた。,I was surprised at how expensive the shoes were.
+2f1d00b80b,驚かす,おどろかす,odorokasu,to surprise; to frighten; to create a stir,N2,v5s; vt,1238650,,彼の行動にはいつも驚かされる。,His behavior never ceases to surprise me.
 121e30ca31,各々,おのおの,onoono,each; every; either; respectively; severally,N2,n; adv,2826190,各,おのおのの建物には名前がある。,Each building has a name.
 ab742a2e6a,叔母さん,おばさん,obasan,aunt; middle-aged lady,N2,n,2261500,,叔母さんを訪ねた時はすごいごちそうだったね。,What a feast we had when we visited my aunt!
 078ffcd02a,お参り,おまいり,omairi,worship; shrine visit,N2,n; vs; vi,1001950,,元旦には近所の神社にお参りする人が多い。,"On New Year's Day, many people visit neighborhood shrines."
@@ -229,7 +229,7 @@ c7d511e624,回数券,かいすうけん,kaisuuken,book of tickets,N2,n,1199520,,
 bf9ca7e7bf,快晴,かいせい,kaisei,good weather,N2,n; adj-no,1200060,,今日は快晴だ。これで一日中仕事が出来る。,"It's fair today, so we can work all day."
 e8edb84ce0,改正,かいせい,kaisei,revision; amendment; alteration,N2,n; vs; vt; adj-no,1200930,,時刻表が改正された。,The timetable has been revised.
 5b8c65c480,解説,かいせつ,kaisetsu,explanation; commentary,N2,n; vs; vt,1199080,,彼の解説がわかった人はほとんどいなかった。,Few people understood his comment.
-aca1f9b63b,改造,かいぞう,kaizou,remodeling; modding (comp),N2,n; vs; vt,1201000,,地下室を仕事場に改造した。,The basement has been made over into a workshop.
+aca1f9b63b,改造,かいぞう,kaizou,remodeling; modding (comp),N2,n; vs; vt,1201000,,父は車庫を書斎に改造した。,My father converted a garage into a study.
 c85140bde0,開通,かいつう,kaitsuu,opening; open,N2,n; vs; vi,1202850,,橋は開通している。,The bridge is open to traffic.
 b47b70d3a8,回転,かいてん,kaiten,rotation; revolution; turning,N2,n; vs; vi,1199640,,すみません、頭の回転が遅いもので。,"Sorry, but I'm a little slow-witted."
 6db2edc7e2,解答,かいとう,kaitou,answer; solution,N2,n; vs; vi,1199160,,その問題の解答を教えて下さい。,Please tell me the answer to the question.
@@ -240,7 +240,7 @@ f764b1251d,開放,かいほう,kaihou,open; throw open; liberalization,N2,n; vs;
 49cdd6ad6a,海洋,かいよう,kaiyou,ocean,N2,n,1201790,,ロブスターは海洋動物の一種に属します。,Lobsters belong to a class of marine animals.
 9d3f3397da,概論,がいろん,gairon,intro; outline; general remarks,N2,n; vs; vt,1204520,,,
 06d008d266,帰す,かえす,kaesu,to send back,N2,v5s; vt,1221240,,けがを治療してもらったトラは、村人たちの手で無事、保護区に帰された。,"The tiger, having had its wounds treated, was returned by the villagers to the animal sanctuary without incident."
-8d3e656e69,却って,かえって,kaette,on the contrary; rather; all the more; instead,N2,adv,1226610,,高望みをするとかえって損をする。,You may go farther and fare worse.
+8d3e656e69,却って,かえって,kaette,on the contrary; rather; all the more; instead,N2,adv,1226610,,事故は減らずにかえって多くなっている。,Instead of fewer accidents there are more.
 8355396ec5,代える,かえる,kaeru,to exchange; to interchange; to substitute; to replace,N2,v1; vt,1589780,,シャツを替えなさい。とても汚いよ。,Change your shirt. It's very dirty.
 091ea3ec5a,家屋,かおく,kaoku,house; building,N2,n,1191780,,この前の嵐で数軒の家屋が被害を受けた。,Several houses were damaged in the last storm.
 72d8fe6720,係わる,かかわる,kakawaru,to concern oneself in; to have to do with; to affect; to influence; to stick to (opinions),N2,v5r; vi,1589880,,彼らとはかかわるな。,Don't associate with them.
@@ -317,7 +317,7 @@ a5b0e18f8b,過半数,かはんすう,kahansuu,majority,N2,n,1196380,,合格者�
 b21d464467,剃刀,かみそり,kamisori,razor,N2,n,1435180,,かみそりの刃で指を切りました。,I cut my finger with a razor blade.
 31c272208c,ガム,ガム,gamu,chewing gum,N2,n,1040350,,なんとガムのおまけだったんだよ。,"Believe it or not, it came in a pack of gum."
 9cb6ca65c9,貨物,かもつ,kamotsu,cargo; freight,N2,n,1195890,,その航空会社は貨物のみを扱っている。,That aircraft company deals in freight only.
-bbd1639a14,かゆい,かゆい,kayui,itchy; itching,N2,adj-i,1569570,痒い,頭皮がかゆいのです。,My scalp is very itchy.
+bbd1639a14,かゆい,かゆい,kayui,itchy; itching,N2,adj-i,1569570,痒い,目がかゆいです。,My eyes feel itchy.
 a6be7f8124,歌謡,かよう,kayou,song; ballad,N2,n,1193450,,,
 1d5c12f6ef,殻,から,kara,shell; husk; hull; chaff,N2,n,1205740,,飲み物はヤシの実の殻に入れてあった。,The drinks were served in coconut shells.
 5f2087a06a,カラー,カラー,karaa,collar; color; colour,N2,n,1038500,,,
@@ -336,7 +336,7 @@ ff8407332d,瓦,かわら,kawara,roof tile,N2,n,1209580,,,
 907c41fbcf,換気,かんき,kanki,ventilation,N2,n; vs; vi,1212780,,窓を開けて換気をしましょう。,Let's open a window to get some fresh air.
 3eceb34971,感激,かんげき,kangeki,deep emotion; impression; inspiration,N2,n; vs; vi,1212360,,我がチームにお迎えでき、感激します。,We are excited about having you on our team.
 7341f5936d,関西,かんさい,kansai,"Kansai (region comprising Kyoto, Osaka, Kobe and surrounding prefectures)",N2,n,1215910,,その飛行機は今ごろは関西空港に当然着いているはずだ。,The plane should have arrived at Kansai Airport by now.
-5958453e63,鑑賞,かんしょう,kanshou,appreciation,N2,n; vs; vt,1215200,,彼は文学を正しく鑑賞できるようになった。,He learned to appreciate literature.
+5958453e63,鑑賞,かんしょう,kanshou,appreciation,N2,n; vs; vt,1215200,,よい音楽を鑑賞することはそれほど難しいことではない。,It is not so difficult to appreciate good music.
 391e4f541a,感ずる,かんずる,kanzuru,to feel; to sense,N2,vz; vt; vi,1609650,,人生から非常な喜びを感ずる。,I get a kick out of life.
 8dc2573306,間接,かんせつ,kansetsu,indirection; indirectness,N2,n; adj-no,1215520,,,
 ad1e1c4b93,乾燥,かんそう,kansou,dry; arid; insipid; dehydrated,N2,n; vs; vt; vi,1209920,,果実は天日で乾燥させます。,The fruits are dried in the sun.
@@ -389,7 +389,7 @@ a34e91aa05,境界,きょうかい,kyoukai,boundary,N2,n,1235960,,彼らは境界
 c0959c1346,行事,ぎょうじ,gyouji,event; function,N2,n,1281930,,メグは学校のいろいろな行事に参加する。,Meg attends many school affairs.
 e1a415a754,恐縮,きょうしゅく,kyoushuku,shame; very kind of you; sorry to trouble,N2,n; vs; vi,1236740,,ご親切に恐縮しております。,Your kindness overwhelms me.
 cbc70409ad,教養,きょうよう,kyouyou,culture; education; refinement; cultivation,N2,n,1237370,,その医者は教養のある人だ。,The doctor is a man of culture.
-af99de8ced,行列,ぎょうれつ,gyouretsu,line; procession; matrix (math),N2,n; vs,1282220,,彼は行列を見ようと首を伸ばした。,He craned his neck to see the procession.
+af99de8ced,行列,ぎょうれつ,gyouretsu,line; procession; matrix (math),N2,n; vs,1282220,,子どもたちがサーカスの行列を追いかけた。,The children chased after the circus parade.
 adc5e4cf48,漁業,ぎょぎょう,gyogyou,fishing (industry),N2,n,1232990,,その島には漁業を営む人たちが住んでいた。,The island was inhabited by a fishing people.
 ae53d68d3c,曲線,きょくせん,kyokusen,curve,N2,n,1239970,,新幹線の先頭車両の曲線は、職人がひとつひとつ手作業で仕上げています。,A craftsman manually adds the finishing touches to each curve of a bullet train's lead car.
 ecfba97554,規律,きりつ,kiritsu,order; rules; law,N2,n,1223120,,この学校は規律がやや緩やかだ。,Discipline is rather mild at this school.
@@ -452,7 +452,7 @@ c482b68182,形容詞,けいようし,keiyoushi,true adjective,N2,n,1250430,,英�
 57119864ae,外科,げか,geka,surgical department,N2,n,1203380,,外科へ行ってください。,Please go to the Surgery Department.
 57249a323c,毛皮,けがわ,kegawa,fur; skin; pelt,N2,n,1533930,,毛皮の服を着ている。,She is garbed in furs.
 f79917ddba,激増,げきぞう,gekizou,sudden increase,N2,n; vs; vi,1253690,,,
-be752e2e1d,下車,げしゃ,gesha,alighting; getting off,N2,n; vs; vi,1185170,,私は駅を間違えて下車しました。,I got off at the wrong station.
+be752e2e1d,下車,げしゃ,gesha,alighting; getting off,N2,n; vs; vi,1185170,,次の駅で下車します。,I'm getting off at the next station.
 f1c3e724c1,下旬,げじゅん,gejun,month (last third of),N2,n,1185330,,８月下旬に彼らは繁殖のために長い旅に出発します。,"In late August, they set off on a long journey for breeding."
 1bc14dcb79,下水,げすい,gesui,drainage; sewage; ditch; gutter; sewerage,N2,n,1185510,,下水が完全に詰まっている。,The drains are blocked up.
 3b1069ecbb,削る,けずる,kezuru,to cut down little by little; to take a percentage,N2,v5r; vt,1298090,,彼の名前はリストから削られた。,He was struck off the list.
@@ -464,11 +464,11 @@ bad1aa32f2,月給,げっきゅう,gekkyuu,monthly salary,N2,n,1255560,,私の月
 d5ecec7c41,傑作,けっさく,kessaku,masterpiece; best work; boner; blunder,N2,n,1253840,,わははは！そりゃ傑作だ！,A-ha-ha-ha! What a blunder!
 c0a058cafa,月末,げつまつ,getsumatsu,end of the month,N2,n; adv,1255840,,月末に近づいている。,The month is drawing to an end.
 c4db898159,気配,けはい,kehai,indication; market trend; worry,N2,n,1222510,,秋の気配が感じられた。,There was a hint of fall in the air.
-f302afd38b,下品,げひん,gehin,vulgarity; meanness; indecency; coarseness,N2,adj-na; n,1186230,,彼は怒るといつも下品な言葉を使う。,He uses foul language whenever he gets angry.
+f302afd38b,下品,げひん,gehin,vulgarity; meanness; indecency; coarseness,N2,adj-na; n,1186230,,僕は彼の下品な冗談にはうんざりする。,I am fed up with his vulgar jokes.
 1a83e76669,煙い,けむい,kemui,smoky,N2,adj-i,1177190,,タバコが煙い！,Your smoking bothers me.
 9623b5f0f5,蹴る,ける,keru,to kick,N2,v5r; vt,1333400,,彼はボールを蹴った。,He kicked the ball.
 7f5f5e5428,険しい,けわしい,kewashii,inaccessible place; sharp eyes,N2,adj-i,1260530,,彼らは険しい北面を登った。,They climbed the rugged north face.
-1350b0aa0e,見学,けんがく,kengaku,inspection; study by observation; field trip,N2,n; vs; vt; vi,1259440,,どういう所を見学したいですか。,What kind of places would you like to see?
+1350b0aa0e,見学,けんがく,kengaku,inspection; study by observation; field trip,N2,n; vs; vt; vi,1259440,,外国からの経営陣は製造工場を見学した。,The foreign executives visited the manufacturing plant.
 5a40e5dbe9,謙虚,けんきょ,kenkyo,modesty; humility,N2,adj-na; n,1260190,,彼は年をとるにつれて、一層謙虚になった。,"The older he grew, the more modest he became."
 a0fe12d09a,原稿,げんこう,genkou,manuscript; copy,N2,n,1261340,,この原稿は書き直したほうがいいな。,I'd better rewrite this paper.
 f082d73585,原産,げんさん,gensan,place of origin; habitat,N2,n; adj-no,1261470,,サツマイモは、南アメリカが原産です。,The sweet potato is native to South America.
@@ -494,7 +494,7 @@ fa8933b8bc,工芸,こうげい,kougei,industrial arts,N2,n,1278090,,腕のいい
 4a553ba46b,孝行,こうこう,koukou,filial piety,N2,n; vs; adj-na,1277880,,孝行したいときに親はなし。,"When one would be filial, one's parents are gone."
 7aceba5b88,交差,こうさ,kousa,cross,N2,n; vs; vi,1271970,,その棒は交差しておかれた。,The sticks were laid across each other.
 ef6d8917c7,講師,こうし,koushi,lecturer,N2,n,1282280,,講師は本題から脱線してしまった。,The speaker wandered away from the subject.
-816ebfcccc,工事,こうじ,kouji,construction work,N2,n; vs; vt; vi,1278130,,その工事は住民からの強い反対にもかかわらず、続けられた。,They carried on with the construction in the face of strong opposition from the residents.
+816ebfcccc,工事,こうじ,kouji,construction work,N2,n; vs; vt; vi,1278130,,工事は着々と完成に近づいている。,The construction work is steadily nearing completion.
 828cbdb633,公式,こうしき,koushiki,formula; formality; official,N2,adj-no; n; n-suf,1273820,,アメリカ大統領が中国を公式に訪問した。,The President of the U.S. paid a formal visit to China.
 c78f53bc65,口実,こうじつ,koujitsu,excuse,N2,n,1276220,,病気を口実にして彼は来なかった。,He did not come on the pretext of sickness.
 9b927494b7,こうして,こうして,koushite,thus,N2,conj,2008040,,こうして私はいつも魚を料理する。,This is how I usually cook fish.
@@ -537,7 +537,7 @@ b618cff56c,凍える,こごえる,kogoeru,to freeze; to be chilled; to be frozen
 6a1dd228d7,心当たり,こころあたり,kokoroatari,having some knowledge of; happening to know,N2,n,1360890,,トムが隠れていそうな場所に心当たりない？,Do you have any idea where Tom might be hiding?
 e2b67d1bcd,心得る,こころえる,kokoroeru,to be informed; to have thorough knowledge,N2,v1; vt,1360920,,彼女は夫の心理を心得ている。,She knows her husband's psychology.
 fa520c5357,腰掛け,こしかけ,koshikake,seat; bench,N2,n,1288370,,君が座っている腰掛けのペンキはまだ塗り立てだよ。,The paint on the seat on which you are sitting is still wet.
-620159fe47,腰掛ける,こしかける,koshikakeru,to sit (down),N2,v1; vi,1288350,,彼女は腰掛けて足を組んだ。,She sat down and crossed her legs.
+620159fe47,腰掛ける,こしかける,koshikakeru,to sit (down),N2,v1; vi,1288350,,彼はベッドに腰掛けた。,He sat on the bed.
 36794aa72e,五十音,ごじゅうおん,gojuuon,the Japanese syllabary,N2,n,1268300,,氏名は五十音順です。,The names are in Japanese alphabetical order.
 32fc7863a8,胡椒,こしょう,koshou,pepper,N2,n,1267600,,コショウを入れすぎたね。,You put far too much pepper in it.
 afac132e5b,こしらえる,こしらえる,koshiraeru,to make; to manufacture,N2,v1; vt,1567390,拵える,彼は遅刻の口実をこしらえた。,He invented an excuse for being late.
@@ -565,7 +565,7 @@ b3176c1e66,小指,こゆび,koyubi,little finger,N2,n,1348170,,足の小指が�
 56a3bbe2fa,娯楽,ごらく,goraku,pleasure; amusement,N2,n; vs,1269290,,トランプは人気のある娯楽だ。,Playing cards is a popular pastime.
 504b53204a,御覧,ごらん,goran,(honorific) look; inspection; try,N2,int,1270760,,オリンピックの閉会式は、ご覧になりましたか？,Did you watch the Olympics closing ceremony?
 5313e18e96,コレクション,コレクション,korekushon,collection; correction,N2,n; vs; vt,1051540,,彼は私に切手のコレクションを見せてくれた。,He showed me his stamp collection.
-0a7920d310,転がす,ころがす,korogasu,to roll,N2,v5s; vt,1440980,,子供たちが大きな雪の玉を転がしていた。,The children were rolling a big snowball.
+0a7920d310,転がす,ころがす,korogasu,to roll,N2,v5s; vt,1440980,,そのボールを僕の方に転がしてください。,Roll the ball to me.
 e07deb5c09,転がる,ころがる,korogaru,to roll; to tumble,N2,v5r; vi,1441000,,ボールは道の向こう側に転がった。,The ball rolled across the road.
 d197a98346,紺,こん,kon,navy blue; deep blue,N2,n; adj-no,1290590,,医者は紺のスーツの上に白衣を着ていた。,The doctor was wearing a white coat over a blue suit.
 632ef3b0ff,コンクール,コンクール,konkuuru,contest (fr: concours),N2,n,1051840,,私はそのコンクールに参加した。,I took part in the contest.
@@ -580,7 +580,7 @@ a761bdb540,在学,ざいがく,zaigaku,(enrolled) in school,N2,n; vs; vi,1296440
 86c59f38ea,催促,さいそく,saisoku,request; demand; claim; urge (action); press for,N2,n; vs; vt,1292200,,しびれを切らして借金の催促をした。,He impatiently asked for repayment.
 b79565a0c1,採点,さいてん,saiten,marking; grading; looking over,N2,n; vs; vt,1294850,,私達の先生は試験の採点をしている。,Our teacher is marking exam papers.
 76fae7e09d,災難,さいなん,sainan,calamity; misfortune,N2,n,1295110,,人生に災難は付き物。,Accidents will happen.
-1637b21432,裁縫,さいほう,saihou,sewing,N2,n; vs; vi,1296200,,本当に裁縫が上手ですね。,You're a magician with a needle and thread.
+1637b21432,裁縫,さいほう,saihou,sewing,N2,n; vs; vi,1296200,,私は自分でドレスが作れるよう裁縫を習っている。,I'm learning to sew so that I can make myself a dress.
 658b7e4c12,材木,ざいもく,zaimoku,lumber; timber,N2,n,1296660,,ひろしは材木をひいて板にしています。,Hiroshi is sawing the wood into boards.
 6e6f741279,サイレン,サイレン,sairen,siren,N2,n; adj-no,1056150,,サイレンが急変を知らせました。,The siren sounded an emergency.
 c55bcca116,逆さ,さかさ,sakasa,reverse; inversion; upside down,N2,adj-no; adj-na; n,1226970,,彼はボールペンを逆さに持った。,He held a ball-point by the wrong end.
@@ -605,7 +605,7 @@ e2a183a75a,座敷,ざしき,zashiki,tatami room,N2,n,1291990,,,
 d8abd4b789,差し引き,さしひき,sashihiki,deduction; subtraction; balance; ebb and flow; rise and fall,N2,n; vs; vi,1291090,,,
 2360f93615,刺身,さしみ,sashimi,sliced raw fish,N2,n,1306570,,刺し身は好きではないのでしょう。,"You don't like sashimi, do you?"
 4219eb63bc,刺す,さす,sasu,to pierce; to stab; to prick; to thrust,N2,v5s; vt,1306470,,スズメバチにこっぴどく刺された。,I got a nasty sting from a wasp.
-d63d5219aa,射す,さす,sasu,to shine; to strike,N2,v5s; vi,1322170,,木が多すぎると家に光が射さない。,Too many trees deprive a house of light.
+d63d5219aa,射す,さす,sasu,to shine; to strike,N2,v5s; vi,1322170,,雲間が開け光が射した。,The clouds opened and the sun shone through.
 c1a75af4f3,挿す,さす,sasu,to insert; to put in; to graft; to wear in belt,N2,v5s; vt,1399830,,彼はボタンの穴に花を挿した。,He stuck a flower in his buttonhole.
 815d723df8,注す,さす,sasu,to pour (drink); to serve (drinks),N2,v5s; vt,1609820,,車輪には油を注したばかりだ。,I've just oiled the wheels.
 46ba179deb,流石,さすが,sasuga,clever; adept; good; expectations; as one would expect,N2,adv; adj-na,1552390,,さすが、彼は期待を裏切らないね。,That's just what one would expect of him.
@@ -636,7 +636,7 @@ c25d2ee2b5,寺院,じいん,jiin,temple,N2,n,1315250,,この寺院は７８０�
 d374033b31,しいんと,しいんと,shiinto,silent (as the grave); (deathly) quiet,N2,n,1310740,,叔父の死因は癌だったそうです。,I hear my uncle died of cancer.
 43664d2055,自衛,じえい,jiei,self-defense,N2,n; vs; vt; vi; adj-no,1317400,,,
 a5f7425823,塩辛い,しおからい,shiokarai,salty (taste),N2,adj-i,1609860,,このカツオの塩辛は塩辛すぎる。,These salted bonito guts are too salty for me.
-aa5973a2fb,司会,しかい,shikai,chairmanship,N2,n; vs; vt; vi,1306640,,その会議は森首相が司会をした。,The conference was presided over by Mr Mori.
+aa5973a2fb,司会,しかい,shikai,chairmanship,N2,n; vs; vt; vi,1306640,,盛田教授は化学学会で司会を務めた。,Professor Morita presided at a meeting of the Chemical Society.
 0bd15bf630,四角,しかく,shikaku,square,N2,adj-na; adj-no; n,1307090,,箱の形は普通四角です。,The shape of a box is usually square.
 f4192e4cee,四角い,しかくい,shikakui,square,N2,adj-i,1307100,,必要なのは四角いテーブルで、円卓ではない。,"We need a square table, not a round one."
 932013dd52,時間割,じかんわり,jikanwari,timetable; schedule,N2,n,1315960,,私たちは時間割に従って勉強する。,We study according to the schedule.
@@ -656,7 +656,7 @@ b4e52ce195,静まる,しずまる,shizumaru,to quieten down; to calm down; to su
 b3c318ace7,時速,じそく,jisoku,speed (per hour),N2,n,1316290,,この車は時速６０キロで走っている。,This car is going 60km an hour.
 2f2bfb723b,子孫,しそん,shison,descendants; posterity; offspring,N2,n,1307990,,子孫にきれいな、緑の地球を残したい。,We want to leave our descendants a clean and green earth.
 4976326eba,死体,したい,shitai,corpse,N2,n,1310920,,警官たちはその死体を運び去った。,The policemen carried away the body.
-ffb5797b88,下書き,したがき,shitagaki,rough copy; draft,N2,n; vs,1185370,,私は論文の１回目の下書きをした。,I've made a first draft of my thesis.
+ffb5797b88,下書き,したがき,shitagaki,rough copy; draft,N2,n; vs,1185370,,私はスピーチの下書きを書いています。,I am writing a draft of the speech.
 b55d2ba080,下町,したまち,shitamachi,Shitamachi; lower parts of town,N2,n,1185940,,彼女は下町で生まれ育った。,She was born and brought up on the backstreets.
 2d029a03cd,自治,じち,jichi,self-government; autonomy,N2,n,1317810,,その教師は学生自治委員会の決定を支持した。,The teacher affirmed the decision of the student council.
 592126446a,実感,じっかん,jikkan,"feelings (actual, true)",N2,n,1320920,,なんかまだ結婚したっていう実感がわかないんだよ。,It somehow still hasn't sunk in that I am actually married.
@@ -697,13 +697,13 @@ a1700e2e42,弱点,じゃくてん,jakuten,weak point; weakness,N2,n,1324870,,数
 602170393a,車掌,しゃしょう,shashou,(train) conductor,N2,n,1323170,,オレンジカードは車掌が販売している。,"""Orange Cards"" are available from the conductor."
 01c6315e02,写生,しゃせい,shasei,sketching; drawing from nature,N2,n; vs; vt,1322120,,彼はりんごを写生した。,He sketched an apple.
 c50a6711ac,社説,しゃせつ,shasetsu,editorial; leading article,N2,n,1322890,,今朝の新聞の社説を読みましたか。,Have you read the leading article in today's paper?
-d1d2e93a7e,しゃっくり,しゃっくり,shakkuri,hiccough; hiccup,N2,n; vs; vi,1005650,吃逆,しゃっくりがよく出ます。,I hiccup a lot.
+d1d2e93a7e,しゃっくり,しゃっくり,shakkuri,hiccough; hiccup,N2,n; vs; vi,1005650,吃逆,しゃっくりを止めるにはどうすればいいんだろうか。,What should I do to stop hiccups?
 0c96de4f87,シャッター,シャッター,shattaa,shutter,N2,n,1061440,,シャッター開けるの忘れてた。,I forgot to open the shutters.
 842986809c,しゃぶる,しゃぶる,shaburu,to suck; to chew,N2,v5r; vt,1005670,,あんなやつを信用したら骨までしゃぶられちゃうぞ。,"If you trust such a fellow, you'll lose everything you have."
 2e60fca00c,車輪,しゃりん,sharin,(car) wheel,N2,n,1323280,,一輪車は車輪がひとつしかありません。,A unicycle has only one wheel.
 f28cffe595,洒落,しゃれ,share,joke; pun; witticism,N2,n,1568640,,非常にうまい洒落だったので、満場爆笑した。,It was such a nice joke that everybody burst out laughing.
-840d4d6a90,じゃんけん,じゃんけん,janken,rock-scissors-paper game,N2,n; vs; vi,1005970,じゃん拳,「じゃんけんね」「ぐー」「ちょ・・パー」「後出しかよ！」,"""Rock-paper-scissors, OK?"" ""Rock."" ""Sciss... paper."" ""You cheated!"""
-e7815da48e,集会,しゅうかい,shuukai,meeting; assembly,N2,n; vs; vi,1333600,,その集会に多くの人が出席した。,There were a great many people present at the assembly.
+840d4d6a90,じゃんけん,じゃんけん,janken,rock-scissors-paper game,N2,n; vs; vi,1005970,じゃん拳,じゃんけんで係を決めることになった。,Rock Paper Scissors was used to decide who would be in charge.
+e7815da48e,集会,しゅうかい,shuukai,meeting; assembly,N2,n; vs; vi,1333600,,集会は７時に解散した。,The meeting broke up at seven.
 af4ec56b6b,住居,じゅうきょ,juukyo,dwelling; house; residence; address,N2,n; vs; vi,2841455,,彼はジャマイカに住居を構えた。,He took up residence in Jamaica.
 50a9da1fbd,集金,しゅうきん,shuukin,money collection,N2,n; vs; vt; vi,1333620,,,
 90d6ce8c2d,集合,しゅうごう,shuugou,gathering; assembly; meeting; set (math),N2,n; vs; vi,1333680,,実数の集合は加法について閉じている。,The set of real numbers is closed under addition.
@@ -716,13 +716,13 @@ de0c594c1b,じゅうたん,じゅうたん,juutan,carpet,N2,n,1595370,絨毯,猫
 d5be746bde,就任,しゅうにん,shuunin,inauguration; assumption of office,N2,n; vs; vi,1331780,,彼は大統領に就任した。,He was inaugurated as President.
 008afba684,周辺,しゅうへん,shuuhen,circumference; outskirts; environs; (computer) peripheral,N2,n; n-suf,1331300,,北極圏とは北極周辺の地域の事である。,The Arctic is the area round the North Pole.
 f8ca233853,重役,じゅうやく,juuyaku,director; high executive,N2,n,1336770,,彼はどこかの会社の重役に違いない。,One must be an executive in some company.
-780f916fa8,終了,しゅうりょう,shuuryou,end; close; termination,N2,n; vs; vt; vi,1333040,,会議はもう終了いたしました。,"The conference is already over, sir."
+780f916fa8,終了,しゅうりょう,shuuryou,end; close; termination,N2,n; vs; vt; vi,1333040,,番組は国歌で終了する。,The program will finish with the national anthem.
 4c7d50b5bb,重量,じゅうりょう,juuryou,weight; heavyweight boxer,N2,n,1336900,,体積が大きいからといって常に重量も重いとは限らない。,Great bulk does not always mean great weight.
 149aa63e77,重力,じゅうりょく,juuryoku,gravity,N2,n,1336980,,月の重力は地球の６分の１である。,The gravity of the moon is one-sixth of that of the earth.
 b8ca72ea13,熟語,じゅくご,jukugo,idiom; idiomatic phrase; kanji compound,N2,n,1337830,,できるだけたくさん熟語を暗記しなさい。,Learn as many idioms as possible by heart.
 b215f81bda,祝日,しゅくじつ,shukujitsu,national holiday,N2,n; adj-no,1337500,,その日は国会の法令によって祝日になった。,That day was made a holiday by an act of the diet.
 dbb718ab22,縮小,しゅくしょう,shukushou,reduction; curtailment,N2,n; vs; vt; vi,1337630,,縮小コピーを撮ってくるよ。,I'm going to make reduced copies.
-18b65422bb,受験,じゅけん,juken,taking an examination,N2,n; vs; vt,1329740,,受験したが失敗するだけだった。,I sat the exam only to fail it.
+18b65422bb,受験,じゅけん,juken,taking an examination,N2,n; vs; vt,1329740,,来週受験できますか。,Can you sit for the exam next week?
 6ab2cd6a84,主語,しゅご,shugo,(gram) subject,N2,n,1325420,,文には普通、主語と動詞がある。,A sentence normally has a subject and a verb.
 61b1422294,出勤,しゅっきん,shukkin,going to work; at work,N2,n; vs; vi,1338600,,彼は雨の日以外は毎日徒歩で出勤します。,He goes to work on foot every day except on rainy days.
 959f0678ac,述語,じゅつご,jutsugo,predicate,N2,n,1340840,,,
@@ -757,15 +757,15 @@ a6ad7ce8c8,生ずる,しょうずる,shouzuru,to cause; to arise; to be generate
 f7b7058565,焦点,しょうてん,shouten,focus; point,N2,n,1350810,,話の焦点は内容に置かれている。,The focus of the talk is put on the content.
 60a9dc46c6,消毒,しょうどく,shoudoku,disinfection; sterilization,N2,n; vs; vt,1350270,,,
 dc0c86c6c1,勝敗,しょうはい,shouhai,victory or defeat; issue (of battle),N2,n,1346220,,勝敗は問題ではない。,It doesn't matter whether you win or not.
-03e58ae420,蒸発,じょうはつ,jouhatsu,evaporation; unexplained disappearance,N2,n; vs; vi,1356960,,暑い日に水は早く蒸発する。,"In hot weather, water evaporates quickly."
+03e58ae420,蒸発,じょうはつ,jouhatsu,evaporation; unexplained disappearance,N2,n; vs; vi,1356960,,聞きましたわよ。ご両親が借金を残して蒸発したそうですわね。,"I've heard about it. Your parents disappeared, running out on their debt didn't they?"
 7ad4368b60,賞品,しょうひん,shouhin,prize; trophy,N2,n,1351960,,先生はジョンに賞品を与えた。,The teacher gave John a prize.
 23a732dae7,勝負,しょうぶ,shoubu,victory or defeat; match; contest; game; bout,N2,n; vs; vi,1346230,,ボブはスケートではきみといい勝負だ。,Bob is a good match for you in skating.
 90d2b5236d,小便,しょうべん,shouben,(colloquial) urine; piss,N2,n; vs; vi,1580280,,「小便が琥珀色だと言われたら、脱水症状だ」,"""When they say your pee is amber-colored, that means you're dehydrated."""
 2b906344b9,消防署,しょうぼうしょ,shoubousho,fire station,N2,n,1350370,,消防署に連絡してください。,Please call the fire department.
 d371cee33f,正味,しょうみ,shoumi,net (weight),N2,n,1377980,,,
 2502f0652f,正面,しょうめん,shoumen,the front; honesty,N2,n; adj-no; pref,1378030,,正面のドアは鍵がかかったままだった。,The front door remained locked.
-7a39116c89,消耗,しょうもう,shoumou,exhaustion; consumption,N2,n; vs; vt; vi,1580310,,その男の子の世話で彼女は非常に精力を消耗する。,Taking care of the boy is a great drain on her energies.
-43a186d0ec,省略,しょうりゃく,shouryaku,omission; abbreviation; abridgment,N2,n; vs; vt,1351120,,その本の最終章は省略してよい。,You can omit the last chapter of the book.
+7a39116c89,消耗,しょうもう,shoumou,exhaustion; consumption,N2,n; vs; vt; vi,1580310,,簡単そうに見えるけど、結構体力消耗するなぁ。,"It looks easy, but it's pretty exhausting."
+43a186d0ec,省略,しょうりゃく,shouryaku,omission; abbreviation; abridgment,N2,n; vs; vt,1351120,,この句では前置詞を省略できる。,You can omit the preposition in this phrase.
 9756805cd8,初級,しょきゅう,shokyuu,elementary level,N2,n; adj-no,1342710,,この辞書は初級者に、いやそれどころか上級者にも役に立つ。,"This dictionary is useful to beginners, yes, and to advanced learners."
 93d1d2e9ef,助教授,じょきょうじゅ,jokyouju,assistant professor,N2,n,1344550,,私は教授です、いやもっと正確に言えば、助教授です。,"I'm a professor, or rather an associate professor, to be exact."
 83034ee21a,食塩,しょくえん,shokuen,table salt,N2,n,1358410,,めんどうですが食塩をとっていただけませんか。,May I trouble you for the salt?
@@ -787,7 +787,7 @@ b8fdf48b47,知り合い,しりあい,shiriai,acquaintance,N2,n,1595070,,どこ�
 817a8e8089,新幹線,しんかんせん,shinkansen,bullet train (very high speed); shinkansen,N2,n,1361590,,新しい新幹線の速いこと！,How fast the new Shinkansen goes!
 a210fab631,真空,しんくう,shinkuu,vacuum; hollow; empty,N2,n,1363600,,その実験には真空が必要だ。,For that experiment they need a complete vacuum.
 5fd476cf4e,心身,しんしん,shinshin,mind and body,N2,n; adj-no,1360750,,彼は心身ともに健康だ。,He is sound in both mind and body.
-3d4e50f775,信ずる,しんずる,shinzuru,to believe; to believe in; to place trust in,N2,vz; vt,1359070,,見ることは信ずることなり。,Seeing is believing.
+3d4e50f775,信ずる,しんずる,shinzuru,to believe; to believe in; to place trust in,N2,vz; vt,1359070,,私は誰でも信ずるというわけではない。,I don't believe just anyone.
 ced0ddb80e,申請,しんせい,shinsei,application; request; petition,N2,n; vs; vt,1363130,,もうパスポートを申請しましたか。,Have you applied for a passport yet?
 4baeaa31c0,人造,じんぞう,jinzou,man-made; synthetic; artificial,N2,n; adj-no,1368580,,これらの真珠は人造ではなく本物です。,"These pearls are genuine, not artificial."
 e1f1434b63,寝台,しんだい,shindai,bed; couch,N2,n,1580570,,彼は、寝台の長さを測った。,He measured the length of the bed.
@@ -825,7 +825,7 @@ ca55cc7ec9,好き嫌い,すききらい,sukikirai,likes and dislikes; taste,N2,n
 77b5555301,透き通る,すきとおる,sukitooru,to be(come) transparent,N2,v5r; vi,1450510,,,
 172c14a0d6,隙間,すきま,sukima,crevice; crack; gap; opening,N2,n,1253790,,歯が抜けて隙間が空いていた。,His teeth had gaps.
 3097d585c3,スクール,スクール,sukuuru,school,N2,n,1068230,,人物画を描けるスクールを探しています。,I'm looking for a school where I can paint portraits.
-ab4a133262,すくなくとも,すくなくとも,sukunakutomo,at least,N2,adv,1595610,少なくとも,私は、少なくとも１０冊の本を持っている。,I have at least ten books.
+ab4a133262,すくなくとも,すくなくとも,sukunakutomo,at least,N2,adv,1595610,少なくとも,彼は少なくとも週に一度車を洗う。,He washes his car at least once a week.
 ae0de59adb,図形,ずけい,zukei,figure,N2,n,1370380,,この線を軸にして図形を回転してください。,Please take this line as the axis and rotate the figure around it.
 07f5677ad2,スケジュール,スケジュール,sukejuuru,schedule,N2,n,1068870,,船長は、スケジュールが不定だった。,The ship's captain had no schedule in particular.
 6f9035b499,鈴,すず,suzu,bell,N2,n,1557580,,だれがその猫に鈴をつけられるか。,Who can put a bell on the cat?
@@ -845,8 +845,8 @@ d0522fe2ab,スチュワーデス,スチュワーデス,suchuwaadesu,stewardess,N
 103a7a3ad9,住まい,すまい,sumai,dwelling; house; residence; address,N2,n,1595750,,ところで、お住まいはどちらですか。,"By the way, where do you live?"
 55f0256479,すまない,すまない,sumanai,sorry (phrase),N2,adj-i,1610020,済まない,待たせてすまなかったな。,I am sorry to have kept you waiting.
 3db08b983b,墨,すみ,sumi,ink,N2,n,1521510,,墨を染料として使うと面白い模様ができます。,India ink produces an interesting pattern when used as a dye.
-d56c12fa19,澄む,すむ,sumu,to clear (e.g. weather); to become transparent,N2,v5m; vi,1373680,,川の水はとても澄んでいた。,The water of the river was very clear.
-aac375dbab,清む,すむ,sumu,"to become clear (water, air, etc.); to become transparent",N2,v5m; vi,1373680,,川の水はとても澄んでいた。,The water of the river was very clear.
+d56c12fa19,澄む,すむ,sumu,to clear (e.g. weather); to become transparent,N2,v5m; vi,1373680,,水が底まで澄んでいる。,The water is clear to the bottom.
+aac375dbab,清む,すむ,sumu,"to become clear (water, air, etc.); to become transparent",N2,v5m; vi,1373680,,水が底まで澄んでいる。,The water is clear to the bottom.
 0fcdbb8d5f,相撲,すもう,sumou,sumo wrestling,N2,n,1401360,,相撲を見たことがありますか。,Have you ever watched sumo wrestling?
 1fca295d01,スライド,スライド,suraido,slide,N2,n,1073760,,次のスライドをお願いします。,"Next slide, please."
 c55109ac27,ずらす,ずらす,zurasu,to put off; to delay,N2,v5s; vt,1006420,,ちょっと椅子をずらしてくれない？,Could you move the chair a bit?
@@ -870,7 +870,7 @@ bcd62b733c,生存,せいぞん,seizon,existence; being; survival,N2,n; vs; vi,13
 f81222045a,政党,せいとう,seitou,(member of) political party,N2,n,1376060,,２つのグループが団結して１つの政党になった。,Two groups united to form a party.
 55527ab494,生年月日,せいねんがっぴ,seinengappi,birth date,N2,n,1379410,,生年月日は１９６０年２月１４日です。,"I was born on February 14, 1960."
 909e6bb3f1,性能,せいのう,seinou,ability; efficiency,N2,n,1375470,,この車はあの車より性能がよい。,This car has a better performance than that one.
-c99bd9459c,整備,せいび,seibi,maintenance; servicing; putting in order,N2,n; vs; vt,1376240,,車はいつも整備しておきなさい。,You should always keep your car in good order.
+c99bd9459c,整備,せいび,seibi,maintenance; servicing; putting in order,N2,n; vs; vt,1376240,,彼は自分の車をよく整備している。,He maintains his car well.
 649455971d,成分,せいぶん,seibun,ingredient; component; composition,N2,n,1375860,,子宮内の羊水は、海水とほぼ同じ成分だそうです。,They say amniotic fluid has roughly the same composition as sea water.
 d46254efba,性別,せいべつ,seibetsu,distinction by sex; sex; gender,N2,n,1375520,,国籍や性別または職業などで人を差別してはいけない。,"Don't discriminate against people based on nationality, gender, or occupation."
 56ed867118,正方形,せいほうけい,seihoukei,square,N2,n; adj-no,1377920,,正方形は４つの同じ長さの辺をもつ。,A square has four equal sides.
@@ -880,7 +880,7 @@ b872b4bcb0,成立,せいりつ,seiritsu,coming into existence; arrangements; est
 5e3dfc6ff1,背負う,せおう,seou,to be burdened with; to carry on back or shoulder,N2,v5u; vt,1472860,,そんなリスクを背負いたくない。,I'd prefer not to take that risk.
 191d9697e6,赤道,せきどう,sekidou,equator,N2,n,1383560,,船は今夜赤道を越すだろう。,The ship will cross the equator tonight.
 e482b08f7b,折角,せっかく,sekkaku,with trouble; at great pains; long-awaited,N2,adv; n,1596090,,せっかく骨を折ったのに、彼は失敗した。,He has failed after all his labors.
-c4861afd31,接近,せっきん,sekkin,getting closer; drawing nearer; approaching,N2,n; vs; vi,1385370,,台風９号は四国に接近している。,Typhoon No.9 is approaching Shikoku.
+c4861afd31,接近,せっきん,sekkin,getting closer; drawing nearer; approaching,N2,n; vs; vi,1385370,,飛行機はニューヨークに接近している。,The plane is approaching New York.
 dbfcfa67f5,接する,せっする,sessuru,to come in contact with; to connect; to attend; to receive,N2,vs-s; vi,1385350,,ドイツはオランダと接している。,Germany adjoins the Netherlands.
 0011c40f28,せっせと,せっせと,sesseto,diligently; assiduously; industriously; beavering away,N2,adv,2008620,,アリは夏じゅうせっせとはたらく。,Ants work away during summer.
 50810e22cf,接続,せつぞく,setsuzoku,connection; union; join; link; changing trains,N2,n; vs; vt; vi,1385480,,コントローラーを接続してください。,Please connect a controller.
@@ -908,7 +908,7 @@ cfadc86524,センチ,センチ,senchi,centimeter; centi-; 10^-2,N2,n,1075060,,�
 edb85f7f58,全般,ぜんぱん,zenpan,(the) whole; universal; wholly; general,N2,n-suf,1396020,,そのことは人間全般に言える。,That can be said of mankind at large.
 bc2ada9b5a,扇風機,せんぷうき,senpuuki,electric fan,N2,n,1390760,,暑かったので扇風機をつけた。,"Feeling hot, I turned on the fan."
 018cb37372,線路,せんろ,senro,line; track; roadbed,N2,n,1391880,,ポーターはしばしば線路を歩いて渡らなければならない。,Porters often have to walk across the tracks.
-8b9f651fdb,相違,そうい,soui,difference; discrepancy; variation,N2,n; vs; vi,1400820,,両者の間には、あったとしても、相違はごくわずかである。,"There is little, if any, difference between the two."
+8b9f651fdb,相違,そうい,soui,difference; discrepancy; variation,N2,n; vs; vi,1400820,,その相違は私にはそれほど重要でない。,The difference is not so great for me.
 966b2f8873,そういえば,そういえば,souieba,which reminds me ..,N2,exp,1982210,,そう言えば、あれから３０年以上も経つのね。,"Now that you mention it, it's been more than 30 years since then."
 850c31cdbc,雑巾,ぞうきん,zoukin,house-cloth; dust cloth,N2,n,1299370,,ぬれたぞうきんで窓をふきなさい。,Clean the window with a damp cloth.
 47aa3660ee,増減,ぞうげん,zougen,increase and decrease; fluctuation,N2,n; vs; vt; vi,1403200,,この数年、体重は増減していません。,My weight has not increased or decreased for several years.
@@ -926,7 +926,7 @@ b65f34f69e,総理大臣,そうりだいじん,souridaijin,Prime Minister,N2,n,14
 1f4b2dd59b,送料,そうりょう,souryou,postage; carriage,N2,n,1402870,,もしも無料でなければ、カタログの価格と日本までの送料をお教えください。,"If they are not free, please let me know how much the catalogue and the postage to Japan are."
 b5a34bdf96,属する,ぞくする,zokusuru,to belong to; to come under; to be affiliated with; to be subject to,N2,vs-s; vi,1405710,,彼女はテニス部に属している。,She belongs to the tennis club.
 ba0d84c5de,続々,ぞくぞく,zokuzoku,successively; one after another,N2,adv; adv-to,1596730,,劇場から続々と人が出てきた。,A stream of people came out of the theater.
-50254cf4e0,速達,そくたつ,sokutatsu,express; special delivery,N2,n; vs; vt,1405030,,これを速達で出してください。,Send this by special delivery.
+50254cf4e0,速達,そくたつ,sokutatsu,express; special delivery,N2,n; vs; vt,1405030,,速達で送ってください。,Please send it by express mail.
 2712ebe7c9,測定,そくてい,sokutei,measurement,N2,n; vs; vt,1404570,,速度を測定する方法はいくつかある。,There are several ways to measure speed.
 ccd2c2a8bf,測量,そくりょう,sokuryou,measurement; surveying,N2,n; vs; vt,1404590,,英国の測量法では４クオートは１ガロンだ。,"In the imperial measurement system, four quarts equals one gallon."
 944327c467,速力,そくりょく,sokuryoku,speed,N2,n,1405080,,,
@@ -934,7 +934,7 @@ ccd2c2a8bf,測量,そくりょう,sokuryou,measurement; surveying,N2,n; vs; vt,1
 5c5886d7ab,祖先,そせん,sosen,ancestor,N2,n,1396820,,私たちは祖先をうやまうべきだ。,We should worship our ancestors.
 832c092cc8,そそっかしい,そそっかしい,sosokkashii,careless; thoughtless,N2,adj-i,1006740,,ジョンってそそっかしいな。いっぱいミスってるよ。,John is careless. He makes many mistakes.
 6e9b4bc52c,率直,そっちょく,sotchoku,frankness; candour; openheartedness,N2,adj-na; n,1596570,卒直,あなたの率直な意見が聞きたいのです。,I would like to hear your honest opinion.
-ee82459309,そのうえ,そのうえ,sonoue,in addition; furthermore,N2,conj; n; adv,1006880,その上,氷はとても厚く、その上を歩けた。,The ice was so thick as to walk on.
+ee82459309,そのうえ,そのうえ,sonoue,in addition; furthermore,N2,conj; n; adv,1006880,その上,この本はおもしろい、その上、非常にためになる。,"This book is interesting and, what is more, very instructive."
 35ac47806f,そのころ,そのころ,sonokoro,at that time; in those days; at that moment; then,N2,exp; n; adj-no,2547920,,そのころ彼はいつも飲んでばかりいた。,He was always drinking in those days.
 d11bb9a972,そのため,そのため,sonotame,hence; for that reason,N2,exp,1006850,その為,そのため、派遣労働者は劣悪な労働条件の下で働いている。,"For that reason, temporary workers are working under inferior conditions."
 84fe109bdf,そのほか,そのほか,sonohoka,otherwise,N2,exp; n; adj-no,1006900,その外,私はその他の計画を思い付かない。,I can't think of any other plan.
@@ -977,11 +977,11 @@ d019c7013c,ダイヤモンド,ダイヤモンド,daiyamondo,diamond,N2,n,1076890
 bd19220d64,高める,たかめる,takameru,to raise; to lift; to boost,N2,v1; vt,1283240,,その小説は彼の名声を更に高めた。,The novel added to his reputation.
 c507f2dcab,耕す,たがやす,tagayasu,to till; to plow; to cultivate,N2,v5s; vt,1280950,,農家の人達は鋤で土を耕す。,Farmers turn up the soil with plows.
 27e7e5471c,滝,たき,taki,waterfall,N2,n,1415520,,雨が滝のように降ってきた。,Down came the rain in torrents.
-6133bbcb0c,炊く,たく,taku,to boil; to cook,N2,v5k; vt,1596830,,これがお米の炊き方です。,This is how we cook rice.
+6133bbcb0c,炊く,たく,taku,to boil; to cook,N2,v5k; vt,1596830,,お祝いに赤飯でも炊こうかしら。,"To celebrate, I wonder if I should cook red rice or something?"
 991f3cdf5d,焚く,たく,taku,to burn; to kindle; to build a fire,N2,v5k; vt,1596840,,とても寒かったので火をたいた。,It was so cold that we made a fire.
 9530f79308,蓄える,たくわえる,takuwaeru,to store; to lay in stock,N2,v1; vt,1596860,,農夫たちは冬に備えて野菜を蓄える。,Farmers store vegetables for the winter.
 36867e1153,竹,たけ,take,bamboo; middle (of a three-tier ranking system),N2,n,1422230,,林に竹が目立つ。,Bamboo stands out in the woods.
-9cae12b7c2,助かる,たすかる,tasukaru,to be saved; to be rescued; to survive; to be helpful,N2,v5r; vi,1344380,,もう助からないものと観念した。,I gave up all hope of survival.
+9cae12b7c2,助かる,たすかる,tasukaru,to be saved; to be rescued; to survive; to be helpful,N2,v5r; vi,1344380,,そうしてもらえると助かります。,I'd appreciate it if you could do that.
 a9b5d114ca,但し,ただし,tadashi,but; however; provided that,N2,conj,1416190,,ただしかっこいい男に限る。,However that's only for handsome men.
 bb017f90d6,畳む,たたむ,tatamu,to fold (clothes),N2,v5m; vt,1356780,,ケンは毛布を二つに畳んだ。,Ken folded the blanket in half.
 3c101a9435,立ち止まる,たちどまる,tachidomaru,to stop; to halt; to stand still,N2,v5r; vi,1551350,,彼は急に立ち止まった。,He stopped short.
@@ -989,7 +989,7 @@ bb017f90d6,畳む,たたむ,tatamu,to fold (clothes),N2,v5m; vt,1356780,,ケン�
 29a6468ef2,建つ,たつ,tatsu,to erect; to be erected; to be built,N2,v5t; vi,1597045,,この教会はいつ建ったの？,When was this church built?
 58cee80fde,発つ,たつ,tatsu,"to depart (on a plane, train, etc.)",N2,v5t; vi,2857436,,来週ヨーロッパに発つ予定です。,I'm planning to leave for Europe next week.
 76ae08f0ef,脱線,だっせん,dassen,derailment; digression,N2,n; vs; vi,1416560,,講師は本題から脱線してしまった。,The speaker wandered away from the subject.
-70608882d5,妥当,だとう,datou,valid; proper; right; appropriate,N2,adj-na; n; vs; vi,1408540,,彼女の選曲が妥当だったとは思わない。,I do not consider her choice of music a happy one.
+70608882d5,妥当,だとう,datou,valid; proper; right; appropriate,N2,adj-na; n; vs; vi,1408540,,彼女がそうしたのは全く妥当であった。,It was quite right of her to do that.
 8801305851,例える,たとえる,tatoeru,to compare; to liken; to speak figuratively; to illustrate; to use a simile,N2,v1; vt,1597130,,人生はしばしば旅に例えられる。,Life is often compared to a journey.
 d153412251,頼もしい,たのもしい,tanomoshii,reliable; trustworthy; hopeful; promising,N2,adj-i,1548380,,彼は頼もしい男だ。,He is a man to be depended on.
 a0ca1d13fa,足袋,たび,tabi,tabi; Japanese socks (with split toe),N2,n,1404920,,着物に足袋は欠かせません。,"In a kimono, tabi are indispensable."
@@ -1031,7 +1031,7 @@ f1135a84c1,チップ,チップ,chippu,gratuity; tip; chip,N2,n,1077740,,,
 9f66a0ca11,地点,ちてん,chiten,site; point on a map,N2,n,1421380,,その湖はこの地点が深い。,The lake is deep at this point.
 e31981ba75,地名,ちめい,chimei,place name,N2,n,1421500,,その地名は伝説に由来する。,The legend gave the name to the place.
 d5b47e8dec,茶色い,ちゃいろい,chairoi,light brown; tawny,N2,adj-i,1983730,,この辺で茶色い財布を見ませんでしたか。,Did you see a brown wallet around here?
-c974175389,着々,ちゃくちゃく,chakuchaku,steadily,N2,adv; adv-to,1597480,,工事は着々と完成に近づいている。,The construction work is steadily nearing completion.
+c974175389,着々,ちゃくちゃく,chakuchaku,steadily,N2,adv; adv-to,1597480,,仕事は着々と進んでいる。,The work is progressing steadily.
 628bff4e9f,中間,ちゅうかん,chuukan,middle; midway; interim,N2,n,1423680,,厳しさと甘さの中間を見つける。,Find a mean between harshness and indulgence.
 68ea97a684,中旬,ちゅうじゅん,chuujun,second third of a month,N2,n,1424490,,予定日は１月の中旬頃です。,I'm expecting my baby in the middle of January.
 e74bba8aa5,抽象,ちゅうしょう,chuushou,abstract,N2,n; vs; vt,1426190,,,
@@ -1040,10 +1040,10 @@ c48e028d88,中世,ちゅうせい,chuusei,Middle Ages; mediaeval times,N2,n,1424
 d421260438,中途,ちゅうと,chuuto,in the middle; half-way,N2,n,1425030,,私たちは山の中途まで登った。,We went halfway up the mountain.
 bcc28e99fd,中年,ちゅうねん,chuunen,middle-aged,N2,n; adj-no,1425240,,彼女は中年の都会派プロフェッショナルでした。,She was a middle-aged urban professional.
 f7f23b46b2,超過,ちょうか,chouka,excess; being more than,N2,n; vs; vi,1429410,,その車は制限速度を超過している。,The car is exceeding the speed limit.
-1202a0faaf,彫刻,ちょうこく,choukoku,carving; engraving; sculpture,N2,n; vs; vt; vi,1427980,,私は現代彫刻はよく理解できない。,I really can't understand modern sculpture.
+1202a0faaf,彫刻,ちょうこく,choukoku,carving; engraving; sculpture,N2,n; vs; vt; vi,1427980,,その彫刻は非常に貴重である。,The sculptures are of great value.
 0d084f47de,長所,ちょうしょ,chousho,strong point; merit; advantage,N2,n,1430030,,あなたの計画は実際的だという長所がある。,Your plan has the virtue of being practical.
 1c7cf9c7c5,長女,ちょうじょ,choujo,eldest daughter,N2,n,1430040,,彼が一番愛しているのは彼女の長女です。,It is her eldest daughter that he loves most.
-45ba6efa0f,調整,ちょうせい,chousei,regulation; adjustment; tuning,N2,n; vs; vt,1429200,,自転車のブレーキを調整してもらった。,I had the brakes of my bicycle adjusted.
+45ba6efa0f,調整,ちょうせい,chousei,regulation; adjustment; tuning,N2,n; vs; vt,1429200,,シートを自分に合うように調整してください。,Please adjust the seat to fit you.
 88053a8557,調節,ちょうせつ,chousetsu,regulation; adjustment; control,N2,n; vs; vt,1429240,,この机は子供たちに合わせて高さが調節できる。,You can adjust this desk to the height of any child.
 d779d477e9,長短,ちょうたん,choutan,length; long and short; +-,N2,n,1430070,,,
 f219e922cc,頂点,ちょうてん,chouten,top; summit,N2,n,1430240,,五角柱の頂点の数と面の数は，それぞれいくつですか。,How many vertices and faces does a pentagonal prism have?
@@ -1083,7 +1083,7 @@ f6833a87fe,突く,つく,tsuku,to thrust; to strike; to poke,N2,v5k; vt,1456890,
 d6a3f85dab,次ぐ,つぐ,tsugu,to rank next to; to come after,N2,v5g; vi,1316400,,きれい好きは敬神に次ぐ美徳。,Cleanliness is next to godliness.
 2d88041a40,浸ける,つける,tsukeru,to dip in; to soak,N2,v1; vt,1433680,,彼はスプーンをスープの中につけた。,He dipped his spoon into the soup.
 1122e34144,着ける,つける,tsukeru,to attach; to join; to add; to append,N2,v1; vt,1495770,,君この車に高い値を付けすぎだよ。,You are asking too much for this car.
-d18d4f69a0,伝わる,つたわる,tsutawaru,to be handed down; to be introduced; to be transmitted,N2,v5r; vi,1441900,,光は音よりはるかに早く伝わる。,Light travels much faster than sound.
+d18d4f69a0,伝わる,つたわる,tsutawaru,to be handed down; to be introduced; to be transmitted,N2,v5r; vi,1441900,,お茶は中国から伝わった。,Tea was introduced from China.
 5622faf78b,突っ込む,つっこむ,tsukkomu,to plunge into; to go into deeply,N2,v5m; vi,1456940,,他人のことに首を突っ込むな。,Don't pry into the affairs of others.
 ad4ecf843d,努める,つとめる,tsutomeru,to serve; to fill a post; to serve under; to work (for),N2,v1; vi,1240820,,お手伝いさんたちは主人の命令を実行しようと努めた。,The servants tried to carry out their master's order.
 049cebeff8,務める,つとめる,tsutomeru,to serve; to fill a post; to serve under; to work (for),N2,v1; vt,2872052,,彼は市長を務めた。,He served as mayor.
@@ -1094,7 +1094,7 @@ f8dd76ee4c,繋がり,つながり,tsunagari,connection; link; relationship,N2,n,
 e4d4b6fd93,粒,つぶ,tsubu,grain,N2,n,1552890,,私は６時間ごとに２粒飲まなければなりません。,I have to take two pills every six hours.
 c4597831cc,潰す,つぶす,tsubusu,to smash; to waste,N2,v5s; vt,1433820,,どうやって時間をつぶそう？,How can we kill time?
 c5ab38bc57,潰れる,つぶれる,tsubureru,to be smashed; to go bankrupt,N2,v1; vi,1433830,,雪の重さで家がつぶれた。,The house collapsed under the weight of snow.
-c7c5529d83,つまずく,つまずく,tsumazuku,to stumble; to trip,N2,v5k; vi,1573400,躓く,家に入るとき、私はマットにつまずいた。,"Entering the house, I tripped over the mat."
+c7c5529d83,つまずく,つまずく,tsumazuku,to stumble; to trip,N2,v5k; vi,1573400,躓く,私は石につまずいて、足首をひねってしまった。,"I tripped on a stone, twisting my ankle."
 afb774a77e,詰まる,つまる,tsumaru,to be blocked; to be packed,N2,v5r; vi,1226480,,引き出しはがらくたでぎっしり詰まっている。,The drawer is stuffed full of odds and ends.
 9cdbf2f93d,積む,つむ,tsumu,to pile up; to stack,N2,v5m; vt,1382970,,彼は幅広い経験を積んでいる人だ。,He is a man of wide experience.
 8dea07a859,爪,つめ,tsume,fingernail or toenail; claw; talon; hoof,N2,n,1433880,,私は夜には決して爪を切らない。,I never cut my nails at night.
@@ -1106,13 +1106,13 @@ afb774a77e,詰まる,つまる,tsumaru,to be blocked; to be packed,N2,v5r; vi,12
 a3aeb9c735,出合い,であい,deai,an encounter,N2,n,1338400,,私たちの出会いはまったくの偶然でした。,Our meeting was quite accidental.
 070b42aa61,手洗い,てあらい,tearai,restroom; lavatory; hand-washing,N2,n,1328020,,婦人用手洗いはどこですか。,Where is the ladies' room?
 27bf4e665a,定員,ていいん,teiin,"fixed number of regular personnel; capacity (of boat, etc.)",N2,n,1435400,,このエレベーターの定員は１０人だ。,This elevator's capacity is ten people.
-07cec1cf59,低下,ていか,teika,fall; decline; lowering; deterioration,N2,n; vs; vi,1434250,,その会社は売上が１５パーセント低下した。,The company suffered a 15% drop in sales.
+07cec1cf59,低下,ていか,teika,fall; decline; lowering; deterioration,N2,n; vs; vi,1434250,,この国では出生率が急速に低下している。,The birthrate is rapidly declining in this country.
 89e28626e0,定価,ていか,teika,established price,N2,n,1435410,,定価から５％値引きいたします。,We'll allow a 5 percent discount off list prices.
 4877098dca,定期券,ていきけん,teikiken,commuter pass; season ticket,N2,n,1435510,,スミス氏は定期券を持っていくのを忘れた。,Mr Smith forgot to take his commuter ticket.
 976f457eb1,定休日,ていきゅうび,teikyuubi,regular holiday,N2,n,1435540,,本日定休日。,Today is our regular closing day.
 999262d7d8,停止,ていし,teishi,suspension; interruption; stoppage; ban,N2,n; vs; vt; vi,1434920,,利用規約に違反すると、アカウントは停止されます。,"If you violate the terms of service, your account will be suspended."
-9bb431e820,停車,ていしゃ,teisha,stopping (e.g. train),N2,n; vs; vi,1434960,,列車はほんのすこし停車した。,The train made a brief stop.
-2f31e3b193,停電,ていでん,teiden,failure of electricity,N2,n; vs; vi,1435020,,台風の余波で２日間停電した。,There was no electricity for two days in the aftermath of the typhoon.
+9bb431e820,停車,ていしゃ,teisha,stopping (e.g. train),N2,n; vs; vi,1434960,,この列車は各駅に停車する。,This train stops at every station.
+2f31e3b193,停電,ていでん,teiden,failure of electricity,N2,n; vs; vi,1435020,,嵐で停電した。,The storm knocked out power.
 fad44a92bf,出入り,でいり,deiri,in and out; coming and going; free association; income and expenditure; debits and credit,N2,n; vs; vi,1339910,,そのドアから台所へ出入りできる。,The door gives access to the kitchen.
 573b247c42,出入口,でいりぐち,deiriguchi,exit and entrance,N2,n,1598540,出入り口,乗務員がただいま出入り口を開けております。,The crew is now opening the hatch.
 2ce04e7c6c,手入れ,ていれ,teire,repairs; maintenance,N2,n; vs; vt,1328250,,その庭は手入れが行き届いている。,The garden is tended with great care.
@@ -1155,7 +1155,7 @@ f0857f2b13,点数,てんすう,tensuu,marks; points; score; runs,N2,n,1441660,,�
 440d9c19a8,統一,とういつ,touitsu,unity; consolidation; uniformity,N2,n; vs; vt,1449670,,スコットランドとイングランドの統一は１７０６年に行われた。,The union of Scotland and England took place in 1706.
 b97482a20a,同格,どうかく,doukaku,the same rank; equality; apposition,N2,n; adj-no; adj-na,1452000,,,
 65b778089c,峠,とうげ,touge,ridge; (mountain) pass; difficult part,N2,n; n-suf,1454420,,患者さんは峠を越しました。,The patient got over the critical stage.
-b4e3b45b3f,統計,とうけい,toukei,statistics,N2,n; vs; vt,1449710,,統計はすべてを物語るとは限らない。,Statistics don't always tell the whole story.
+b4e3b45b3f,統計,とうけい,toukei,statistics,N2,n; vs; vt,1449710,,統計によれば世界の人口は増加している。,Statistics show that the population of the world is increasing.
 de68433b8d,動作,どうさ,dousa,action; movements; motions; bearing; behaviour; manners,N2,n,1451350,,それはWindowsでしか動作しない。,It only works on Windows.
 83987ab2dc,東西,とうざい,touzai,East and West; whole country,N2,n; adj-no,1447910,,この国では東西の文化が交じり合っている。,Cultures of the East and the West are mixed in this country.
 9ba1ff86d6,当日,とうじつ,toujitsu,appointed day; very day,N2,n; adv,1449210,,彼は当日借り着をした。,He rented the garment for the day.
@@ -1176,11 +1176,11 @@ ee816a1a14,通り掛かる,とおりかかる,toorikakaru,to happen to pass by,N
 fb97ae808d,どきどき,どきどき,dokidoki,throb; beat (fast),N2,vs,1009050,,名前を呼ばれて胸がどきどきした。,My heart beat when I heard my name called.
 2c15eec866,溶く,とく,toku,to dissolve (paint),N2,v5k; vt,1546050,,,
 79095736b4,退く,どく,doku,to step aside; to move (out of the way); to make way,N2,v5k; vi,1595080,,彼女が通れるように彼は横へ退いてあげた。,He stepped aside for her to pass.
-f7022d26f1,特殊,とくしゅ,tokushu,special; unique,N2,adj-na; adj-no; n,1454970,,特殊な才能を与えられた動物もいる。,Some animals are endowed with special gifts.
+f7022d26f1,特殊,とくしゅ,tokushu,special; unique,N2,adj-na; adj-no; n,1454970,,そのためには特殊な工具が必要になります。,You'll need a special tool to do it.
 277ec2a708,特色,とくしょく,tokushoku,characteristic; feature,N2,n,1455080,,日本には多くのはっきりとした特色がある。,Japan has many distinctive traits.
 3da2e90e4a,特長,とくちょう,tokuchou,forte; merit,N2,n,1455200,,燃料の節約がこの自動車の大きな特長だ。,Fuel economy is a big advantage of this car.
-01b768c854,特定,とくてい,tokutei,specific; special; particular,N2,adj-no,1455210,,警察はいまだ犯人を特定できないでいる。,The police still can't point out who committed the crime.
-4560bc1133,特売,とくばい,tokubai,special sale,N2,n; vs; vt,1455250,,きのうは和牛が特売だった。,Japanese beef was on sale yesterday.
+01b768c854,特定,とくてい,tokutei,specific; special; particular,N2,adj-no,1455210,,別に特定の人をさして言っているのではない。,I am not alluding to any person in particular.
+4560bc1133,特売,とくばい,tokubai,special sale,N2,n; vs; vt,1455250,,今日はりんごが特売だった。,Apples were on sale today.
 0b69dd0bd3,溶け込む,とけこむ,tokekomu,to melt into,N2,v5m; vi,1546090,,海は水平線で空に溶け込んでいた。,The ocean melted into the sky on the horizon.
 4be5e77856,溶ける,とける,tokeru,to melt; to thaw; to fuse; to dissolve,N2,v1; vi,1546070,,氷が溶けると液体になる。,"When ice melts, it becomes liquid."
 986998f6c6,退ける,どける,dokeru,to remove; to take away; to dislodge; to put something out of the way,N2,v1; vt,2850084,,その自転車をどけて下さい。,Get the bicycle out of the way.
@@ -1191,9 +1191,9 @@ c14d253e1f,所々,ところどころ,tokorodokoro,here and there; some parts (of
 9b8ecc5c1f,とっくに,とっくに,tokkuni,long ago; already; a long time ago,N2,adv,1320570,疾っくに,もうとっくに寝る時間だ。,It is high time we went to bed.
 c1935c3827,どっと,どっと,dotto,suddenly,N2,adv,1009210,,群集は公会堂からどっと出てきた。,The crowd poured out of the auditorium.
 49bd373b1e,整う,ととのう,totonou,to be prepared; to be in order; to be put in order; to be arranged,N2,v5u; vi,1598800,,部屋はきちんと整っている。,The room is in immaculate order.
-257afc27f7,留まる,とどまる,todomaru,to be fixed; to abide; to stay (in the one place),N2,v5r; vi,2657130,,ここにとどまっていても何の得もない。,There is no advantage in staying here.
+257afc27f7,留まる,とどまる,todomaru,to be fixed; to abide; to stay (in the one place),N2,v5r; vi,2657130,,行くも留まるもあなたの自由です。,You may go or stay at will.
 0bc51639bd,どなる,どなる,donaru,to shout; to yell,N2,v5r; vi,1445740,怒鳴る,彼は腹を立てて私に怒鳴った。,He lost his temper and shouted at me.
-a06ce5662f,飛び込む,とびこむ,tobikomu,to jump in; to leap in; to plunge into; to dive,N2,v5m; vi,1598890,,メアリーは台所へ飛び込んできた。,Mary burst into the kitchen.
+a06ce5662f,飛び込む,とびこむ,tobikomu,to jump in; to leap in; to plunge into; to dive,N2,v5m; vi,1598890,,彼女はプールに飛び込んだ。,She dived into the swimming pool.
 fd0dc5e667,跳ぶ,とぶ,tobu,to jump; to fly; to leap,N2,v5b; vi,1429700,,君はどのくらい高く跳べますか。,How high can you jump?
 48638e9518,泊める,とめる,tomeru,to give shelter to; to lodge,N2,v1; vt,1474860,,一晩泊めてあげよう。,I'll put you up for the night.
 21706ca86c,ともかく,ともかく,tomokaku,anyhow; anyway; somehow or other; generally speaking; in any case,N2,adv,1444010,兎も角,顔はともかく、気立てはとてもいい子だよ。,"Looks aside, she is very good-natured."
@@ -1202,7 +1202,7 @@ c54bd0a598,取り入れる,とりいれる,toriireru,to harvest; to take in; to 
 64e102cee4,取り消す,とりけす,torikesu,to cancel,N2,v5s; vt,1326790,,私はホテルの予約を取り消した。,I canceled my hotel reservation.
 ba14fcca73,取り出す,とりだす,toridasu,to take out; to produce; to pick out,N2,v5s; vt,1326770,,ジョンはポケットから鍵を取り出した。,John took a key out of his pocket.
 616b7719e0,採る,とる,toru,"to adopt (measure, proposal); to pick (fruit)",N2,v5r; vt,1599160,,トムが花を採ったんだ。,Tom picked flowers.
-c552523349,捕る,とる,toru,to take; to catch (fish); to capture,N2,v5r; vt,1514140,,レフトが好走して大飛球を捕った。,The left fielder ran hard and caught the long fly.
+c552523349,捕る,とる,toru,to take; to catch (fish); to capture,N2,v5r; vt,1514140,,きのう魚を３匹捕った。,I caught three fish yesterday.
 1be45c0ac4,トレーニング,トレーニング,toreeningu,training,N2,n; vs; vi,1087100,,トムは家の近くのジムでトレーニングしている。,Tom works out in a gym near his house.
 7a30ecc911,丼,どんぶり,donburi,porcelain bowl; bowl of rice with food on top,N2,n,1562970,,彼はご飯を丼で食べたよ。,He ate rice in a big bowl.
 2bbdfd22f6,内科,ないか,naika,internist clinic; internal medicine,N2,n,1457830,,内科はどこですか。,Where is the Internal Medicine Department?
@@ -1210,7 +1210,7 @@ c552523349,捕る,とる,toru,to take; to catch (fish); to capture,N2,v5r; vt,15
 5543a2efce,ナイロン,ナイロン,nairon,nylon,N2,n,1089930,,ナイロンストッキングはすぐ伝線する。,Nylon stockings often run.
 db99f3b069,治す,なおす,naosu,to cure; to heal; to fix; to correct; to repair,N2,v5s; vt,2856318,,あの医者は彼のがんを治してくれるかもしれない。,That doctor may cure him of his cancer.
 7137e5312a,永い,ながい,nagai,long; lengthy,N2,adj-i,1429750,,だんだん日が長くなっています。,The days are getting longer and longer.
-b6e031db42,仲直り,なかなおり,nakanaori,reconciliation; make peace with,N2,n; vs; vi,1426000,,彼らは仲直りしてまた友達になった。,They made up and became friends again.
+b6e031db42,仲直り,なかなおり,nakanaori,reconciliation; make peace with,N2,n; vs; vi,1426000,,彼女と仲直りした。,I made up with her.
 1b9ef14bec,長引く,ながびく,nagabiku,to be prolonged; to drag on,N2,v5k; vi,1610950,,その経済学者は長引く不況を予期していた。,The economist anticipated a prolonged depression.
 9f7b77e398,中身,なかみ,nakami,contents; interior; substance; filling; (sword) blade,N2,n,1599430,,札入れの中身が紛失していた。,The contents of the wallet were missing.
 4100983d28,中味,なかみ,nakami,contents; interior; substance; filling; (sword) blade,N2,n,1599430,,札入れの中身が紛失していた。,The contents of the wallet were missing.
@@ -1241,7 +1241,7 @@ e2c4b62726,ナンバー,ナンバー,nanbaa,number,N2,n,1090860,,車のナンバ
 f908261be4,煮える,にえる,nieru,to boil; to cook; to be cooked,N2,v1; vi,1322490,,スープがなべでぐつぐつ煮えている。,The soup is bubbling in the pot.
 068ed10c19,匂う,におう,niou,to be fragrant; to smell; to stink,N2,v5u; vi,1599780,,この辺臭うんだけど。,Something stinks here.
 ec48e85bee,逃がす,にがす,nigasu,to let loose; to set free; to let escape,N2,v5s; vt,1450320,,今度こそは彼女を逃がさないぞ。,I will not let her escape this time.
-54d18abf59,憎い,にくい,nikui,hateful; abominable; poor-looking; detestable,N2,adj-i,1403390,,フランス語が憎い。,I hate French.
+54d18abf59,憎い,にくい,nikui,hateful; abominable; poor-looking; detestable,N2,adj-i,1403390,,俺らのことが憎いのか？,Do you hate us?
 38077c2d5d,憎む,にくむ,nikumu,to hate; to detest,N2,v5m; vt,1403440,,私たちは暴力を憎む。,We abhor violence.
 9c17a2ba5e,憎らしい,にくらしい,nikurashii,odious; hateful,N2,adj-i,1403450,,あの男性は憎らしい人だよ！,That man is a hateful person!
 c5a7d38b81,にこにこ,にこにこ,nikoniko,with a friendly grin; smilingly,N2,adv; adv-to; vs,1091130,,彼女はいつでもにこにこしている。,She is always smiling.
@@ -1321,7 +1321,7 @@ ba4e559c36,発想,はっそう,hassou,expression (music); conceptualization,N2,n
 fbe0220728,発電,はつでん,hatsuden,generation (e.g. power),N2,n; vs; vt; vi,1477750,,原子力が発電に使われている。,Nuclear power is used to generate electricity.
 05fdc01da3,発売,はつばい,hatsubai,sale,N2,n; vs; vt,1477810,,その新型車は五月に発売される。,The new car model will be brought to market in May.
 fa217abd55,派手,はで,hade,showy; loud; gay; flashy; gaudy,N2,adj-na; n,1471140,,このネクタイは派手すぎますよ。,I'm afraid this tie is too loud.
-0282dbf033,話合い,はなしあい,hanashiai,discussion; conference,N2,n; vs,1600910,話し合い,話し合いはちょっと中断した。,There was a brief break in the discussion.
+0282dbf033,話合い,はなしあい,hanashiai,discussion; conference,N2,n; vs,1600910,話し合い,私たちはお互いに腹を割った話し合いをした。,We had a heart-to-heart talk with each other.
 7fc8478e08,話し掛ける,はなしかける,hanashikakeru,to accost a person; to talk (to someone),N2,v1; vt,1562300,,男が近づいて私に話しかけた。,A man came up and spoke to me.
 7428ba69b1,話中,はなしちゅう,hanashichuu,while talking; the line is busy,N2,adj-no,1600920,,メアリーに電話したけど話し中だった。,"I phoned Mary, but the line was busy."
 0ecf5bddb0,甚だしい,はなはだしい,hanahadashii,extreme; excessive; terrible,N2,adj-i,1370010,,あんなことを彼女に言うなんて非常識も甚だしい。,It's quite absurd of you to tell her that sort of thing.
@@ -1329,14 +1329,14 @@ fa217abd55,派手,はで,hade,showy; loud; gay; flashy; gaudy,N2,adj-na; n,14711
 fb23ffb300,花嫁,はなよめ,hanayome,bride,N2,n,1194570,,花嫁はたいへん美しく見えた。,The bride looked very beautiful.
 28db3e8d3c,放れる,はなれる,hanareru,to leave; to get free; to cut oneself off,N2,v1; vi,1516540,,,
 90910eca9c,ばね,ばね,bane,"spring (e.g. coil, leaf)",N2,n,1099490,発条,そのばね１個で車の全重量を支えている。,That one spring carries the whole weight of the car.
-87313b2fe5,跳ねる,はねる,haneru,to jump; to leap,N2,v1; vi,1429620,,そのイナゴは大きく跳ねた。,The locust made a big jump.
+87313b2fe5,跳ねる,はねる,haneru,to jump; to leap,N2,v1; vi,1429620,,犬が跳ねるのをごらん。,Look at the dog jump.
 22def1bae6,破片,はへん,hahen,fragment; splinter; broken piece,N2,n,1471420,,彼はその破片をくっつけ合わした。,He stuck the broken pieces together.
 4e8fe5911e,歯磨き,はみがき,hamigaki,dentifrice; toothpaste,N2,n,1601040,,歯磨きをしなさい。,Brush your teeth.
 303f49de4d,はめる,はめる,hameru,(colloquial) to get in; to insert; to put on; to make love,N2,v1; vt,1566420,嵌める; 填める,オレ、うまくハメられた。,I was nicely framed.
 e8c3be43a1,早口,はやくち,hayakuchi,fast-talking,N2,n; adj-no,1400240,,アナウンサーは早口が出来る。,The announcer can talk rapidly.
 cf7ed4ab11,流行る,はやる,hayaru,to flourish; to thrive; to be popular; to come into fashion,N2,v5r; vi,1552310,,今インフルエンザが流行ってます。,There's a lot of flu going around now.
 c5ad6eaac8,払い込む,はらいこむ,haraikomu,to deposit; to pay in,N2,v5m; vt,1501580,,彼はそのお金を口座に払い込んだ。,He paid the money into his account.
-eecaaf06e0,払い戻す,はらいもどす,haraimodosu,to repay; to pay back,N2,v5s; vt,1501610,,サラは払い戻してもらう事を要求した。,Sarah demanded that she be given a refund.
+eecaaf06e0,払い戻す,はらいもどす,haraimodosu,to repay; to pay back,N2,v5s; vt,1501610,,払い戻してください。,I'd like to get a refund.
 18a13a1812,バランス,バランス,baransu,balance,N2,n; vs; vi,1099690,,彼はバランスを失って自転車から落ちた。,He lost his balance and fell off his bicycle.
 eda0d74d06,針金,はりがね,harigane,wire,N2,n,1366250,,私達は二本の柱の間に針金を張った。,We extended a wire between two posts.
 651803575d,張り切る,はりきる,harikiru,to be in high spirits; to be full of vigor,N2,v5r; vi,1427870,,今日は遠足なので、うちの子は張り切って出かけた。,Our child enthusiastically set out today since we're going on a trip.
@@ -1353,11 +1353,11 @@ e9427e3ec2,判事,はんじ,hanji,judge; judiciary,N2,n,1478560,,君はあの判
 539a42f789,ハンドル,ハンドル,handoru,handle; steering wheel,N2,n,1096830,,お前の自転車って、ハンドルが低すぎ。,Your bike's handlebars are too low.
 2c1f1f1788,日当たり,ひあたり,hiatari,exposure to the sun; sunny place,N2,n,1601420,,彼らは日当たりのよい家に住んでいる。,They live in a sunny house.
 f084812be8,日帰り,ひがえり,higaeri,day trip,N2,n; vs; vi,1463920,,彼は日帰り旅行に行った。,He went on a one-day trip.
-dc7f5a8762,比較的,ひかくてき,hikakuteki,comparatively; relatively,N2,adv,1483600,,コンピューターは比較的最近の発明品だ。,The computer is a relatively recent invention.
+dc7f5a8762,比較的,ひかくてき,hikakuteki,comparatively; relatively,N2,adv,1483600,,彼女は比較的早口だ。,She speaks relatively fast.
 2ee08a024a,日陰,ひかげ,hikage,shadow,N2,n,1463840,,日陰で一休みしよう。,Let's take a rest in the shade.
 0e494228e5,ぴかぴか,ぴかぴか,pikapika,glitter; sparkle,N2,adv-to; adv; adj-no; adj-na; vs,1010830,,トムは車をピカピカの新車で買った。,Tom bought a brand-new car.
 7c1b863243,引き受ける,ひきうける,hikiukeru,to undertake; to take up; to take over,N2,v1; vt,1601520,,彼は父親の死後、家業を引き受けた。,He took charge of the family business after his father died.
-3882078df6,引き返す,ひきかえす,hikikaesu,to repeat; to send back; to bring back,N2,v5s; vi,1169140,,今は引き返すには遅すぎる。,It's too late to turn back now.
+3882078df6,引き返す,ひきかえす,hikikaesu,to repeat; to send back; to bring back,N2,v5s; vi,1169140,,彼は中途で引き返した。,He turned back halfway.
 cd7ac4a670,引算,ひきざん,hikizan,subtraction,N2,n; vs; vt,1601610,,足し算は好きだけど引き算は嫌いだ。,I like addition but not subtraction.
 d19f56d467,引き止める,ひきとめる,hikitomeru,to detain; to check; to restrain,N2,v1; vt,1601750,,警察は怒った群衆を引き止めた。,The police held the angry crowd back.
 37a4d0c9b3,卑怯,ひきょう,hikyou,cowardice; meanness; unfairness,N2,adj-na; n,1482710,,そんなふうに言うなんて卑怯だ。,It's mean of you to talk that way.
@@ -1380,9 +1380,9 @@ e6030f8180,一通り,ひととおり,hitotoori,ordinary; usual; in general; brie
 52d1950fe6,人通り,ひとどおり,hitodoori,pedestrian traffic,N2,n,1368820,,その道路は人通りはなかった。,The road was clear of traffic.
 0e1f5e1a46,ひとまず,ひとまず,hitomazu,for the present; once; in outline,N2,adv,1601990,一まず,彼は打ち切って、ひとまず休息しようという動議を出した。,He made a motion that we stop and rest awhile.
 7283639663,瞳,ひとみ,hitomi,pupil (of eye),N2,n,1453900,,あなたの瞳に、吸い込まれそう！,I feel like I'm being drawn into your eyes.
-d75d3e2220,一休み,ひとやすみ,hitoyasumi,a rest,N2,n; vs; vi,1161830,,座ってひと休みしよう。,Let's sit down and catch our breath.
+d75d3e2220,一休み,ひとやすみ,hitoyasumi,a rest,N2,n; vs; vi,1161830,,ちょっととまって一休みしよう。,Let's stop and take a rest.
 7dc4f9002b,独り言,ひとりごと,hitorigoto,a soliloquy; a monologue; speaking to oneself,N2,n,1455670,,私は彼がぶつぶつ独り言をいうのを聞いた。,I heard him mumble to himself.
-9c34d52658,ひとりでに,ひとりでに,hitorideni,by itself; automatically; naturally,N2,adv,1455660,独りでに,ろうそくはひとりでに消えた。,The candle went out of itself.
+9c34d52658,ひとりでに,ひとりでに,hitorideni,by itself; automatically; naturally,N2,adv,1455660,独りでに,戸はひとりでに開いた。,The door opened by itself.
 6398ff89a6,ビニール,ビニール,biniiru,vinyl,N2,n; adj-no,1105580,,ビニールは熱に弱いのが難点だ。,The weakness of vinyl is that it is easily affected by heat.
 b23a427cf5,皮肉,ひにく,hiniku,cynicism; sarcasm,N2,n; adj-na; adj-no,1483900,,彼は少しばかり皮肉っぽく話した。,He spoke with a suggestion of sarcasm in his voice.
 50b6055d9b,日日,ひにち,hinichi,every day; daily; day after day,N2,n,1611370,,日にちはどのくらいかかりますか。,How long will it take?
@@ -1402,12 +1402,12 @@ cc9839ab1b,標準,ひょうじゅん,hyoujun,standard; level,N2,n,1488710,,私�
 36aeb65143,評論,ひょうろん,hyouron,criticism; critique,N2,n; vs; vt,1490080,,芸術家は時には評論を軽蔑することがある。,Some artists are contemptuous of criticism.
 5fc011d141,平仮名,ひらがな,hiragana,hiragana; 47 syllables; the cursive syllabary,N2,n,1507090,,平仮名は書けるんだけど、片仮名はまだ書けないんだ。,"I can write hiragana, but I can't yet write katakana."
 da902c0820,ビルディング,ビルディング,birudingu,building,N2,n,1106040,,,
-4dcfec8f3b,昼寝,ひるね,hirune,nap (at home); siesta,N2,n; vs; vi,1426370,,私はよく日曜日に昼寝をしたものだった。,I would often take naps on Sundays.
+4dcfec8f3b,昼寝,ひるね,hirune,nap (at home); siesta,N2,n; vs; vi,1426370,,私の母は、毎日午後昼寝をします。,My mother takes a nap every afternoon.
 4d386fdf0d,広げる,ひろげる,hirogeru,to spread; to extend; to expand; to enlarge,N2,v1; vt,1602370,,彼女は禁煙区域を広げたいと思っている。,She wants to extend the no-smoking area.
 1845cb2477,広さ,ひろさ,hirosa,extent,N2,n,1278440,,この家の広さはどのくらいありますか。,What is the area of this house?
 db08c76b78,広場,ひろば,hiroba,plaza,N2,n,1278590,,広場で野球をするのはどうでしょうか。,How about we play baseball in the open space?
 32731cb8f2,広々,ひろびろ,hirobiro,extensive; spacious,N2,adv-to; adv; vs; adj-na,1602380,,彼らの家の食堂はとても広々としている。,Their dining room is very spacious.
-439a30e9ec,広める,ひろめる,hiromeru,to broaden; to propagate,N2,v1; vt,1278460,,彼らはそのうわさを広めた。,They spread the rumor abroad.
+439a30e9ec,広める,ひろめる,hiromeru,to broaden; to propagate,N2,v1; vt,1278460,,彼らはキリストの福音を全世界に広めた。,They spread the Gospel all over the world.
 4baa1bbded,ピンク,ピンク,pinku,pink,N2,n; adj-no,1107140,,あのピンクの服を着た女性はだれですか。,Who is the woman dressed in pink?
 3e928e1c44,便箋,びんせん,binsen,writing paper; stationery,N2,n,1512640,,その便せんには校章が打ち出しにされている。,The note is embossed with the school emblem.
 181f869fac,瓶詰,びんづめ,binzume,bottling; bottled,N2,n; vs; vt,1491130,,,
@@ -1441,7 +1441,7 @@ c377958d2d,附属,ふぞく,fuzoku,attached; belonging; affiliated,N2,n; vs; vi;
 ad4b92d6f8,蓋,ふた,futa,cover; lid; cap,N2,n,1204540,,このふたはあのジャーのふただ。,This lid belongs with that jar.
 52ce5488e0,不通,ふつう,futsuu,suspension; interruption; stoppage; tie-up; cessation,N2,n,1493860,,電話は不通なの。,The phones aren't working.
 f6627edb12,ぶつかる,ぶつかる,butsukaru,to strike; to collide with,N2,v5r; vi,1011180,,ちょうど日曜日にぶつかりますね。,It falls on Sunday.
-cd9f3a22c3,ぶつける,ぶつける,butsukeru,to knock; to run into; to nail on; to strike hard; to hit and attack,N2,v1; vt,2742080,打付ける,私に泥をぶつけて、泥だらけになった。,He threw mud at me and made me dirty.
+cd9f3a22c3,ぶつける,ぶつける,butsukeru,to knock; to run into; to nail on; to strike hard; to hit and attack,N2,v1; vt,2742080,打付ける,彼は車を電柱にぶつけた。,He ran the car into a lamppost.
 1435dc6685,物騒,ぶっそう,bussou,dangerous; disturbed; insecure,N2,adj-na; n,1502640,,地震の後、この辺りは物騒だ。,After the earthquake the neighbourhood felt insecure.
 826de86dee,ぶつぶつ,ぶつぶつ,butsubutsu,grumbling; complaining in a small voice,N2,n; adv; adv-to,1011200,,顔にぶつぶつができてる。最近、寝不足だからなぁ。,I'm getting little pimples on my face. I wonder if I've been getting enough sleep lately.
 0bae48705e,船便,ふなびん,funabin,surface mail (ship),N2,n,1392100,,この小包を船便で送ってください。,Please send this parcel by surface mail.
@@ -1462,17 +1462,17 @@ e380a00f33,振り仮名,ふりがな,furigana,pronunciation key,N2,n,1361150,,�
 a992ca5e44,プリント,プリント,purinto,print; handout,N2,n; vs; vt,1116300,,先生は生徒たちにプリントを配布した。,The teacher distributed the handouts to the students.
 5d0fdd4eb9,振舞う,ふるまう,furumau,to behave; to conduct oneself; to entertain (vt),N2,v5u; vi,1603090,,彼は、人前でどう振舞うかを知っている。,He knows how to behave in public.
 6de846a293,ブローチ,ブローチ,buroochi,brooch,N2,n,1114910,,,
-32a8b1d784,プログラム,プログラム,puroguramu,program,N2,n,1117080,,私は解読プログラムを持っていません。,I don't have a decryption program.
+32a8b1d784,プログラム,プログラム,puroguramu,program,N2,n,1117080,,このプログラムはＤＯＳモードでは作動しません。,This program cannot be run in DOS mode.
 2c104d9ef9,風呂敷,ふろしき,furoshiki,wrapping cloth; cloth wrapper,N2,n,1500150,,彼は風呂敷を十分に活用した。,He took full advantage of the wrapper.
 b14b139308,ふわふわ,ふわふわ,fuwafuwa,light; soft,N2,adj-no; adj-na; adv-to; adv; vs,1113060,,寝不足で足元がふわふわしています。,My gait is unsteady from lack of sleep.
-560025d6c1,噴火,ふんか,funka,eruption,N2,n; vs; vi,1504560,,その火山は今年２度噴火した。,The volcano has erupted twice this year.
-0a69c6fc44,分解,ぶんかい,bunkai,analysis; disassembly,N2,n; vs; vt; vi,1503210,,その男の子はラジオを分解した。,The boy took the radio apart.
+560025d6c1,噴火,ふんか,funka,eruption,N2,n; vs; vi,1504560,,その火山は突然噴火し、多くの人が亡くなった。,"The volcano erupted suddenly, killing many people."
+0a69c6fc44,分解,ぶんかい,bunkai,analysis; disassembly,N2,n; vs; vt; vi,1503210,,時計を分解するのは組み立てるより簡単だ。,Taking a watch apart is easier than putting it together.
 3728cbe0b1,文芸,ぶんげい,bungei,literature; art and literature; belles-lettres,N2,n,1505290,,,
 606f11e5c2,文献,ぶんけん,bunken,literature; books (reference),N2,n,1505330,,その事実は古い文献のいくつかに見出される。,The facts are buried in a few old books.
 441e70ebe8,噴水,ふんすい,funsui,water fountain,N2,n,1504610,,駅の前に噴水があります。,There is a fountain in front of the station.
 83b24ee6c2,分数,ぶんすう,bunsuu,fraction (in math),N2,n; adj-no,1503860,,次の分数を小数に直しなさい。,Convert the following fractions to decimals.
 4a77dc412c,文体,ぶんたい,buntai,literary style,N2,n,1505510,,あの作家の文体は優れている。,The writer has an excellent style.
-65b1441da3,分布,ぶんぷ,bunpu,distribution,N2,n; vs; vi,1504160,,その植物はヨーロッパの北から南まで分布している。,The plant ranges from the north of Europe to the south.
+65b1441da3,分布,ぶんぷ,bunpu,distribution,N2,n; vs; vi,1504160,,この種の昆虫は日本に広く分布している。,These insects are widely distributed throughout Japan.
 06171296c0,文房具,ぶんぼうぐ,bunbougu,stationery,N2,n,1505620,,私はこのペンを近所の文房具店で買った。,I bought this pen at the stationer's around the corner.
 ab44e5ba85,文脈,ぶんみゃく,bunmyaku,context,N2,n,1505630,,言葉の意味は文脈によって変わりうる。,The meaning of words can change according to their context.
 4c46afe738,分量,ぶんりょう,bunryou,amount; quantity,N2,n,1504430,,その作り方の分量は六人分です。,The recipe serves six people.
@@ -1503,7 +1503,7 @@ c5ce96af8e,坊さん,ぼうさん,bousan,Buddhist priest; monk,N2,n,1519050,,あ
 144c1b4945,方針,ほうしん,houshin,objective; plan; policy,N2,n,1517040,,彼らは新方針を採用した。,They adopted a new policy.
 df23c49a07,包装,ほうそう,housou,packing; wrapping,N2,n; vs; vt,1515510,,発送用に包装してください。,Could you wrap it for mailing?
 242ec4e108,法則,ほうそく,housoku,law; rule,N2,n,1517380,,あらゆるものは自然の法則を受けている。,Everything is subject to the laws of nature.
-f77bd3fe09,包帯,ほうたい,houtai,bandage; dressing,N2,n; vs; vt,1603360,,私は片足に包帯を巻いた犬を見た。,I saw a dog with one paw bandaged.
+f77bd3fe09,包帯,ほうたい,houtai,bandage; dressing,N2,n; vs; vt,1603360,,彼女は傷口に包帯をした。,She applied a bandage to the wound.
 5c7174993d,膨大,ぼうだい,boudai,huge; bulky; enormous; extensive; swelling; expansion,N2,adj-na,1603660,,辞書を編さんするには膨大な時間を要する。,Compiling a dictionary demands an enormous amount of time.
 0ef2dfb416,庖丁,ほうちょう,houchou,kitchen knife; carving knife,N2,n,1515530,,子供に包丁をいたずらさせてはダメだよ。,Don't let your boy play with a knife.
 f48b6d18cb,方程式,ほうていしき,houteishiki,equation,N2,n,1517060,,以下の方程式の解を求めよ。,Find the solution to the following equation.
@@ -1523,16 +1523,16 @@ b9dca7d4d5,牧畜,ぼくちく,bokuchiku,stock-farming,N2,n,1521820,,,
 00283ee1a0,坊っちゃん,ぼっちゃん,botchan,son (of others),N2,n,1603720,坊ちゃん,,
 33932ce3b2,ほどく,ほどく,hodoku,to unfasten,N2,v5k; vt,1198900,解く,その荷物をほどいてください。,Please undo the package.
 1a3e85188c,堀,ほり,hori,moat; canal,N2,n,1522060,,,
-9b36079d07,掘る,ほる,horu,to dig; to excavate,N2,v5r; vt,1246690,,その子は砂場にトンネルを掘った。,That child dug a tunnel in the sandpit.
-6fc77ae762,彫る,ほる,horu,to carve; to engrave; to sculpture; to chisel,N2,v5r; vt,1427950,,彼は私に木の人形を彫ってくれた。,He carved me a wooden doll.
+9b36079d07,掘る,ほる,horu,to dig; to excavate,N2,v5r; vt,1246690,,じゃが芋を掘りましょう。,Let's dig up the potatoes.
+6fc77ae762,彫る,ほる,horu,to carve; to engrave; to sculpture; to chisel,N2,v5r; vt,1427950,,彼は木から仏像を彫った。,He carved a Buddhist image out of wood.
 52ecfdedf9,ぼろ,ぼろ,boro,rag; scrap; tattered clothes; fault (esp. in a pretense),N2,n,1572500,襤褸,ぼろ服が正直者を包んでいるかもしれない。,A ragged coat may cover an honest man.
 92860482c9,盆,ぼん,bon,Lantern Festival; Festival of the Dead; tray,N2,n,1523700,,アイリーン・ペパーバーグが、アレックスと名づけたオウムの前で丸いお盆を持っている。,Irene Pepperberg holds a round tray in front of a parrot she has named Alex.
 20d7554878,盆地,ぼんち,bonchi,basin (e.g. between mountains),N2,n,1523760,,この地方は盆地になっている。,This district forms a basin.
 9844f0cd5b,本部,ほんぶ,honbu,headquarters,N2,n,1523170,,大学本部はニューヨークに分校を設立することを決定した。,The University Administration decided to set up a branch campus in New York.
-815dc7a9f6,本来,ほんらい,honrai,essentially; naturally; by nature,N2,adv; n; adj-no,1523270,,競争は本来悪いものではない。,Competition is not by nature evil.
+815dc7a9f6,本来,ほんらい,honrai,essentially; naturally; by nature,N2,adv; n; adj-no,1523270,,本来の用途以外で使用しないでください。,Use only as originally intended.
 1e3e361278,まあまあ,まあまあ,maamaa,so-so,N2,adj-no; adj-na; adv,1012070,,まあまあ、そう怒らないでくださいな。,"Now, please don't get so angry."
 adccf2fc72,枚数,まいすう,maisuu,the number of flat things,N2,n,1524630,,コピーの枚数を数えてください。,Please count the number of copies.
-5dbc73b387,毎度,まいど,maido,each time; common service-sector greeting,N2,adv; n,1524710,,毎度ごひいきにありがとうございます。,Thank you for your patronage.
+5dbc73b387,毎度,まいど,maido,each time; common service-sector greeting,N2,adv; n,1524710,,毎度、またいらっしゃい。,"Thanks, please come again."
 286b27e0f2,マイナス,マイナス,mainasu,minus,N2,n; vs; vt,1126980,,昨夜、温度計はマイナス１０度を示した。,The thermometer registered minus ten last night.
 caee7aa282,巻く,まく,maku,to wind; to coil; to roll,N2,v5k; vt,1211200,,長い物には巻かれろ。,"If you can't lick 'em, join 'em."
 2dcd1e6d1c,撒く,まく,maku,to scatter; to sprinkle; to sow,N2,v5k; vt,1303400,,ジムは庭に水を撒いている。,Jim is watering the garden.
@@ -1591,7 +1591,7 @@ dbb403f3ea,実る,みのる,minoru,to bear fruit; to ripen,N2,v5r; vi,1320850,,�
 90dd7bd4a0,身分,みぶん,mibun,social position; social status,N2,n,1365810,,支配人はドアを開いて身分を名乗った。,The manager opened the door and identified himself.
 a653025024,見本,みほん,mihon,sample,N2,n; adj-no,1260100,,彼は登山家の良い見本だ。,He is a fine type of mountain climber.
 41ab03b928,見舞う,みまう,mimau,to ask after (health); to visit,N2,v5u; vt,1259990,,マグニチュード５の地震が東京を見舞った。,An earthquake of magnitude 5 shook Tokyo.
-6b94607e2f,未満,みまん,miman,less than; insufficient,N2,n-suf; n; adv,1528040,,輸入車は８％未満しか占めていない。,Imported cars account for less than eight percent.
+6b94607e2f,未満,みまん,miman,less than; insufficient,N2,n-suf; n; adv,1528040,,５歳未満の小人は、入場料は要りません。,There is no admission fee for children under five.
 718a562886,名字,みょうじ,myouji,surname; family name,N2,n,1604730,,あなたの名字はどうつづるのですか。,How do you spell your family name?
 d320c18c4b,ミリ,ミリ,miri,milli-; 10^-3,N2,pref,1131830,,アメダスによればこの３日間で村の降水量は１２００ミリを超えた。,"According to AMeDAS, the amount of precipitation in the village has exceeded 1,200 mm in three days."
 278ce641d4,診る,みる,miru,to examine (medical),N2,v1; vt,1365450,,今、お医者さんが診てくださってるわ。,The doctor is examining him right now.
@@ -1643,7 +1643,7 @@ dc3a23af19,目次,もくじ,mokuji,table of contents,N2,n,1535460,,皆さんは�
 a603c7698c,潜る,もぐる,moguru,to dive (into or under water); to go underground; to hide oneself; to get under (e.g. a desk),N2,v5r; vi,1609715,,海に潜ったら耳抜きしてください。,"If you go underwater, hold your nose and blow to clear your ears."
 9f5b58ff5e,もしかしたら,もしかしたら,moshikashitara,perhaps; maybe; by some chance,N2,exp; adv,1012510,若しかしたら,もしかしたら彼は気が変わるかもしれない。,He might change his mind.
 1b67b6cb7e,もしかすると,もしかすると,moshikasuruto,perhaps; maybe; by some chance,N2,adv,1012530,若しかすると,もしかすると明日雨が降るかもしれない。,It might rain tomorrow.
-32ffe9094a,もたれる,もたれる,motareru,to lean against; to lean on; to recline on; to lie heavy (on the stomach),N2,v1; vi,1564380,凭れる,彼はいすの背にもたれている。,He is leaning on the back of the chair.
+32ffe9094a,もたれる,もたれる,motareru,to lean against; to lean on; to recline on; to lie heavy (on the stomach),N2,v1; vi,1564380,凭れる,ステーキは胃にもたれる。,Steak lies heavy on the stomach.
 20aed3de76,モダン,モダン,modan,modern,N2,adj-na,1134990,,この付近はモダンな建物が多い。,There are many modern buildings around here.
 8519c7e2a4,餅,もち,mochi,sticky rice cake,N2,n,1535790,,彼は餅をすっかり食べたわけではない。,He didn't eat all of the rice cakes.
 df272e125c,もったいない,もったいない,mottainai,too good; more than one deserves; wasteful; sacrilegious; unworthy of,N2,adj-i,1605250,勿体ない,あなたは私にはもったいない。,You're too good for me.
@@ -1654,8 +1654,8 @@ cce9ade407,物語る,ものがたる,monogataru,to tell; to indicate,N2,v5r; vt,
 32ae3dcc06,物差し,ものさし,monosashi,ruler; measure,N2,n,1502530,,物差しを使って線を引きなさい。,Draw a line with a ruler.
 6947f5d83b,物凄い,ものすごい,monosugoi,earth-shattering; staggering; to a very great extent,N2,adj-i,1502630,,この植物の根には水がものすごく必要。,The roots of the plant are greedy for water.
 23425c2306,モノレール,モノレール,monoreeru,monorail,N2,n,1135680,,,
-a81e282d67,揉む,もむ,momu,to rub; to crumple (up); to wrinkle,N2,v5m; vt,1567610,,お父さん、肩揉むよ。,"Dad, I will massage your shoulders."
-620f3620f3,燃やす,もやす,moyasu,to burn,N2,v5s; vt,1582900,,このガラクタは火に燃やしなさい。,Burn this rubbish on the fire.
+a81e282d67,揉む,もむ,momu,to rub; to crumple (up); to wrinkle,N2,v5m; vt,1567610,,人波にもまれて友人とはぐれた。,My friend and I were separated in the jostle of the surging crowd.
+620f3620f3,燃やす,もやす,moyasu,to burn,N2,v5s; vt,1582900,,そのスパイは書類を燃やした。,The spy burned the papers.
 b72fd7bd28,催し,もよおし,moyooshi,event; festivities; function,N2,n,1292140,,今日の催しのチケットはありますか。,Do you have any tickets for today's performance?
 2b64f87c29,盛る,もる,moru,"to serve (food, etc.); to fill up; to prescribe",N2,v5r; vt,1379740,,警察は、トムがメアリーに毒を盛ったと考えている。,The police think Tom poisoned Mary.
 ee838de1c4,問答,もんどう,mondou,questions and answers; dialogue,N2,n; vs; vt; vi,1536060,,そんなことで押し問答してないで、早くやってよ。,"No arguing, just get to it."
@@ -1687,13 +1687,13 @@ e557f5d546,遊園地,ゆうえんち,yuuenchi,amusement park,N2,n,1542170,,そ�
 c372f954db,夕立,ゆうだち,yuudachi,(sudden) evening shower (rain),N2,n,1542820,,私たちは夕立にあって、びしょ濡れになった。,We were drenched in the shower.
 9db4ea12f1,夕日,ゆうひ,yuuhi,(in) the evening sun; setting sun,N2,n,1542750,,そのとき彼らは夕日を見ていました。,They were watching the sunset then.
 01b08f062f,悠々,ゆうゆう,yuuyuu,quiet; calm; leisurely,N2,adj-t; adv-to,1605700,,飛行機は頭上をゆうゆうと飛んで行った。,The airplane sailed over our heads.
-4fe738b9eb,有料,ゆうりょう,yuuryou,admission-paid; toll,N2,adj-no; n,1541690,,この道路は有料です。,We must pay a toll to drive on this road.
+4fe738b9eb,有料,ゆうりょう,yuuryou,admission-paid; toll,N2,adj-no; n,1541690,,配達は有料ですか。,Do you charge for delivery?
 ad94c2b563,浴衣,ゆかた,yukata,bathrobe; informal summer kimono; yukata,N2,n,1584990,,ジャーン。それじゃ春田くん、もう見てもいいわよ。みんなの浴衣、お披露目ねぇ～。,"Ta-dah! Well then, Haruta, it's OK to look now! It's everybody's yukata debut."
 cec3699484,湯気,ゆげ,yuge,steam; vapour,N2,n,1448600,,薬缶から湯気が立っている。,The kettle is steaming.
 2da7613dd3,輸血,ゆけつ,yuketsu,blood transfusion,N2,n; vs; vt; vi,1538810,,輸血をしたことはありますか？,Have you ever had a blood transfusion?
 67fbed9a95,輸送,ゆそう,yusou,transport; transportation,N2,n; vs; vt,1538850,,商品は船で輸送された。,The goods were transported by ship.
-705663b2ad,油断,ゆだん,yudan,negligence; unpreparedness,N2,n; vs; vi,1538690,,私は油断していたことに気づいた。,I realized I was off my guard.
-d7aad6d893,ゆでる,ゆでる,yuderu,to boil,N2,v1; vt,1571470,茹でる,ジャガイモをゆでてあげよう。,I'll boil the potatoes for you.
+705663b2ad,油断,ゆだん,yudan,negligence; unpreparedness,N2,n; vs; vi,1538690,,車の多い通りの横断には油断するな！,Be alert when you cross a busy street!
+d7aad6d893,ゆでる,ゆでる,yuderu,to boil,N2,v1; vt,1571470,茹でる,卵は硬くゆでてください。,Boil the eggs hard.
 c305d4a6e1,湯飲み,ゆのみ,yunomi,teacup,N2,n,1612130,,壊れた湯飲みの補充をした。,I replaced the broken cups with new ones.
 e01e3ed9a2,緩い,ゆるい,yurui,loose; lenient; slow,N2,adj-i,1214410,,道は緩い下り坂になっている。,The road descends slowly.
 8dd4e6c718,溶岩,ようがん,yougan,lava,N2,n,1546120,,その火山は溶岩を流し出した。,The volcano poured molten rock.
