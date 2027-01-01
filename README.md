@@ -324,7 +324,7 @@ Ideas and pull requests are welcome: [open an issue](https://github.com/evanclan
 Made something with the data, an app, a bot, a deck or a study tool? Add it here with a pull
 request, or tell us in an [issue](https://github.com/evanclan/OpenJLPT/issues/new/choose).
 
-- *Your project here*
+- [Full Japanese Study Deck](https://github.com/Skadro/Full-Japanese-Study-Deck)
 
 ## Contributing and support
 
