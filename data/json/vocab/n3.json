@@ -288,16 +288,16 @@
     ],
     "examples": [
       {
-        "ja": "すぐにゴーの合図をしてください。",
-        "furigana": "すぐにゴーの{合図|あいず}をしてください。",
-        "en": "Give us the sign to go soon.",
-        "tatoeba_id": 214957
-      },
-      {
         "ja": "彼は私が送った合図に反応した。",
         "furigana": "{彼|かれ}は{私|わたし}が{送|おく}った{合図|あいず}に{反応|はんのう}した。",
         "en": "He responded to the signal I gave.",
         "tatoeba_id": 106385
+      },
+      {
+        "ja": "彼は私に逃げろという合図をした。",
+        "furigana": "{彼|かれ}は{私|わたし}に{逃|に}げろという{合図|あいず}をした。",
+        "en": "He made a gesture to me to run away.",
+        "tatoeba_id": 105995
       }
     ]
   },
@@ -371,9 +371,10 @@
         "tatoeba_id": 144817
       },
       {
-        "ja": "ロメオはジュリエットが愛している男だ。",
-        "en": "Romeo is the man Juliet loves.",
-        "tatoeba_id": 192159
+        "ja": "彼女は学問を愛する気持ちがある。",
+        "furigana": "{彼女|かのじょ}は{学問|がくもん}を{愛|あい}する{気持|きも}ちがある。",
+        "en": "She has a love of learning.",
+        "tatoeba_id": 90684
       }
     ]
   },
@@ -1172,9 +1173,9 @@
         "tatoeba_id": 79771
       },
       {
-        "ja": "ようやく夜が明けて長い夜が終わった。",
-        "en": "Finally dawn broke; the long night had ended.",
-        "tatoeba_id": 74120
+        "ja": "あと１時間で年が明けます。",
+        "en": "The new year will come in an hour.",
+        "tatoeba_id": 234322
       }
     ]
   },
@@ -2761,10 +2762,10 @@
         "tatoeba_id": 237581
       },
       {
-        "ja": "この記号は何を表すのかわかりません。",
-        "furigana": "この{記号|きごう}は{何|なに}を{表|あらわ}すのかわかりません。",
-        "en": "I don't know what this symbol stands for.",
-        "tatoeba_id": 222414
+        "ja": "スーザンは怒りを表すためにわざとその皿を割った。",
+        "furigana": "スーザンは{怒|いか}りを{表|あらわ}すためにわざとその{皿|さら}を{割|わ}った。",
+        "en": "Susan broke the dish on purpose to show her anger.",
+        "tatoeba_id": 215099
       }
     ]
   },
@@ -2915,10 +2916,10 @@
         "tatoeba_id": 211987
       },
       {
-        "ja": "ある学生に会うところです。",
-        "furigana": "ある{学生|がくせい}に{会|あ}うところです。",
-        "en": "I'm going to meet a certain student.",
-        "tatoeba_id": 229895
+        "ja": "ある夕方、一人の男がやってきた。",
+        "furigana": "ある{夕方|ゆうがた}、{一人|ひとり}の{男|おとこ}がやってきた。",
+        "en": "One evening a man came to my house.",
+        "tatoeba_id": 229774
       }
     ]
   },
@@ -3400,15 +3401,16 @@
     ],
     "examples": [
       {
-        "ja": "昨日は一日中英単語を暗記した。",
-        "en": "I learned English words by heart all day yesterday.",
-        "tatoeba_id": 169988
-      },
-      {
         "ja": "彼はその会話を暗記しようとした。",
         "furigana": "{彼|かれ}はその{会話|かいわ}を{暗記|あんき}しようとした。",
         "en": "He tried to memorize the conversation.",
         "tatoeba_id": 113050
+      },
+      {
+        "ja": "私は２０００の英単語を暗記した。",
+        "furigana": "{私|わたし}は２０００の{英単語|えいたんご}を{暗記|あんき}した。",
+        "en": "I have memorized 2,000 English words.",
+        "tatoeba_id": 162000
       }
     ]
   },
@@ -4392,9 +4394,10 @@
         "tatoeba_id": 204297
       },
       {
-        "ja": "今日は天気が異常だ。",
-        "en": "The weather is unusual today.",
-        "tatoeba_id": 171538
+        "ja": "受信異常があったのだと思います。",
+        "furigana": "{受信|じゅしん}{異常|いじょう}があったのだと{思|おも}います。",
+        "en": "There might have been an error during transmission.",
+        "tatoeba_id": 148367
       }
     ]
   },
@@ -4706,9 +4709,10 @@
         "tatoeba_id": 192484
       },
       {
-        "ja": "ラジオは偉大な発明品である。",
-        "en": "Radio is a great invention.",
-        "tatoeba_id": 192605
+        "ja": "母の愛は他よりも偉大である。",
+        "furigana": "{母|はは}の{愛|あい}は{他|ほか}よりも{偉大|いだい}である。",
+        "en": "Maternal love is greater than anything else.",
+        "tatoeba_id": 83126
       }
     ]
   },
@@ -4879,9 +4883,10 @@
         "tatoeba_id": 99293
       },
       {
-        "ja": "私はいたずらな子供を大目に見る事ができない。",
-        "en": "I cannot be tolerant of naughty children.",
-        "tatoeba_id": 161437
+        "ja": "男の子のいたずらはしょうがない。",
+        "furigana": "{男|おとこ}の{子|こ}のいたずらはしょうがない。",
+        "en": "Boys will be boys.",
+        "tatoeba_id": 127249
       }
     ]
   },
@@ -5189,16 +5194,16 @@
     ],
     "examples": [
       {
-        "ja": "彼は一時ここに住んでいた。",
-        "furigana": "{彼|かれ}は{一時|いちじ}ここに{住|す}んでいた。",
-        "en": "He lived here for a time.",
-        "tatoeba_id": 110005
-      },
-      {
         "ja": "彼は一時はロンドンに滞在していた。",
         "furigana": "{彼|かれ}は{一時|いちじ}はロンドンに{滞在|たいざい}していた。",
         "en": "He stayed in London for a time.",
         "tatoeba_id": 110004
+      },
+      {
+        "ja": "聞くは一時の恥、聞かぬは一生の恥。",
+        "furigana": "{聞|き}くは{一時|いちじ}の{恥|はじ}、{聞|き}かぬは{一生|いっしょう}の{恥|はじ}。",
+        "en": "Nothing is lost for asking.",
+        "tatoeba_id": 83629
       }
     ]
   },
@@ -5869,9 +5874,10 @@
         "tatoeba_id": 93328
       },
       {
-        "ja": "私はいつでも喜んでお手伝いします。",
-        "en": "I am always ready to help you.",
-        "tatoeba_id": 161417
+        "ja": "あなたはいつでも歓迎されています。",
+        "furigana": "あなたはいつでも{歓迎|かんげい}されています。",
+        "en": "You will be welcome at any time.",
+        "tatoeba_id": 232830
       }
     ]
   },
@@ -6263,10 +6269,10 @@
         "tatoeba_id": 2638101
       },
       {
-        "ja": "授業中に居眠りすることは許しません。",
-        "furigana": "{授業中|じゅぎょうちゅう}に{居眠|いねむ}りすることは{許|ゆる}しません。",
-        "en": "I do not allow sleeping in class.",
-        "tatoeba_id": 148324
+        "ja": "ホーマーも時には居眠りをする。",
+        "furigana": "ホーマーも{時|とき}には{居眠|いねむ}りをする。",
+        "en": "Even the worthy Homer sometimes nods.",
+        "tatoeba_id": 196532
       }
     ]
   },
@@ -6552,10 +6558,10 @@
     ],
     "examples": [
       {
-        "ja": "彼女は今にも卒倒しそうだった。",
-        "furigana": "{彼女|かのじょ}は{今|いま}にも{卒倒|そっとう}しそうだった。",
-        "en": "She was on verge of fainting.",
-        "tatoeba_id": 90038
+        "ja": "彼女は今にも泣き出しそうだった。",
+        "furigana": "{彼女|かのじょ}は{今|いま}にも{泣|な}き{出|だ}しそうだった。",
+        "en": "She was on the verge of crying.",
+        "tatoeba_id": 90039
       },
       {
         "ja": "トムは今にもここに来るはずです。",
@@ -7195,16 +7201,16 @@
     ],
     "examples": [
       {
-        "ja": "そのニュースは急いで印刷された。",
-        "furigana": "そのニュースは{急|いそ}いで{印刷|いんさつ}された。",
-        "en": "The news was rushed into print.",
-        "tatoeba_id": 212829
-      },
-      {
         "ja": "この本は英国で印刷された。",
         "furigana": "この{本|ほん}は{英国|えいこく}で{印刷|いんさつ}された。",
         "en": "This book was printed in England.",
         "tatoeba_id": 219671
+      },
+      {
+        "ja": "印刷の誤りがたくさん見つかった。",
+        "furigana": "{印刷|いんさつ}の{誤|あやま}りがたくさん{見|み}つかった。",
+        "en": "Many typographical errors were found.",
+        "tatoeba_id": 190002
       }
     ]
   },
@@ -7275,16 +7281,16 @@
     ],
     "examples": [
       {
-        "ja": "彼は商売をたたんで引退した。",
-        "furigana": "{彼|かれ}は{商売|しょうばい}をたたんで{引退|いんたい}した。",
-        "en": "He sold his business and retired.",
-        "tatoeba_id": 104185
-      },
-      {
         "ja": "祖父は、再来年引退する予定です。",
         "furigana": "{祖父|そふ}は、{再来年|さらいねん}{引退|いんたい}する{予定|よてい}です。",
         "en": "My grandfather is planning to retire the year after next.",
         "tatoeba_id": 140720
+      },
+      {
+        "ja": "私は引退しようと決心しています。",
+        "furigana": "{私|わたし}は{引退|いんたい}しようと{決心|けっしん}しています。",
+        "en": "I have decided to retire.",
+        "tatoeba_id": 158408
       }
     ]
   },
@@ -8334,10 +8340,10 @@
         "tatoeba_id": 155548
       },
       {
-        "ja": "私は１９６０年生まれだ。",
-        "furigana": "{私|わたし}は１９６０{年|ねん}{生|う}まれだ。",
-        "en": "I was born in 1960.",
-        "tatoeba_id": 162086
+        "ja": "彼女は１９５０年代の生まれです。",
+        "furigana": "{彼女|かのじょ}は１９５０{年代|ねんだい}の{生|う}まれです。",
+        "en": "She was born in the 1950s.",
+        "tatoeba_id": 93627
       }
     ]
   },
@@ -8435,16 +8441,16 @@
     ],
     "examples": [
       {
-        "ja": "私は両親の期待を裏切ってきた。",
-        "furigana": "{私|わたし}は{両親|りょうしん}の{期待|きたい}を{裏切|うらぎ}ってきた。",
-        "en": "I have been a disappointment to my parents.",
-        "tatoeba_id": 152323
-      },
-      {
         "ja": "トムは私の期待を裏切った。",
         "furigana": "トムは{私|わたし}の{期待|きたい}を{裏切|うらぎ}った。",
         "en": "Tom disappointed me.",
         "tatoeba_id": 1039375
+      },
+      {
+        "ja": "彼は祖国を裏切った。",
+        "furigana": "{彼|かれ}は{祖国|そこく}を{裏切|うらぎ}った。",
+        "en": "He betrayed his country.",
+        "tatoeba_id": 102903
       }
     ]
   },
@@ -8573,10 +8579,10 @@
         "tatoeba_id": 109801
       },
       {
-        "ja": "うわさは四方八方に広がった。",
-        "furigana": "うわさは{四方八方|しほうはっぽう}に{広|ひろ}がった。",
-        "en": "The rumor spread far and wide.",
-        "tatoeba_id": 228076
+        "ja": "人の噂って当てにならないからな。",
+        "furigana": "{人|ひと}の{噂|うわさ}って{当|あ}てにならないからな。",
+        "en": "You can't trust rumors.",
+        "tatoeba_id": 144628
       }
     ]
   },
@@ -9062,10 +9068,10 @@
         "tatoeba_id": 111259
       },
       {
-        "ja": "やっと絵を描き終えた。",
-        "furigana": "やっと{絵|え}を{描|えが}き{終|お}えた。",
-        "en": "Finally, I finished a painting.",
-        "tatoeba_id": 193074
+        "ja": "さて、頭の中に大ブリテンの地図を描いていただきたいと思います。",
+        "furigana": "さて、{頭|あたま}の{中|なか}に{大|だい}ブリテンの{地図|ちず}を{描|えが}いていただきたいと{思|おも}います。",
+        "en": "Now, I would like you to imagine a map of Great Britain.",
+        "tatoeba_id": 216768
       }
     ]
   },
@@ -9265,9 +9271,10 @@
         "tatoeba_id": 96611
       },
       {
-        "ja": "１０チームが賞を得ようと争った。",
-        "en": "Ten teams competed for the prize.",
-        "tatoeba_id": 236092
+        "ja": "読書からくつろぎを得る人もいる。",
+        "furigana": "{読書|どくしょ}からくつろぎを{得|え}る{人|ひと}もいる。",
+        "en": "Some people relax by reading.",
+        "tatoeba_id": 123404
       }
     ]
   },
@@ -10120,10 +10127,9 @@
         "tatoeba_id": 110365
       },
       {
-        "ja": "老婦人が道を横断している。",
-        "furigana": "{老婦人|ろうふじん}が{道|みち}を{横断|おうだん}している。",
-        "en": "An old woman is walking across the road.",
-        "tatoeba_id": 77254
+        "ja": "道路を横断する時は気を付けなさい。",
+        "en": "Take care when you cross the street.",
+        "tatoeba_id": 123501
       }
     ]
   },
@@ -10748,10 +10754,9 @@
         "tatoeba_id": 162333
       },
       {
-        "ja": "この言葉って、幼すぎるかな？",
-        "furigana": "この{言葉|ことば}って、{幼|おさな}すぎるかな？",
-        "en": "Is this word too childish?",
-        "tatoeba_id": 9807124
+        "ja": "彼の考えはとても幼い。",
+        "en": "His way of thinking is very childish.",
+        "tatoeba_id": 117447
       }
     ]
   },
@@ -10932,10 +10937,10 @@
         "tatoeba_id": 96491
       },
       {
-        "ja": "私たちはしばらくおしゃべりをした。",
-        "furigana": "{私|わたし}たちはしばらくおしゃべりをした。",
-        "en": "We had a chat for a while.",
-        "tatoeba_id": 166499
+        "ja": "彼は相変わらずおしゃべりだ。",
+        "furigana": "{彼|かれ}は{相変|あいか}わらずおしゃべりだ。",
+        "en": "He is as talkative as ever.",
+        "tatoeba_id": 102838
       }
     ]
   },
@@ -11322,16 +11327,16 @@
     ],
     "examples": [
       {
-        "ja": "彼女は、彼より、数学において劣っている。",
-        "furigana": "{彼女|かのじょ}は、{彼|かれ}より、{数学|すうがく}において{劣|おと}っている。",
-        "en": "She is inferior to him in math.",
-        "tatoeba_id": 93694
-      },
-      {
         "ja": "私は数学では彼より劣っている。",
         "furigana": "{私|わたし}は{数学|すうがく}では{彼|かれ}より{劣|おと}っている。",
         "en": "I am inferior to him in mathematics.",
         "tatoeba_id": 155613
+      },
+      {
+        "ja": "彼は英語においては弟に劣る。",
+        "furigana": "{彼|かれ}は{英語|えいご}においては{弟|おとうと}に{劣|おと}る。",
+        "en": "He is inferior to his younger brother in English.",
+        "tatoeba_id": 109711
       }
     ]
   },
@@ -11700,16 +11705,16 @@
     ],
     "examples": [
       {
-        "ja": "お前を娘の夫にしよう。",
-        "furigana": "お{前|まえ}を{娘|むすめ}の{夫|おっと}にしよう。",
-        "en": "You shall be my daughter's husband.",
-        "tatoeba_id": 226919
-      },
-      {
         "ja": "お前のせいだぞ。",
         "furigana": "お{前|まえ}のせいだぞ。",
         "en": "This is your fault.",
         "tatoeba_id": 226960
+      },
+      {
+        "ja": "今度だけはお前の行いを見逃そう。",
+        "furigana": "{今度|こんど}だけはお{前|まえ}の{行|おこな}いを{見逃|みのが}そう。",
+        "en": "I'll overlook your conduct this time.",
+        "tatoeba_id": 172190
       }
     ]
   },
@@ -12190,10 +12195,9 @@
         "tatoeba_id": 175608
       },
       {
-        "ja": "乗務員がただいま出入り口を開けております。",
-        "furigana": "{乗務|じょうむ}{員|いん}がただいま{出入|でい}り{口|ぐち}を{開|あ}けております。",
-        "en": "The crew is now opening the hatch.",
-        "tatoeba_id": 146127
+        "ja": "彼女は十年間今の地位に居座っている。",
+        "en": "She has remained in her present position for ten years.",
+        "tatoeba_id": 2082707
       }
     ]
   },
@@ -12476,10 +12480,10 @@
         "tatoeba_id": 221925
       },
       {
-        "ja": "島の天候はとても温暖です。",
-        "furigana": "{島|しま}の{天候|てんこう}はとても{温暖|おんだん}です。",
-        "en": "The island has a mild climate.",
-        "tatoeba_id": 124321
+        "ja": "当地の気候は東京より温暖です。",
+        "furigana": "{当地|とうち}の{気候|きこう}は{東京|とうきょう}より{温暖|おんだん}です。",
+        "en": "The climate here is milder than that of Tokyo.",
+        "tatoeba_id": 123985
       }
     ]
   },
@@ -13274,9 +13278,10 @@
         "tatoeba_id": 109071
       },
       {
-        "ja": "これはとても大切な会合だ。",
-        "en": "This is a very important meeting.",
-        "tatoeba_id": 218560
+        "ja": "彼は会合に出たり出なかったりだ。",
+        "furigana": "{彼|かれ}は{会合|かいごう}に{出|で}たり{出|で}なかったりだ。",
+        "en": "He attends meetings off and on.",
+        "tatoeba_id": 109074
       }
     ]
   },
@@ -13454,16 +13459,16 @@
     ],
     "examples": [
       {
-        "ja": "ヒーターをつけたまま外出した。",
-        "furigana": "ヒーターをつけたまま{外出|がいしゅつ}した。",
-        "en": "I went out with the heater on.",
-        "tatoeba_id": 197683
-      },
-      {
         "ja": "雨で外出出来なかった。",
         "furigana": "{雨|あめ}で{外出|がいしゅつ}{出来|でき}なかった。",
         "en": "The rain prevented me from going out.",
         "tatoeba_id": 189644
+      },
+      {
+        "ja": "母は私に外出しないようにいった。",
+        "furigana": "{母|はは}は{私|わたし}に{外出|がいしゅつ}しないようにいった。",
+        "en": "My mother told me not to go out.",
+        "tatoeba_id": 82971
       }
     ]
   },
@@ -13800,16 +13805,16 @@
     ],
     "examples": [
       {
-        "ja": "お花の水を替えましょう。",
-        "furigana": "お{花|はな}の{水|みず}を{替|か}えましょう。",
-        "en": "Shall I change the water for the flowers?",
-        "tatoeba_id": 227392
-      },
-      {
         "ja": "シャツを替えなさい。とても汚いよ。",
         "furigana": "シャツを{替|か}えなさい。とても{汚|きたな}いよ。",
         "en": "Change your shirt. It's very dirty.",
         "tatoeba_id": 215777
+      },
+      {
+        "ja": "チャンネルを替えてもかまわない？",
+        "furigana": "チャンネルを{替|か}えてもかまわない？",
+        "en": "Do you mind if I change the channel?",
+        "tatoeba_id": 202956
       }
     ]
   },
@@ -14664,10 +14669,10 @@
         "tatoeba_id": 152874
       },
       {
-        "ja": "彼女は自分の感情を隠そうとした。",
-        "furigana": "{彼女|かのじょ}は{自分|じぶん}の{感情|かんじょう}を{隠|かく}そうとした。",
-        "en": "She tried to hide her feelings.",
-        "tatoeba_id": 89062
+        "ja": "老人はお金を地中に隠そうとした。",
+        "furigana": "{老人|ろうじん}はお{金|かね}を{地中|ちちゅう}に{隠|かく}そうとした。",
+        "en": "The old man tried to hide his money under the ground.",
+        "tatoeba_id": 77289
       }
     ]
   },
@@ -14734,9 +14739,10 @@
         "tatoeba_id": 236817
       },
       {
-        "ja": "その都市は最近急速に拡大した。",
-        "en": "The city has rapidly expanded recently.",
-        "tatoeba_id": 207551
+        "ja": "拡大コピーを撮ってくるよ。",
+        "furigana": "{拡大|かくだい}コピーを{撮|と}ってくるよ。",
+        "en": "I'm going to make enlarged copies.",
+        "tatoeba_id": 184608
       }
     ]
   },
@@ -14782,10 +14788,10 @@
         "tatoeba_id": 206783
       },
       {
-        "ja": "予約は確認されています。",
-        "furigana": "{予約|よやく}は{確認|かくにん}されています。",
-        "en": "I have a confirmed reservation.",
-        "tatoeba_id": 78975
+        "ja": "時計を確認すると、２１時ジャスト。",
+        "furigana": "{時計|とけい}を{確認|かくにん}すると、２１{時|じ}ジャスト。",
+        "en": "Checking the clock it was exactly 21:00.",
+        "tatoeba_id": 76068
       }
     ]
   },
@@ -16924,16 +16930,16 @@
     ],
     "examples": [
       {
-        "ja": "男の子へのしつけは可能である。",
-        "furigana": "{男|おとこ}の{子|こ}へのしつけは{可能|かのう}である。",
-        "en": "Boys can be trained to behave.",
-        "tatoeba_id": 127251
-      },
-      {
         "ja": "彼がその川を泳いでわたるのは可能だ。",
         "furigana": "{彼|かれ}がその{川|かわ}を{泳|およ}いでわたるのは{可能|かのう}だ。",
         "en": "It is possible for him to swim across the river.",
         "tatoeba_id": 120888
+      },
+      {
+        "ja": "男の子へのしつけは可能である。",
+        "furigana": "{男|おとこ}の{子|こ}へのしつけは{可能|かのう}である。",
+        "en": "Boys can be trained to behave.",
+        "tatoeba_id": 127251
       }
     ]
   },
@@ -17263,10 +17269,10 @@
         "tatoeba_id": 101812
       },
       {
-        "ja": "この寒さは我慢出来ないな。",
-        "furigana": "この{寒|さむ}さは{我慢|がまん}{出来|でき}ないな。",
-        "en": "I can't put up with this cold.",
-        "tatoeba_id": 222583
+        "ja": "痛みが我慢できません。",
+        "furigana": "{痛|いた}みが{我慢|がまん}できません。",
+        "en": "I can't stand this pain.",
+        "tatoeba_id": 125681
       }
     ]
   },
@@ -17544,9 +17550,10 @@
         "tatoeba_id": 189732
       },
       {
-        "ja": "あなたの言うことは正しいかもしれない。",
-        "en": "You could be right, I suppose.",
-        "tatoeba_id": 233344
+        "ja": "列車に乗り遅れたのかもしれない。",
+        "furigana": "{列車|れっしゃ}に{乗|の}り{遅|おく}れたのかもしれない。",
+        "en": "He may have missed the train.",
+        "tatoeba_id": 77555
       }
     ]
   },
@@ -17739,14 +17746,14 @@
     ],
     "examples": [
       {
-        "ja": "セーヌ川はパリを流れている。",
-        "en": "The Seine flows through Paris.",
-        "tatoeba_id": 214064
-      },
-      {
         "ja": "この河はニューオリンズまで続いている。",
         "en": "This river flows all the way to New Orleans.",
         "tatoeba_id": 222752
+      },
+      {
+        "ja": "この河で泳ぐのは危ない。",
+        "en": "It's dangerous to swim in this river.",
+        "tatoeba_id": 222754
       }
     ]
   },
@@ -18830,16 +18837,16 @@
     ],
     "examples": [
       {
-        "ja": "モーテルに関する情報をください。",
-        "furigana": "モーテルに{関|かん}する{情報|じょうほう}をください。",
-        "en": "I'd like some information on motels.",
-        "tatoeba_id": 193957
-      },
-      {
         "ja": "彼女は動物に関する本を書いた。",
         "furigana": "{彼女|かのじょ}は{動物|どうぶつ}に{関|かん}する{本|ほん}を{書|か}いた。",
         "en": "She wrote a book about animals.",
         "tatoeba_id": 87699
+      },
+      {
+        "ja": "私は動物に関する本を読んでいる。",
+        "furigana": "{私|わたし}は{動物|どうぶつ}に{関|かん}する{本|ほん}を{読|よ}んでいる。",
+        "en": "I am reading a book about animals.",
+        "tatoeba_id": 154830
       }
     ]
   },
@@ -18972,16 +18979,16 @@
     ],
     "examples": [
       {
-        "ja": "その小説を読んで深く感動した。",
-        "furigana": "その{小説|しょうせつ}を{読|よ}んで{深|ふか}く{感動|かんどう}した。",
-        "en": "I was deeply moved by that novel.",
-        "tatoeba_id": 160033
-      },
-      {
         "ja": "彼はその話に深く感動した。",
         "furigana": "{彼|かれ}はその{話|はなし}に{深|ふか}く{感動|かんどう}した。",
         "en": "He was deeply moved by the story.",
         "tatoeba_id": 112287
+      },
+      {
+        "ja": "必ずその光景に感動するだろう。",
+        "furigana": "{必|かなら}ずその{光景|こうけい}に{感動|かんどう}するだろう。",
+        "en": "You will never fail to be moved by the sight.",
+        "tatoeba_id": 85480
       }
     ]
   },
@@ -19287,16 +19294,16 @@
     ],
     "examples": [
       {
-        "ja": "私はその日の記憶を呼び覚まそうとした。",
-        "furigana": "{私|わたし}はその{日|ひ}の{記憶|きおく}を{呼|よ}び{覚|さ}まそうとした。",
-        "en": "I tried to call on my memories of that day.",
-        "tatoeba_id": 159917
-      },
-      {
         "ja": "彼女は記憶を新たにするためにその写真を見た。",
         "furigana": "{彼女|かのじょ}は{記憶|きおく}を{新|あら}たにするためにその{写真|しゃしん}を{見|み}た。",
         "en": "She looked at the picture to refresh her memory.",
         "tatoeba_id": 90566
+      },
+      {
+        "ja": "その問題では記憶がぜんぜんない。",
+        "furigana": "その{問題|もんだい}では{記憶|きおく}がぜんぜんない。",
+        "en": "My memory is blank on the subject.",
+        "tatoeba_id": 206516
       }
     ]
   },
@@ -20194,9 +20201,10 @@
         "tatoeba_id": 228672
       },
       {
-        "ja": "何が彼を帰宅する気にさせたのか。",
-        "en": "What tempted him to come home?",
-        "tatoeba_id": 187903
+        "ja": "父は今ちょうど帰宅したところだ。",
+        "furigana": "{父|ちち}は{今|いま}ちょうど{帰宅|きたく}したところだ。",
+        "en": "Father has just come home.",
+        "tatoeba_id": 84585
       }
     ]
   },
@@ -20229,14 +20237,15 @@
     ],
     "examples": [
       {
-        "ja": "時間ほど貴重な物はない。",
-        "en": "Nothing is so precious as time.",
-        "tatoeba_id": 150568
-      },
-      {
         "ja": "あれは貴重な経験だった。",
         "en": "That was a valuable experience.",
         "tatoeba_id": 229717
+      },
+      {
+        "ja": "時間とお金ではどちらが貴重ですか。",
+        "furigana": "{時間|じかん}とお{金|かね}ではどちらが{貴重|きちょう}ですか。",
+        "en": "Which is more valuable, time or money?",
+        "tatoeba_id": 150602
       }
     ]
   },
@@ -20576,16 +20585,16 @@
     ],
     "examples": [
       {
-        "ja": "この紙に記入するのを手伝ってください。",
-        "furigana": "この{紙|かみ}に{記入|きにゅう}するのを{手伝|てつだ}ってください。",
-        "en": "Please help me fill out this form.",
-        "tatoeba_id": 221735
-      },
-      {
         "ja": "この用紙に記入しなさい。",
         "furigana": "この{用紙|ようし}に{記入|きにゅう}しなさい。",
         "en": "Fill in this form.",
         "tatoeba_id": 219223
+      },
+      {
+        "ja": "ボールペンで申込書に記入しなさい。",
+        "furigana": "ボールペンで{申込書|もうしこみしょ}に{記入|きにゅう}しなさい。",
+        "en": "Fill out the form in ballpoint.",
+        "tatoeba_id": 196457
       }
     ]
   },
@@ -20685,9 +20694,10 @@
         "tatoeba_id": 196926
       },
       {
-        "ja": "こんな余計な機能なんでつけたんだろう。",
-        "en": "What did they add this needless function for?",
-        "tatoeba_id": 217306
+        "ja": "その機能は働かなくなるだろう。",
+        "furigana": "その{機能|きのう}は{働|はたら}かなくなるだろう。",
+        "en": "Its mechanism will cease to work.",
+        "tatoeba_id": 211527
       }
     ]
   },
@@ -20830,16 +20840,15 @@
     ],
     "examples": [
       {
-        "ja": "これが彼のたった一つの希望であった。",
-        "furigana": "これが{彼|かれ}のたった{一|ひと}つの{希望|きぼう}であった。",
-        "en": "This was his one and only hope.",
-        "tatoeba_id": 218841
-      },
-      {
         "ja": "あまり希望がない。",
         "furigana": "あまり{希望|きぼう}がない。",
         "en": "There is not much hope.",
         "tatoeba_id": 230333
+      },
+      {
+        "ja": "彼女の希望は良い教師になることです。",
+        "en": "Her wish is to become a good teacher.",
+        "tatoeba_id": 94532
       }
     ]
   },
@@ -21066,14 +21075,15 @@
     ],
     "examples": [
       {
-        "ja": "これはとても奇妙な手紙です。",
-        "en": "This is a very strange letter.",
-        "tatoeba_id": 218566
-      },
-      {
         "ja": "彼女は奇妙な帽子をかぶっていた。",
         "en": "She had a strange hat on.",
         "tatoeba_id": 90604
+      },
+      {
+        "ja": "彼女がそんなことするなんて奇妙だ。",
+        "furigana": "{彼女|かのじょ}がそんなことするなんて{奇妙|きみょう}だ。",
+        "en": "It is strange that she should do such a thing.",
+        "tatoeba_id": 95633
       }
     ]
   },
@@ -21687,10 +21697,10 @@
         "tatoeba_id": 220079
       },
       {
-        "ja": "敷物は音を吸収する。",
-        "furigana": "{敷物|しきもの}は{音|おと}を{吸収|きゅうしゅう}する。",
-        "en": "Rugs absorb sound.",
-        "tatoeba_id": 84908
+        "ja": "彼は新しい思想を吸収した。",
+        "furigana": "{彼|かれ}は{新|あたら}しい{思想|しそう}を{吸収|きゅうしゅう}した。",
+        "en": "He absorbed new ideas.",
+        "tatoeba_id": 103804
       }
     ]
   },
@@ -21830,16 +21840,16 @@
     ],
     "examples": [
       {
-        "ja": "気苦労で彼は急にふけた。",
-        "furigana": "{気苦労|きぐろう}で{彼|かれ}は{急|きゅう}にふけた。",
-        "en": "Care aged him quickly.",
-        "tatoeba_id": 183215
+        "ja": "道は橋のところで急に曲がっています。",
+        "furigana": "{道|みち}は{橋|はし}のところで{急|きゅう}に{曲|ま}がっています。",
+        "en": "The path turns sharply at the bridge.",
+        "tatoeba_id": 123581
       },
       {
-        "ja": "彼は急に居直った。",
-        "furigana": "{彼|かれ}は{急|きゅう}に{居直|いなお}った。",
-        "en": "He changed his attitude suddenly.",
-        "tatoeba_id": 108466
+        "ja": "急に空が曇ってきた。",
+        "furigana": "{急|きゅう}に{空|そら}が{曇|くも}ってきた。",
+        "en": "All of a sudden the sky became overcast.",
+        "tatoeba_id": 182463
       }
     ]
   },
@@ -21936,10 +21946,9 @@
         "tatoeba_id": 195374
       },
       {
-        "ja": "父は器用で何でも修理してしまう。",
-        "furigana": "{父|ちち}は{器用|きよう}で{何|なん}でも{修理|しゅうり}してしまう。",
-        "en": "My father is good with tools and does almost all the repairs.",
-        "tatoeba_id": 84610
+        "ja": "私は二人を同時に愛せるほど器用ではないみたい。",
+        "en": "It looks like I lack the capacity for loving two at the same time.",
+        "tatoeba_id": 3062417
       }
     ]
   },
@@ -22025,9 +22034,10 @@
         "tatoeba_id": 232117
       },
       {
-        "ja": "競技は予定どおりに進行した。",
-        "en": "The athletic meeting went on as scheduled.",
-        "tatoeba_id": 181527
+        "ja": "彼はその競技に参加したがっている。",
+        "furigana": "{彼|かれ}はその{競技|きょうぎ}に{参加|さんか}したがっている。",
+        "en": "He wants to participate in the contest.",
+        "tatoeba_id": 112997
       }
     ]
   },
@@ -22284,9 +22294,10 @@
         "tatoeba_id": 100168
       },
       {
-        "ja": "先生は毎日の練習の大切さを強調した。",
-        "en": "The teacher stressed the importance of daily practice.",
-        "tatoeba_id": 141500
+        "ja": "彼はこの点をおおいに強調した。",
+        "furigana": "{彼|かれ}はこの{点|てん}をおおいに{強調|きょうちょう}した。",
+        "en": "He put great emphasis on this point.",
+        "tatoeba_id": 113723
       }
     ]
   },
@@ -22466,10 +22477,10 @@
         "tatoeba_id": 108364
       },
       {
-        "ja": "私は恐怖で気も狂わんばかりだった。",
-        "furigana": "{私|わたし}は{恐怖|きょうふ}で{気|き}も{狂|くる}わんばかりだった。",
-        "en": "I almost went crazy with fear.",
-        "tatoeba_id": 157615
+        "ja": "その子は何の恐怖も示さなかった。",
+        "furigana": "その{子|こ}は{何|なん}の{恐怖|きょうふ}も{示|しめ}さなかった。",
+        "en": "That boy showed no fear.",
+        "tatoeba_id": 210237
       }
     ]
   },
@@ -22711,15 +22722,16 @@
     ],
     "examples": [
       {
-        "ja": "巨大なタンカーがついに今し方出港した。",
-        "en": "The huge tanker has just left the dock.",
-        "tatoeba_id": 4585667
-      },
-      {
         "ja": "あの飛行船はなんて巨大なんだろう。",
         "furigana": "あの{飛行船|ひこうせん}はなんて{巨大|きょだい}なんだろう。",
         "en": "How huge that airship is!",
         "tatoeba_id": 230480
+      },
+      {
+        "ja": "あの巨大な建物はなんですか。",
+        "furigana": "あの{巨大|きょだい}な{建物|たてもの}はなんですか。",
+        "en": "What is that huge building?",
+        "tatoeba_id": 231093
       }
     ]
   },
@@ -22908,15 +22920,15 @@
     ],
     "examples": [
       {
-        "ja": "私はその犬に肉を２切れやった。",
-        "furigana": "{私|わたし}はその{犬|いぬ}に{肉|にく}を２{切|き}れやった。",
-        "en": "I gave the dog two pieces of meat.",
-        "tatoeba_id": 160196
-      },
-      {
         "ja": "肉は何切れにしましょうか。",
         "en": "How many slices of meat would you like?",
         "tatoeba_id": 122987
+      },
+      {
+        "ja": "切れはずたずたに切り裂かれた。",
+        "furigana": "{切|き}れはずたずたに{切|き}り{裂|さ}かれた。",
+        "en": "The cloth was torn to shreds.",
+        "tatoeba_id": 142112
       }
     ]
   },
@@ -23394,16 +23406,16 @@
     ],
     "examples": [
       {
-        "ja": "映画館内は禁煙です。",
-        "furigana": "{映画館|えいがかん}{内|ない}は{禁煙|きんえん}です。",
-        "en": "Smoking is not permitted in the cinema.",
-        "tatoeba_id": 189287
-      },
-      {
         "ja": "この部屋は禁煙です。",
         "furigana": "この{部屋|へや}は{禁煙|きんえん}です。",
         "en": "Smoking is not allowed in this room.",
         "tatoeba_id": 220004
+      },
+      {
+        "ja": "彼は禁煙した。",
+        "furigana": "{彼|かれ}は{禁煙|きんえん}した。",
+        "en": "He abstained from smoking.",
+        "tatoeba_id": 108270
       }
     ]
   },
@@ -26070,16 +26082,16 @@
     ],
     "examples": [
       {
-        "ja": "３を４に加えると７になる。",
-        "furigana": "３を４に{加|くわ}えると７になる。",
-        "en": "If you add three to four, you get seven.",
-        "tatoeba_id": 235341
-      },
-      {
         "ja": "ビーバーは人に危害を加えることはめったにない。",
         "furigana": "ビーバーは{人|ひと}に{危害|きがい}を{加|くわ}えることはめったにない。",
         "en": "Beavers rarely inflict damage on people.",
         "tatoeba_id": 76474
+      },
+      {
+        "ja": "水を加えてペースト状になるまでかき回しなさい。",
+        "furigana": "{水|みず}を{加|くわ}えてペースト{状|じょう}になるまでかき{回|まわ}しなさい。",
+        "en": "Add water and stir to a paste.",
+        "tatoeba_id": 143709
       }
     ]
   },
@@ -26125,16 +26137,15 @@
     ],
     "examples": [
       {
-        "ja": "このあたりはお詳しいですか。",
-        "furigana": "このあたりはお{詳|くわ}しいですか。",
-        "en": "Are you familiar with this area?",
-        "tatoeba_id": 224025
-      },
-      {
         "ja": "もっと詳しい情報が欲しい。",
         "furigana": "もっと{詳|くわ}しい{情報|じょうほう}が{欲|ほ}しい。",
         "en": "I want more detailed information.",
         "tatoeba_id": 193266
+      },
+      {
+        "ja": "彼は日本の文化に詳しい。",
+        "en": "He is familiar with Japanese culture.",
+        "tatoeba_id": 101465
       }
     ]
   },
@@ -26696,15 +26707,16 @@
     ],
     "examples": [
       {
-        "ja": "彼は私の警告に全く注意を払わなかった。",
-        "en": "He paid no attention to my warning.",
-        "tatoeba_id": 105856
-      },
-      {
         "ja": "彼らは警告に注意を払わなかった。",
         "furigana": "{彼|かれ}らは{警告|けいこく}に{注意|ちゅうい}を{払|はら}わなかった。",
         "en": "They did not regard the warning.",
         "tatoeba_id": 97282
+      },
+      {
+        "ja": "そうするなと警告したではないか。",
+        "furigana": "そうするなと{警告|けいこく}したではないか。",
+        "en": "I warned you not to do so, didn't I?",
+        "tatoeba_id": 213870
       }
     ]
   },
@@ -26936,16 +26948,16 @@
     ],
     "examples": [
       {
-        "ja": "契約はかなりいいかげんなものだった。",
-        "furigana": "{契約|けいやく}はかなりいいかげんなものだった。",
-        "en": "The contract was rather loose.",
-        "tatoeba_id": 176554
-      },
-      {
         "ja": "彼女は本を書くことを契約した。",
         "furigana": "{彼女|かのじょ}は{本|ほん}を{書|か}くことを{契約|けいやく}した。",
         "en": "She is engaged in writing a book.",
         "tatoeba_id": 86677
+      },
+      {
+        "ja": "組合と会社は新しい契約で合意した。",
+        "furigana": "{組合|くみあい}と{会社|かいしゃ}は{新|あたら}しい{契約|けいやく}で{合意|ごうい}した。",
+        "en": "The union and the company have come to terms on a new contract.",
+        "tatoeba_id": 140618
       }
     ]
   },
@@ -27115,16 +27127,15 @@
     ],
     "examples": [
       {
-        "ja": "ラグビーをしているとき、彼はけがをした。",
-        "furigana": "ラグビーをしているとき、{彼|かれ}はけがをした。",
-        "en": "Playing rugby, he got injured.",
-        "tatoeba_id": 192640
-      },
-      {
         "ja": "彼は左手にけがをした。",
         "furigana": "{彼|かれ}は{左手|ひだりて}にけがをした。",
         "en": "He hurt his left hand.",
         "tatoeba_id": 107007
+      },
+      {
+        "ja": "「あいたたたー」「ケガないか？」",
+        "en": "\"Ow-ow-ouch.\" \"Are you alright?\"",
+        "tatoeba_id": 75029
       }
     ]
   },
@@ -27533,9 +27544,10 @@
         "tatoeba_id": 192965
       },
       {
-        "ja": "彼は結局失敗した。",
-        "en": "He failed after all.",
-        "tatoeba_id": 107803
+        "ja": "彼女は結局、電話してこなかった。",
+        "furigana": "{彼女|かのじょ}は{結局|けっきょく}、{電話|でんわ}してこなかった。",
+        "en": "She didn't telephone after all.",
+        "tatoeba_id": 90300
       }
     ]
   },
@@ -27986,9 +27998,10 @@
         "tatoeba_id": 225193
       },
       {
-        "ja": "私は昨日、兄と喧嘩をした。",
-        "en": "I quarrelled with my older brother yesterday.",
-        "tatoeba_id": 156766
+        "ja": "彼らは絶えずけんかばかりしていた。",
+        "furigana": "{彼|かれ}らは{絶|た}えずけんかばかりしていた。",
+        "en": "They were constantly quarreling.",
+        "tatoeba_id": 96708
       }
     ]
   },
@@ -29319,14 +29332,15 @@
     ],
     "examples": [
       {
-        "ja": "そんな高価な本は買えないよ。",
-        "en": "I can't buy a book this expensive.",
-        "tatoeba_id": 204133
-      },
-      {
         "ja": "彼はとても高価な腕時計を持っている。",
         "en": "He has a very expensive watch.",
         "tatoeba_id": 111584
+      },
+      {
+        "ja": "それは高価すぎて私には買えない。",
+        "furigana": "それは{高価|こうか}すぎて{私|わたし}には{買|か}えない。",
+        "en": "It is too expensive for me to buy.",
+        "tatoeba_id": 205204
       }
     ]
   },
@@ -29433,9 +29447,10 @@
         "tatoeba_id": 89204
       },
       {
-        "ja": "私の兄は試験に合格できなかった。",
-        "en": "My brother failed to pass the examination.",
-        "tatoeba_id": 163796
+        "ja": "彼は試験に合格したと信じている。",
+        "furigana": "{彼|かれ}は{試験|しけん}に{合格|ごうかく}したと{信|しん}じている。",
+        "en": "He is believed to have passed the examination.",
+        "tatoeba_id": 105442
       }
     ]
   },
@@ -29466,7 +29481,7 @@
           "barter",
           "substitution",
           "replacement",
-          "clearing (of checks, cheques)"
+          "clearing (of checks)"
         ],
         "pos": [
           "n",
@@ -29673,16 +29688,16 @@
     ],
     "examples": [
       {
-        "ja": "みんなが僕の意見を攻撃した。",
-        "furigana": "みんなが{僕|ぼく}の{意見|いけん}を{攻撃|こうげき}した。",
-        "en": "Everyone attacked my opinion.",
-        "tatoeba_id": 194987
-      },
-      {
         "ja": "急所を除くすべての攻撃を認める。",
         "furigana": "{急所|きゅうしょ}を{除|のぞ}くすべての{攻撃|こうげき}を{認|みと}める。",
         "en": "I'm allowing all attacks except on vital organs.",
         "tatoeba_id": 74593
+      },
+      {
+        "ja": "この国は攻撃を受ける心配がない。",
+        "furigana": "この{国|くに}は{攻撃|こうげき}を{受|う}ける{心配|しんぱい}がない。",
+        "en": "This country is safe from attack.",
+        "tatoeba_id": 221923
       }
     ]
   },
@@ -30454,10 +30469,10 @@
         "tatoeba_id": 106265
       },
       {
-        "ja": "コーチが助言をしてくれた。",
-        "furigana": "コーチが{助言|じょげん}をしてくれた。",
-        "en": "The coach gave me some advice.",
-        "tatoeba_id": 224977
+        "ja": "彼女はテニスが好きで、テニスのコーチになった。",
+        "furigana": "{彼女|かのじょ}はテニスが{好|す}きで、テニスのコーチになった。",
+        "en": "She liked tennis and became a tennis coach.",
+        "tatoeba_id": 92068
       }
     ]
   },
@@ -31365,10 +31380,10 @@
         "tatoeba_id": 101354
       },
       {
-        "ja": "できるだけ早くお越しください。",
-        "furigana": "できるだけ{早|はや}くお{越|こ}しください。",
-        "en": "Please come as soon as possible.",
-        "tatoeba_id": 10571234
+        "ja": "彼が近所に越してきた。",
+        "furigana": "{彼|かれ}が{近所|きんじょ}に{越|こ}してきた。",
+        "en": "He moved into my neighborhood.",
+        "tatoeba_id": 120461
       }
     ]
   },
@@ -31550,10 +31565,10 @@
         "tatoeba_id": 160561
       },
       {
-        "ja": "右腕を骨折したようです。",
-        "furigana": "{右腕|みぎうで}を{骨折|こっせつ}したようです。",
-        "en": "I think my right arm is broken.",
-        "tatoeba_id": 189891
+        "ja": "スキーをしたら、足を骨折したんだ。",
+        "furigana": "スキーをしたら、{足|あし}を{骨折|こっせつ}したんだ。",
+        "en": "I broke my leg skiing.",
+        "tatoeba_id": 76666
       }
     ]
   },
@@ -31630,15 +31645,15 @@
     ],
     "examples": [
       {
-        "ja": "食習慣は国により異なる。",
-        "furigana": "{食習慣|しょくしゅうかん}は{国|くに}により{異|こと}なる。",
-        "en": "Eating habits differ from country to country.",
-        "tatoeba_id": 145807
-      },
-      {
         "ja": "彼らの意見は私のとは異なっている。",
         "en": "Their opinions differ from mine.",
         "tatoeba_id": 98559
+      },
+      {
+        "ja": "私たちの性格はまったく異なる。",
+        "furigana": "{私|わたし}たちの{性格|せいかく}はまったく{異|こと}なる。",
+        "en": "Our characters are completely different.",
+        "tatoeba_id": 166918
       }
     ]
   },
@@ -31742,15 +31757,14 @@
     ],
     "examples": [
       {
-        "ja": "なぜ彼の申し出を断ったのですか。",
-        "furigana": "なぜ{彼|かれ}の{申|もう}し{出|で}を{断|ことわ}ったのですか。",
-        "en": "Why did you turn down his offer?",
-        "tatoeba_id": 199149
-      },
-      {
         "ja": "彼女は彼の招待を断った。",
         "en": "She turned down his invitation.",
         "tatoeba_id": 87297
+      },
+      {
+        "ja": "予め断りますが、今日のブログは面白くないよ～。",
+        "en": "Just to warn you in advance, today's blog is no fun.",
+        "tatoeba_id": 75677
       }
     ]
   },
@@ -32047,7 +32061,7 @@
       },
       {
         "glosses": [
-          "small theatre (theater)",
+          "small theater",
           "temporary playhouse",
           "circus tent",
           "booth"
@@ -32285,10 +32299,10 @@
         "tatoeba_id": 227533
       },
       {
-        "ja": "彼はその男を殺した。",
-        "furigana": "{彼|かれ}はその{男|おとこ}を{殺|ころ}した。",
-        "en": "He killed him.",
-        "tatoeba_id": 112547
+        "ja": "彼女は息を殺した。",
+        "furigana": "{彼女|かのじょ}は{息|いき}を{殺|ころ}した。",
+        "en": "She held her breath.",
+        "tatoeba_id": 88150
       }
     ]
   },
@@ -32506,16 +32520,16 @@
     ],
     "examples": [
       {
-        "ja": "その道は車で混雑している。",
-        "furigana": "その{道|みち}は{車|くるま}で{混雑|こんざつ}している。",
-        "en": "The roads are jammed with cars.",
-        "tatoeba_id": 207425
-      },
-      {
         "ja": "その電車は人々で混雑していた。",
         "furigana": "その{電車|でんしゃ}は{人々|ひとびと}で{混雑|こんざつ}していた。",
         "en": "The train was crowded with people.",
         "tatoeba_id": 207574
+      },
+      {
+        "ja": "その列車は高校生で混雑していた。",
+        "furigana": "その{列車|れっしゃ}は{高校生|こうこうせい}で{混雑|こんざつ}していた。",
+        "en": "The train was crowded with high school students.",
+        "tatoeba_id": 206184
       }
     ]
   },
@@ -32947,10 +32961,10 @@
         "tatoeba_id": 1336459
       },
       {
-        "ja": "サービスが悪かったのでクレームをつけた。",
-        "furigana": "サービスが{悪|わる}かったのでクレームをつけた。",
-        "en": "We complained about the poor service.",
-        "tatoeba_id": 216892
+        "ja": "あの店はサービスが良い。",
+        "furigana": "あの{店|みせ}はサービスが{良|よ}い。",
+        "en": "That store gives good service.",
+        "tatoeba_id": 230537
       }
     ]
   },
@@ -33258,10 +33272,10 @@
         "tatoeba_id": 218403
       },
       {
-        "ja": "私は最低２マイルは歩ける。",
-        "furigana": "{私|わたし}は{最低|さいてい}２マイルは{歩|ある}ける。",
-        "en": "I can walk at least two miles.",
-        "tatoeba_id": 162261
+        "ja": "私のボスは最低なやつだ。",
+        "furigana": "{私|わたし}のボスは{最低|さいてい}なやつだ。",
+        "en": "My boss is a jerk.",
+        "tatoeba_id": 6849933
       }
     ]
   },
@@ -34125,9 +34139,9 @@
         "tatoeba_id": 155359
       },
       {
-        "ja": "あなたはいやな経験を避けるかもしれない。",
-        "en": "You might avoid an unpleasant experience.",
-        "tatoeba_id": 232798
+        "ja": "巧みな外交は戦争を避ける助けとなる。",
+        "en": "Skillful diplomacy helps to avert war.",
+        "tatoeba_id": 173715
       }
     ]
   },
@@ -34685,10 +34699,10 @@
         "tatoeba_id": 160868
       },
       {
-        "ja": "ほんの一寝入りしたら、さっぱりした。",
-        "furigana": "ほんの{一寝入|ひとねい}りしたら、さっぱりした。",
-        "en": "Just a spot of shut-eye has already refreshed my mind.",
-        "tatoeba_id": 195874
+        "ja": "彼女はさっぱりした服装をしている。",
+        "furigana": "{彼女|かのじょ}はさっぱりした{服装|ふくそう}をしている。",
+        "en": "She is neatly dressed.",
+        "tatoeba_id": 92833
       }
     ]
   },
@@ -34906,9 +34920,10 @@
         "tatoeba_id": 123511
       },
       {
-        "ja": "庭には様々な花が咲き乱れていた。",
-        "en": "The garden was a riot of color.",
-        "tatoeba_id": 125517
+        "ja": "私はさまざまな困難を経験した。",
+        "furigana": "{私|わたし}はさまざまな{困難|こんなん}を{経験|けいけん}した。",
+        "en": "I went through a lot of trouble.",
+        "tatoeba_id": 160657
       }
     ]
   },
@@ -35421,10 +35436,10 @@
         "tatoeba_id": 124393
       },
       {
-        "ja": "古き良き時代は去って、二度ともどってこない。",
-        "furigana": "{古|ふる}き{良|よ}き{時代|じだい}は{去|さ}って、{二度|にど}ともどってこない。",
-        "en": "The good old days have gone, never to return.",
-        "tatoeba_id": 174604
+        "ja": "雪は解け去った。",
+        "furigana": "{雪|ゆき}は{解|と}け{去|さ}った。",
+        "en": "The snow has melted away.",
+        "tatoeba_id": 141971
       }
     ]
   },
@@ -35501,16 +35516,16 @@
     ],
     "examples": [
       {
-        "ja": "あなたは競技に参加しましたか。",
-        "furigana": "あなたは{競技|きょうぎ}に{参加|さんか}しましたか。",
-        "en": "Did you take part in the game?",
-        "tatoeba_id": 232117
-      },
-      {
         "ja": "彼女は美人コンテストに参加した。",
         "furigana": "{彼女|かのじょ}は{美人|びじん}コンテストに{参加|さんか}した。",
         "en": "She participated in the beauty contest.",
         "tatoeba_id": 87076
+      },
+      {
+        "ja": "彼らはその計画にも参加している。",
+        "furigana": "{彼|かれ}らはその{計画|けいかく}にも{参加|さんか}している。",
+        "en": "They are concerned with the project also.",
+        "tatoeba_id": 97965
       }
     ]
   },
@@ -36395,16 +36410,15 @@
     ],
     "examples": [
       {
-        "ja": "光が刺激となって花が咲く。",
-        "furigana": "{光|ひかり}が{刺激|しげき}となって{花|はな}が{咲|さ}く。",
-        "en": "Light is the stimulus that causes a flower to open.",
-        "tatoeba_id": 174090
-      },
-      {
         "ja": "金利が低下したことが自動車の市場を刺激した。",
         "furigana": "{金利|きんり}が{低下|ていか}したことが{自動車|じどうしゃ}の{市場|しじょう}を{刺激|しげき}した。",
         "en": "Falling interest rates have stimulated the automobile market.",
         "tatoeba_id": 179606
+      },
+      {
+        "ja": "昇進がより一層働く刺激となった。",
+        "en": "Promotion was an incentive to harder work.",
+        "tatoeba_id": 146435
       }
     ]
   },
@@ -37090,16 +37104,16 @@
     ],
     "examples": [
       {
-        "ja": "空港に着き次第、電話します。",
-        "furigana": "{空港|くうこう}に{着|つ}き{次第|しだい}、{電話|でんわ}します。",
-        "en": "I'll phone you as soon as I get to the airport.",
-        "tatoeba_id": 179349
-      },
-      {
         "ja": "決まり次第教えてください。",
         "furigana": "{決|き}まり{次第|しだい}{教|おし}えてください。",
         "en": "Please let me know as soon as it's decided.",
         "tatoeba_id": 175922
+      },
+      {
+        "ja": "こういう次第だ。",
+        "furigana": "こういう{次第|しだい}だ。",
+        "en": "This is how it stands.",
+        "tatoeba_id": 225047
       }
     ]
   },
@@ -37468,16 +37482,16 @@
     ],
     "examples": [
       {
-        "ja": "私は動物に実験を行った。",
-        "furigana": "{私|わたし}は{動物|どうぶつ}に{実験|じっけん}を{行|おこな}った。",
-        "en": "I experimented on animals.",
-        "tatoeba_id": 154828
-      },
-      {
         "ja": "この実験では不注意は許されない。",
         "furigana": "この{実験|じっけん}では{不注意|ふちゅうい}は{許|ゆる}されない。",
         "en": "You can't afford to be careless in this experiment.",
         "tatoeba_id": 221477
+      },
+      {
+        "ja": "彼らは化学の新しい実験をした。",
+        "furigana": "{彼|かれ}らは{化学|かがく}の{新|あたら}しい{実験|じっけん}をした。",
+        "en": "They carried out a new experiment in chemistry.",
+        "tatoeba_id": 97486
       }
     ]
   },
@@ -37706,16 +37720,16 @@
     ],
     "examples": [
       {
-        "ja": "その計画は実施された。",
-        "furigana": "その{計画|けいかく}は{実施|じっし}された。",
-        "en": "The plan was put into operation.",
-        "tatoeba_id": 211243
-      },
-      {
         "ja": "新しい税制は、来年から実施される。",
         "furigana": "{新|あたら}しい{税制|ぜいせい}は、{来年|らいねん}から{実施|じっし}される。",
         "en": "The new tax system comes into effect next year.",
         "tatoeba_id": 145361
+      },
+      {
+        "ja": "私はこの計画を実施するつもりです。",
+        "furigana": "{私|わたし}はこの{計画|けいかく}を{実施|じっし}するつもりです。",
+        "en": "I'm going to carry out this plan.",
+        "tatoeba_id": 160930
       }
     ]
   },
@@ -37829,14 +37843,15 @@
     ],
     "examples": [
       {
-        "ja": "今日は実によい天気だ。",
-        "en": "It is truly a nice day today.",
-        "tatoeba_id": 171608
-      },
-      {
         "ja": "彼女は実にいい子だ。",
         "en": "She's a really nice girl.",
         "tatoeba_id": 88916
+      },
+      {
+        "ja": "世界には実に多くの種族がいます。",
+        "furigana": "{世界|せかい}には{実|じつ}に{多|おお}くの{種族|しゅぞく}がいます。",
+        "en": "There are quite a lot of tribes in the world.",
+        "tatoeba_id": 143445
       }
     ]
   },
@@ -37874,16 +37889,16 @@
     ],
     "examples": [
       {
-        "ja": "実はそれはただのうわさだったよ。",
-        "furigana": "{実|じつ}はそれはただのうわさだったよ。",
-        "en": "Actually, it was just a rumour.",
-        "tatoeba_id": 149465
-      },
-      {
         "ja": "実はお願いがあるのです。",
         "furigana": "{実|じつ}はお{願|ねが}いがあるのです。",
         "en": "Actually, I have a favor to ask of you.",
         "tatoeba_id": 149476
+      },
+      {
+        "ja": "実は彼女はうそをついていたのだ。",
+        "furigana": "{実|じつ}は{彼女|かのじょ}はうそをついていたのだ。",
+        "en": "The fact is that she lied.",
+        "tatoeba_id": 149433
       }
     ]
   },
@@ -38441,15 +38456,15 @@
     ],
     "examples": [
       {
-        "ja": "クレジットカードで支払いたいのですが。",
-        "furigana": "クレジットカードで{支払|しはら}いたいのですが。",
-        "en": "I'd like to pay by credit card.",
-        "tatoeba_id": 225436
-      },
-      {
         "ja": "私はその本に３ドル支払った。",
         "en": "I paid 3 dollars for the book.",
         "tatoeba_id": 159872
+      },
+      {
+        "ja": "彼女はまさしく支払わされたのだ。",
+        "furigana": "{彼女|かのじょ}はまさしく{支払|しはら}わされたのだ。",
+        "en": "She was jolly well made to pay.",
+        "tatoeba_id": 91507
       }
     ]
   },
@@ -38942,15 +38957,15 @@
     ],
     "examples": [
       {
-        "ja": "広告費はこの会社の経費の約７％を占めている。",
-        "furigana": "{広告費|こうこくひ}はこの{会社|かいしゃ}の{経費|けいひ}の{約|やく}７％を{占|し}めている。",
-        "en": "Advertising makes up about 7% of this company's expenses.",
-        "tatoeba_id": 173622
-      },
-      {
         "ja": "彼は会社で重要な地位を占めている。",
         "en": "He occupies a prominent position in the firm.",
         "tatoeba_id": 109067
+      },
+      {
+        "ja": "漁夫の利を占める。",
+        "furigana": "{漁夫|ぎょふ}の{利|り}を{占|し}める。",
+        "en": "A third party makes off with the profits.",
+        "tatoeba_id": 182132
       }
     ]
   },
@@ -39450,16 +39465,16 @@
     ],
     "examples": [
       {
-        "ja": "私たちはみな収穫の手伝いをした。",
-        "furigana": "{私|わたし}たちはみな{収穫|しゅうかく}の{手伝|てつだ}いをした。",
-        "en": "We all helped with the harvest.",
-        "tatoeba_id": 166186
-      },
-      {
         "ja": "今年はよい収穫を期待している。",
         "furigana": "{今年|ことし}はよい{収穫|しゅうかく}を{期待|きたい}している。",
         "en": "We're expecting a good harvest this year.",
         "tatoeba_id": 171337
+      },
+      {
+        "ja": "私たちはみな収穫の手伝いをした。",
+        "furigana": "{私|わたし}たちはみな{収穫|しゅうかく}の{手伝|てつだ}いをした。",
+        "en": "We all helped with the harvest.",
+        "tatoeba_id": 166186
       }
     ]
   },
@@ -39982,16 +39997,15 @@
     ],
     "examples": [
       {
-        "ja": "私は読書に集中していた。",
-        "furigana": "{私|わたし}は{読書|どくしょ}に{集中|しゅうちゅう}していた。",
-        "en": "I was concentrating on reading.",
-        "tatoeba_id": 154790
-      },
-      {
         "ja": "彼は勉強に集中した。",
         "furigana": "{彼|かれ}は{勉強|べんきょう}に{集中|しゅうちゅう}した。",
         "en": "He concentrated on his studies.",
         "tatoeba_id": 100122
+      },
+      {
+        "ja": "彼の仕事の大半が都市部に集中している。",
+        "en": "The bulk of his work is in the urban area.",
+        "tatoeba_id": 117246
       }
     ]
   },
@@ -40309,10 +40323,10 @@
         "tatoeba_id": 148539
       },
       {
-        "ja": "その医者が手術を行った。",
-        "furigana": "その{医者|いしゃ}が{手術|しゅじゅつ}を{行|おこな}った。",
-        "en": "The doctor performed the operation.",
-        "tatoeba_id": 212357
+        "ja": "父は手術をしてから体調が良い。",
+        "furigana": "{父|ちち}は{手術|しゅじゅつ}をしてから{体調|たいちょう}が{良|よ}い。",
+        "en": "My father has been in good shape since his operation.",
+        "tatoeba_id": 84449
       }
     ]
   },
@@ -41395,15 +41409,15 @@
     ],
     "examples": [
       {
-        "ja": "彼は商用で上京した。",
-        "furigana": "{彼|かれ}は{商用|しょうよう}で{上京|じょうきょう}した。",
-        "en": "He came up to Tokyo on business.",
-        "tatoeba_id": 104178
-      },
-      {
         "ja": "彼女は１８歳のときに上京した。",
         "en": "She came up to Tokyo at eighteen.",
         "tatoeba_id": 93629
+      },
+      {
+        "ja": "高校を出るとすぐ、私は上京した。",
+        "furigana": "{高校|こうこう}を{出|で}るとすぐ、{私|わたし}は{上京|じょうきょう}した。",
+        "en": "On leaving high school, I went to Tokyo.",
+        "tatoeba_id": 173210
       }
     ]
   },
@@ -41827,16 +41841,16 @@
     ],
     "examples": [
       {
-        "ja": "新しい困難が生じた。",
-        "furigana": "{新|あたら}しい{困難|こんなん}が{生|しょう}じた。",
-        "en": "A new difficulty has arisen.",
-        "tatoeba_id": 145413
-      },
-      {
         "ja": "事故は不注意から生じる。",
         "furigana": "{事故|じこ}は{不注意|ふちゅうい}から{生|しょう}じる。",
         "en": "Accidents arise from carelessness.",
         "tatoeba_id": 150815
+      },
+      {
+        "ja": "病気はしばしば飲みすぎから生じる。",
+        "furigana": "{病気|びょうき}はしばしば{飲|の}みすぎから{生|しょう}じる。",
+        "en": "Illness often results from drinking too much.",
+        "tatoeba_id": 85255
       }
     ]
   },
@@ -41928,15 +41942,15 @@
     ],
     "examples": [
       {
-        "ja": "彼の英語は著しく上達した。",
-        "furigana": "{彼|かれ}の{英語|えいご}は{著|いちじる}しく{上達|じょうたつ}した。",
-        "en": "He made remarkable progress in English.",
-        "tatoeba_id": 118099
-      },
-      {
         "ja": "君の英語は上達している。",
         "en": "Your English is improving.",
         "tatoeba_id": 178457
+      },
+      {
+        "ja": "彼もやがて英語が上達するであろう。",
+        "furigana": "{彼|かれ}もやがて{英語|えいご}が{上達|じょうたつ}するであろう。",
+        "en": "His English will improve in the course of time.",
+        "tatoeba_id": 98798
       }
     ]
   },
@@ -42530,16 +42544,16 @@
     ],
     "examples": [
       {
-        "ja": "私が間違っていない事を証明しよう。",
-        "furigana": "{私|わたし}が{間違|まちが}っていない{事|こと}を{証明|しょうめい}しよう。",
-        "en": "I'll show you that I am right.",
-        "tatoeba_id": 167829
-      },
-      {
         "ja": "それを証明できますか？",
         "furigana": "それを{証明|しょうめい}できますか？",
         "en": "Can you prove it?",
         "tatoeba_id": 204560
+      },
+      {
+        "ja": "私が間違っていない事を証明しよう。",
+        "furigana": "{私|わたし}が{間違|まちが}っていない{事|こと}を{証明|しょうめい}しよう。",
+        "en": "I'll show you that I am right.",
+        "tatoeba_id": 167829
       }
     ]
   },
@@ -43170,16 +43184,16 @@
     ],
     "examples": [
       {
-        "ja": "父は徐々に回復しています。",
-        "furigana": "{父|ちち}は{徐々|じょじょ}に{回復|かいふく}しています。",
-        "en": "My father is getting better by degrees.",
-        "tatoeba_id": 84442
-      },
-      {
         "ja": "列車は徐々にスピードを上げた。",
         "furigana": "{列車|れっしゃ}は{徐々|じょじょ}にスピードを{上|あ}げた。",
         "en": "The train gained speed gradually.",
         "tatoeba_id": 77484
+      },
+      {
+        "ja": "彼は徐々に父を愛するようになった。",
+        "furigana": "{彼|かれ}は{徐々|じょじょ}に{父|ちち}を{愛|あい}するようになった。",
+        "en": "He gradually came to love his father.",
+        "tatoeba_id": 104214
       }
     ]
   },
@@ -43674,10 +43688,10 @@
         "tatoeba_id": 102433
       },
       {
-        "ja": "４０％以上の生徒が大学に進学する。",
-        "furigana": "４０％{以上|いじょう}の{生徒|せいと}が{大学|だいがく}に{進学|しんがく}する。",
-        "en": "More than 40 percent of students go on to university.",
-        "tatoeba_id": 235251
+        "ja": "４０％もの生徒が大学に進学する。",
+        "furigana": "４０％もの{生徒|せいと}が{大学|だいがく}に{進学|しんがく}する。",
+        "en": "No less than 40 percent of students go on to university.",
+        "tatoeba_id": 235250
       }
     ]
   },
@@ -43867,10 +43881,10 @@
         "tatoeba_id": 145720
       },
       {
-        "ja": "青はすすめの信号です。",
-        "furigana": "{青|あお}はすすめの{信号|しんごう}です。",
-        "en": "The green light is the \"go\" signal.",
-        "tatoeba_id": 142581
+        "ja": "信号が赤になった。",
+        "furigana": "{信号|しんごう}が{赤|あか}になった。",
+        "en": "The traffic light changed to red.",
+        "tatoeba_id": 145716
       }
     ]
   },
@@ -44468,9 +44482,10 @@
         "tatoeba_id": 160125
       },
       {
-        "ja": "彼一人だけ余る、だから審判させよう。",
-        "en": "He's an odd man; so we'll have him referee.",
-        "tatoeba_id": 95758
+        "ja": "審判は試合を終わらせるために笛を吹いた。",
+        "furigana": "{審判|しんぱん}は{試合|しあい}を{終|お}わらせるために{笛|ふえ}を{吹|ふ}いた。",
+        "en": "The referee blew his whistle to end the match.",
+        "tatoeba_id": 145617
       }
     ]
   },
@@ -45026,9 +45041,10 @@
         "tatoeba_id": 105937
       },
       {
-        "ja": "私達は彼を議長に推薦した。",
-        "en": "We recommended him as chairman.",
-        "tatoeba_id": 151321
+        "ja": "ゲイのクラブを推薦してください。",
+        "furigana": "ゲイのクラブを{推薦|すいせん}してください。",
+        "en": "Where can I find a good gay club?",
+        "tatoeba_id": 225332
       }
     ]
   },
@@ -45589,15 +45605,14 @@
     ],
     "examples": [
       {
-        "ja": "とても寒いからスケートが出来るよ。",
-        "furigana": "とても{寒|さむ}いからスケートが{出来|でき}るよ。",
-        "en": "It's cold enough to skate.",
-        "tatoeba_id": 200628
-      },
-      {
         "ja": "私はスケートをしに湖に行った。",
         "en": "I went skating on the lake.",
         "tatoeba_id": 160532
+      },
+      {
+        "ja": "スケートはとてもおもしろかった。",
+        "en": "We had a lot of fun skating.",
+        "tatoeba_id": 214743
       }
     ]
   },
@@ -46018,10 +46033,10 @@
         "tatoeba_id": 84523
       },
       {
-        "ja": "これは先生が私にすすめてくださった本です。",
-        "furigana": "これは{先生|せんせい}が{私|わたし}にすすめてくださった{本|ほん}です。",
-        "en": "This is the book that my teacher recommended to me.",
-        "tatoeba_id": 218233
+        "ja": "彼は早く出発することを勧めた。",
+        "furigana": "{彼|かれ}は{早|はや}く{出発|しゅっぱつ}することを{勧|すす}めた。",
+        "en": "He advised an early start.",
+        "tatoeba_id": 102867
       }
     ]
   },
@@ -46389,10 +46404,10 @@
         "tatoeba_id": 219721
       },
       {
-        "ja": "この一週間ずっとよい天気です。",
-        "furigana": "この{一週間|いっしゅうかん}ずっとよい{天気|てんき}です。",
-        "en": "It has been fine for a week.",
-        "tatoeba_id": 222952
+        "ja": "２時からずっと君を待っている。",
+        "furigana": "２{時|じ}からずっと{君|きみ}を{待|ま}っている。",
+        "en": "I've been waiting for you since two o'clock.",
+        "tatoeba_id": 235500
       }
     ]
   },
@@ -47726,10 +47741,10 @@
         "tatoeba_id": 113285
       },
       {
-        "ja": "狭い部屋をせいぜい広く使った。",
-        "furigana": "{狭|せま}い{部屋|へや}をせいぜい{広|ひろ}く{使|つか}った。",
-        "en": "I made the best of my small room.",
-        "tatoeba_id": 180098
+        "ja": "せいぜい自分の能力を活用しなさい。",
+        "furigana": "せいぜい{自分|じぶん}の{能力|のうりょく}を{活用|かつよう}しなさい。",
+        "en": "You should make the most of your ability.",
+        "tatoeba_id": 214076
       }
     ]
   },
@@ -48807,15 +48822,16 @@
     ],
     "examples": [
       {
-        "ja": "すぐにテーブルをセットしなさい。",
-        "en": "Set the table at once.",
-        "tatoeba_id": 214939
-      },
-      {
         "ja": "目覚ましを７時にセットしよう。",
         "furigana": "{目覚|めざ}ましを７{時|じ}にセットしよう。",
         "en": "I'll set the alarm for seven o'clock.",
         "tatoeba_id": 79909
+      },
+      {
+        "ja": "洗髪とセットの予約をしたいのですが。",
+        "furigana": "{洗髪|せんぱつ}とセットの{予約|よやく}をしたいのですが。",
+        "en": "I'd like to make an appointment for a shampoo and a set.",
+        "tatoeba_id": 141199
       }
     ]
   },
@@ -48862,9 +48878,10 @@
         "tatoeba_id": 209631
       },
       {
-        "ja": "諸設備の費用は払っていただきます。",
-        "en": "You have to pay for utilities.",
-        "tatoeba_id": 147390
+        "ja": "そのホテルは設備がよい。",
+        "furigana": "そのホテルは{設備|せつび}がよい。",
+        "en": "The hotel has good accommodation.",
+        "tatoeba_id": 212597
       }
     ]
   },
@@ -49135,15 +49152,16 @@
     ],
     "examples": [
       {
-        "ja": "全新聞がその事件を大きく取り上げた。",
-        "en": "All the papers featured the case.",
-        "tatoeba_id": 140800
-      },
-      {
         "ja": "その辞書は全２巻です。",
         "furigana": "その{辞書|じしょ}は{全|ぜん}２{巻|かん}です。",
         "en": "The dictionary comes in two volumes.",
         "tatoeba_id": 209680
+      },
+      {
+        "ja": "彼は仕事で全エネルギーを使い切った。",
+        "furigana": "{彼|かれ}は{仕事|しごと}で{全|ぜん}エネルギーを{使|つか}い{切|き}った。",
+        "en": "The task absorbed all his energies.",
+        "tatoeba_id": 106660
       }
     ]
   },
@@ -49433,16 +49451,16 @@
     ],
     "examples": [
       {
-        "ja": "彼らは川まで前進した。",
-        "furigana": "{彼|かれ}らは{川|かわ}まで{前進|ぜんしん}した。",
-        "en": "They advanced to the river.",
-        "tatoeba_id": 237381
-      },
-      {
         "ja": "彼は前進も後退もすまいと決めた。",
         "furigana": "{彼|かれ}は{前進|ぜんしん}も{後退|こうたい}もすまいと{決|き}めた。",
         "en": "He decided neither to advance nor to retreat.",
         "tatoeba_id": 102975
+      },
+      {
+        "ja": "前進しないことは後退につながる。",
+        "furigana": "{前進|ぜんしん}しないことは{後退|こうたい}につながる。",
+        "en": "Not to advance is to go back.",
+        "tatoeba_id": 140942
       }
     ]
   },
@@ -50193,16 +50211,16 @@
     ],
     "examples": [
       {
-        "ja": "そこで私は自分の計画を断念した。",
-        "furigana": "そこで{私|わたし}は{自分|じぶん}の{計画|けいかく}を{断念|だんねん}した。",
-        "en": "Accordingly I gave up my plans.",
-        "tatoeba_id": 213718
-      },
-      {
         "ja": "そこで他人との相互作用が大切になる。",
         "furigana": "そこで{他人|たにん}との{相互作用|そうごさよう}が{大切|たいせつ}になる。",
         "en": "Then interaction with others becomes important.",
         "tatoeba_id": 213715
+      },
+      {
+        "ja": "そして、そこでその男は入ってきました。",
+        "furigana": "そして、そこでその{男|おとこ}は{入|はい}ってきました。",
+        "en": "And so the man came in.",
+        "tatoeba_id": 213552
       }
     ]
   },
@@ -50229,8 +50247,10 @@
     "senses": [
       {
         "glosses": [
-          "organization",
-          "organisation",
+          "(an) organization",
+          "(an) organisation",
+          "organized group",
+          "organised group",
           "formation"
         ],
         "pos": [
@@ -51278,15 +51298,16 @@
     ],
     "examples": [
       {
-        "ja": "その暴風雨は大損害をもたらした。",
-        "en": "The storm brought heavy losses.",
-        "tatoeba_id": 206725
-      },
-      {
         "ja": "彼女はその損害でジョンを非難した。",
         "furigana": "{彼女|かのじょ}はその{損害|そんがい}でジョンを{非難|ひなん}した。",
         "en": "She blamed the damage on John.",
         "tatoeba_id": 92392
+      },
+      {
+        "ja": "ビルが損害に対し責めを負った。",
+        "furigana": "ビルが{損害|そんがい}に{対|たい}し{責|せ}めを{負|お}った。",
+        "en": "Bill took the blame for the loss.",
+        "tatoeba_id": 139437
       }
     ]
   },
@@ -51416,15 +51437,16 @@
     ],
     "examples": [
       {
-        "ja": "私は君の判断を尊重する。",
-        "en": "I defer to your judgement.",
-        "tatoeba_id": 157413
-      },
-      {
         "ja": "少数意見も尊重しなければならない。",
         "furigana": "{少数意見|しょうすういけん}も{尊重|そんちょう}しなければならない。",
         "en": "You must also respect the opinions of the minority.",
         "tatoeba_id": 146647
+      },
+      {
+        "ja": "彼女は他人の意見を尊重する。",
+        "furigana": "{彼女|かのじょ}は{他人|たにん}の{意見|いけん}を{尊重|そんちょう}する。",
+        "en": "She thinks much of others' opinions.",
+        "tatoeba_id": 88078
       }
     ]
   },
@@ -52170,10 +52192,9 @@
         "tatoeba_id": 92877
       },
       {
-        "ja": "この小説は退屈だ。",
-        "furigana": "この{小説|しょうせつ}は{退屈|たいくつ}だ。",
-        "en": "This novel bores me.",
-        "tatoeba_id": 221152
+        "ja": "カクテルパーティーは退屈なときもある。",
+        "en": "Cocktail parties can be boring.",
+        "tatoeba_id": 226429
       }
     ]
   },
@@ -53046,16 +53067,15 @@
     ],
     "examples": [
       {
-        "ja": "あの山の頂上は平らだ。",
-        "furigana": "あの{山|やま}の{頂上|ちょうじょう}は{平|たい}らだ。",
-        "en": "The top of that mountain is flat.",
-        "tatoeba_id": 230999
-      },
-      {
         "ja": "その表面は鏡のように平らだった。",
         "furigana": "その{表面|ひょうめん}は{鏡|かがみ}のように{平|たい}らだった。",
         "en": "Its surface was as flat as a mirror.",
         "tatoeba_id": 206841
+      },
+      {
+        "ja": "どうぞ、お平らに。",
+        "en": "Please relax your sitting position and feel free to stretch your legs.",
+        "tatoeba_id": 347237
       }
     ]
   },
@@ -53110,15 +53130,14 @@
     ],
     "examples": [
       {
-        "ja": "彼は父親の代理をした。",
-        "furigana": "{彼|かれ}は{父親|ちちおや}の{代理|だいり}をした。",
-        "en": "He substituted for his father.",
-        "tatoeba_id": 100338
-      },
-      {
         "ja": "私が不在の時は彼が私の代理です。",
         "en": "He will be my deputy while I am away.",
         "tatoeba_id": 167442
+      },
+      {
+        "ja": "留守の間私の代理をしていただけますか。",
+        "en": "Could you act for me while I'm out?",
+        "tatoeba_id": 78234
       }
     ]
   },
@@ -53344,15 +53363,16 @@
     ],
     "examples": [
       {
-        "ja": "だが、ビルは「バナナ」と言った。",
-        "en": "However, Bill said \"banana.\"",
-        "tatoeba_id": 203847
-      },
-      {
         "ja": "だがすでに、賽は投げられた。",
         "furigana": "だがすでに、{賽|さい}は{投|な}げられた。",
         "en": "However, the die had already been cast.",
         "tatoeba_id": 74595
+      },
+      {
+        "ja": "あなたに手紙を書くつもりだったのだが。",
+        "furigana": "あなたに{手紙|てがみ}を{書|か}くつもりだったのだが。",
+        "en": "I meant to have written to you.",
+        "tatoeba_id": 233678
       }
     ]
   },
@@ -53703,10 +53723,10 @@
         "tatoeba_id": 152259
       },
       {
-        "ja": "教育は人格の形成を助ける。",
-        "furigana": "{教育|きょういく}は{人格|じんかく}の{形成|けいせい}を{助|たす}ける。",
-        "en": "Education helps to mold character.",
-        "tatoeba_id": 180340
+        "ja": "ワインは消化を助ける。",
+        "furigana": "ワインは{消化|しょうか}を{助|たす}ける。",
+        "en": "Wine helps digest food.",
+        "tatoeba_id": 192065
       }
     ]
   },
@@ -55495,10 +55515,10 @@
         "tatoeba_id": 111994
       },
       {
-        "ja": "通りを歩いていたとき、私はたまたま旧友に出会った。",
-        "furigana": "{通|とお}りを{歩|ある}いていたとき、{私|わたし}はたまたま{旧友|きゅうゆう}に{出会|であ}った。",
-        "en": "Walking along the street, I happened to meet my old friend.",
-        "tatoeba_id": 125599
+        "ja": "私はたまたま駅で先生に出会った。",
+        "furigana": "{私|わたし}はたまたま{駅|えき}で{先生|せんせい}に{出会|であ}った。",
+        "en": "It happened that I saw my teacher at the station.",
+        "tatoeba_id": 159541
       }
     ]
   },
@@ -55569,16 +55589,16 @@
     ],
     "examples": [
       {
-        "ja": "あのカメラが欲しくてたまらない。",
-        "furigana": "あのカメラが{欲|ほ}しくてたまらない。",
-        "en": "I'm dying for that camera.",
-        "tatoeba_id": 231351
-      },
-      {
         "ja": "冷えたビールがあればたまらないね。",
         "furigana": "{冷|ひ}えたビールがあればたまらないね。",
         "en": "A cold beer would hit the spot!",
         "tatoeba_id": 77675
+      },
+      {
+        "ja": "母に会いたくてたまらない。",
+        "furigana": "{母|はは}に{会|あ}いたくてたまらない。",
+        "en": "I'm dying to see my mother.",
+        "tatoeba_id": 83131
       }
     ]
   },
@@ -55712,9 +55732,10 @@
         "tatoeba_id": 112621
       },
       {
-        "ja": "もう一度試したが失敗しただけだった。",
-        "en": "I tried it again, only to fail.",
-        "tatoeba_id": 194297
+        "ja": "おいしいよ。試してみるべきだよ。",
+        "furigana": "おいしいよ。{試|ため}してみるべきだよ。",
+        "en": "It's good. You should try it.",
+        "tatoeba_id": 227838
       }
     ]
   },
@@ -55851,10 +55872,10 @@
         "tatoeba_id": 137114
       },
       {
-        "ja": "「誰か車の中にいるのですか」「トムがいます」",
-        "furigana": "「{誰|だれ}か{車|くるま}の{中|なか}にいるのですか」「トムがいます」",
-        "en": "\"Who is in the car?\" \"Tom is.\"",
-        "tatoeba_id": 236233
+        "ja": "彼女は彼を他の誰かとまちがえた。",
+        "furigana": "{彼女|かのじょ}は{彼|かれ}を{他|た}の{誰|だれ}かとまちがえた。",
+        "en": "She mixed him up with someone else.",
+        "tatoeba_id": 87193
       }
     ]
   },
@@ -56078,14 +56099,14 @@
     ],
     "examples": [
       {
-        "ja": "私は週単位で支払われる。",
-        "en": "I am paid by the week.",
-        "tatoeba_id": 156028
-      },
-      {
         "ja": "この科目は何単位ですか。",
         "en": "How many credits is this course?",
         "tatoeba_id": 222795
+      },
+      {
+        "ja": "ここでは、魚はポンド単位で売られています。",
+        "en": "Fish is sold by the pound here.",
+        "tatoeba_id": 224606
       }
     ]
   },
@@ -56316,15 +56337,16 @@
     ],
     "examples": [
       {
-        "ja": "ダンスはスタイルをよくするのにいい。",
-        "en": "Dancing is good for the figure.",
-        "tatoeba_id": 203075
-      },
-      {
         "ja": "ダンスは好きですか。",
         "furigana": "ダンスは{好|す}きですか。",
         "en": "Do you like dancing?",
         "tatoeba_id": 203074
+      },
+      {
+        "ja": "彼がダンスをする様子は見物だった。",
+        "furigana": "{彼|かれ}がダンスをする{様子|ようす}は{見物|みもの}だった。",
+        "en": "It was a sight to see him dance.",
+        "tatoeba_id": 120819
       }
     ]
   },
@@ -56469,10 +56491,10 @@
         "tatoeba_id": 159773
       },
       {
-        "ja": "それは単なる冗談だよ。",
-        "furigana": "それは{単|たん}なる{冗談|じょうだん}だよ。",
-        "en": "It's merely a joke.",
-        "tatoeba_id": 204989
+        "ja": "それは単なる手落ちだ。",
+        "furigana": "それは{単|たん}なる{手落|てお}ちだ。",
+        "en": "It was simply an oversight.",
+        "tatoeba_id": 204990
       }
     ]
   },
@@ -56507,16 +56529,16 @@
     ],
     "examples": [
       {
-        "ja": "幸福は単に富にあるのではない。",
-        "furigana": "{幸福|こうふく}は{単|たん}に{富|とみ}にあるのではない。",
-        "en": "Happiness does not consist simply in wealth.",
-        "tatoeba_id": 173640
-      },
-      {
         "ja": "彼は単に好奇心からそれをしただけだ。",
         "furigana": "{彼|かれ}は{単|たん}に{好奇心|こうきしん}からそれをしただけだ。",
         "en": "He did it simply out of curiosity.",
         "tatoeba_id": 102278
+      },
+      {
+        "ja": "幸福は単に富にあるのではない。",
+        "furigana": "{幸福|こうふく}は{単|たん}に{富|とみ}にあるのではない。",
+        "en": "Happiness does not consist simply in wealth.",
+        "tatoeba_id": 173640
       }
     ]
   },
@@ -56984,15 +57006,15 @@
     ],
     "examples": [
       {
-        "ja": "再婚した今、彼はもっと幸福に違いない。",
-        "furigana": "{再婚|さいこん}した{今|いま}、{彼|かれ}はもっと{幸福|こうふく}に{違|ちが}いない。",
-        "en": "He must be happier now after having remarried.",
-        "tatoeba_id": 110547
-      },
-      {
         "ja": "彼の話は本当に違いない。",
         "en": "His story must be true.",
         "tatoeba_id": 115746
+      },
+      {
+        "ja": "彼女は昨日それをしたに違いない。",
+        "furigana": "{彼女|かのじょ}は{昨日|きのう}それをしたに{違|ちが}いない。",
+        "en": "She must have done it yesterday.",
+        "tatoeba_id": 92241
       }
     ]
   },
@@ -57170,16 +57192,16 @@
     ],
     "examples": [
       {
-        "ja": "遅刻するのではないかと心配した。",
-        "furigana": "{遅刻|ちこく}するのではないかと{心配|しんぱい}した。",
-        "en": "I was afraid I might be late.",
-        "tatoeba_id": 126640
-      },
-      {
         "ja": "学校に遅刻しそう！",
         "furigana": "{学校|がっこう}に{遅刻|ちこく}しそう！",
         "en": "I'll be late for school!",
         "tatoeba_id": 126691
+      },
+      {
+        "ja": "彼は二度と遅刻しないと約束した。",
+        "furigana": "{彼|かれ}は{二度|にど}と{遅刻|ちこく}しないと{約束|やくそく}した。",
+        "en": "He has promised never to be late again.",
+        "tatoeba_id": 101521
       }
     ]
   },
@@ -57643,16 +57665,16 @@
     ],
     "examples": [
       {
-        "ja": "彼はちゃんと約束を守る人です。",
-        "furigana": "{彼|かれ}はちゃんと{約束|やくそく}を{守|まも}る{人|ひと}です。",
-        "en": "He is a man of his word.",
-        "tatoeba_id": 110372
-      },
-      {
         "ja": "彼はいつだってちゃんと勉強している。",
         "furigana": "{彼|かれ}はいつだってちゃんと{勉強|べんきょう}している。",
         "en": "He always studies hard.",
         "tatoeba_id": 1698673
+      },
+      {
+        "ja": "ちゃんと歯を磨いていますか。",
+        "furigana": "ちゃんと{歯|は}を{磨|みが}いていますか。",
+        "en": "Are you brushing your teeth properly?",
+        "tatoeba_id": 202960
       }
     ]
   },
@@ -57802,16 +57824,16 @@
     ],
     "examples": [
       {
-        "ja": "このテキストにはたくさんの注がついている。",
-        "furigana": "このテキストにはたくさんの{注|ちゅう}がついている。",
-        "en": "This textbook has a lot of notes.",
-        "tatoeba_id": 223515
-      },
-      {
         "ja": "注はページの下欄についている。",
         "furigana": "{注|ちゅう}はページの{下|した}{欄|らん}についている。",
         "en": "The notes are at the bottom of the page.",
         "tatoeba_id": 126363
+      },
+      {
+        "ja": "そのページの下の注を読みなさい。",
+        "furigana": "そのページの{下|した}の{注|ちゅう}を{読|よ}みなさい。",
+        "en": "Read the note at the bottom of the page.",
+        "tatoeba_id": 212656
       }
     ]
   },
@@ -58056,10 +58078,10 @@
         "tatoeba_id": 224538
       },
       {
-        "ja": "彼にどこに駐車したのか聞いてください。",
-        "furigana": "{彼|かれ}にどこに{駐車|ちゅうしゃ}したのか{聞|き}いてください。",
-        "en": "Ask him where he parked his car.",
-        "tatoeba_id": 119043
+        "ja": "通りのどちら側にも駐車できます。",
+        "furigana": "{通|とお}りのどちら{側|がわ}にも{駐車|ちゅうしゃ}できます。",
+        "en": "You can park on either side of the street.",
+        "tatoeba_id": 125638
       }
     ]
   },
@@ -58255,16 +58277,16 @@
     ],
     "examples": [
       {
-        "ja": "あなたのためにデザートを注文した。",
-        "furigana": "あなたのためにデザートを{注文|ちゅうもん}した。",
-        "en": "I've ordered you some dessert.",
-        "tatoeba_id": 233510
-      },
-      {
         "ja": "その本を注文しましたか。",
         "furigana": "その{本|ほん}を{注文|ちゅうもん}しましたか。",
         "en": "Did you order the book?",
         "tatoeba_id": 206632
+      },
+      {
+        "ja": "私はその本をイギリスに注文した。",
+        "furigana": "{私|わたし}はその{本|ほん}をイギリスに{注文|ちゅうもん}した。",
+        "en": "I ordered the book from Britain.",
+        "tatoeba_id": 159867
       }
     ]
   },
@@ -58343,16 +58365,16 @@
     ],
     "examples": [
       {
-        "ja": "その調査は進行中です。",
-        "furigana": "その{調査|ちょうさ}は{進行中|しんこうちゅう}です。",
-        "en": "The investigation is under way.",
-        "tatoeba_id": 207774
-      },
-      {
         "ja": "警察は調査を続けた。",
         "furigana": "{警察|けいさつ}は{調査|ちょうさ}を{続|つづ}けた。",
         "en": "The police continued their investigation.",
         "tatoeba_id": 176153
+      },
+      {
+        "ja": "彼らはその問題の調査をはじめた。",
+        "furigana": "{彼|かれ}らはその{問題|もんだい}の{調査|ちょうさ}をはじめた。",
+        "en": "They began to look into the problem.",
+        "tatoeba_id": 97845
       }
     ]
   },
@@ -58830,16 +58852,16 @@
     ],
     "examples": [
       {
-        "ja": "彼はついに真実を明かそうとはしなかった。",
-        "furigana": "{彼|かれ}はついに{真実|しんじつ}を{明|あ}かそうとはしなかった。",
-        "en": "He would not tell the truth after all.",
-        "tatoeba_id": 111895
-      },
-      {
         "ja": "ついに彼女は来なかった。",
         "furigana": "ついに{彼女|かのじょ}は{来|こ}なかった。",
         "en": "She didn't turn up after all.",
         "tatoeba_id": 202608
+      },
+      {
+        "ja": "彼はついに現れた。",
+        "furigana": "{彼|かれ}はついに{現|あらわ}れた。",
+        "en": "He appeared at last.",
+        "tatoeba_id": 111901
       }
     ]
   },
@@ -59003,10 +59025,9 @@
         "tatoeba_id": 224289
       },
       {
-        "ja": "群集が通行を妨げた。",
-        "furigana": "{群集|ぐんしゅう}が{通行|つうこう}を{妨|さまた}げた。",
-        "en": "The crowd obstructed the passage.",
-        "tatoeba_id": 176696
+        "ja": "アメリカでは、車は右側通行です。",
+        "en": "In America, cars drive on the right side of the road.",
+        "tatoeba_id": 230246
       }
     ]
   },
@@ -59548,15 +59569,15 @@
     ],
     "examples": [
       {
-        "ja": "次々に動物が死んだ。",
-        "furigana": "{次々|つぎつぎ}に{動物|どうぶつ}が{死|し}んだ。",
-        "en": "One after another, the animals died.",
-        "tatoeba_id": 150194
-      },
-      {
         "ja": "彼らは次々と出発した。",
         "en": "They started one after another.",
         "tatoeba_id": 96933
+      },
+      {
+        "ja": "小屋は次々に風で吹き倒された。",
+        "furigana": "{小屋|こや}は{次々|つぎつぎ}に{風|かぜ}で{吹|ふ}き{倒|たお}された。",
+        "en": "The cottages were blown down one after another.",
+        "tatoeba_id": 146981
       }
     ]
   },
@@ -59890,7 +59911,7 @@
     "examples": [
       {
         "ja": "君この車に高い値を付けすぎだよ。",
-        "furigana": "{君|きみ}この{車|くるま}に{高|たか}い{値|あたい}を{付|つ}けすぎだよ。",
+        "furigana": "{君|きみ}この{車|くるま}に{高|たか}い{値|ね}を{付|つ}けすぎだよ。",
         "en": "You are asking too much for this car.",
         "tatoeba_id": 178838
       },
@@ -60334,16 +60355,16 @@
     ],
     "examples": [
       {
-        "ja": "常に疲労感があります。",
-        "furigana": "{常|つね}に{疲労感|ひろうかん}があります。",
-        "en": "I always have a tired feeling.",
-        "tatoeba_id": 146076
-      },
-      {
         "ja": "法が常に公平であるとは限らない。",
         "furigana": "{法|ほう}が{常|つね}に{公平|こうへい}であるとは{限|かぎ}らない。",
         "en": "The law is not always fair.",
         "tatoeba_id": 82699
+      },
+      {
+        "ja": "機会は常に最大限に活用すべきだ。",
+        "furigana": "{機会|きかい}は{常|つね}に{最大限|さいだいげん}に{活用|かつよう}すべきだ。",
+        "en": "One should always make the most of one's opportunities.",
+        "tatoeba_id": 183365
       }
     ]
   },
@@ -60562,16 +60583,15 @@
     ],
     "examples": [
       {
-        "ja": "つまり君が責任を取るべきだったのだ。",
-        "furigana": "つまり{君|きみ}が{責任|せきにん}を{取|と}るべきだったのだ。",
-        "en": "In brief, you should have accepted the responsibility.",
-        "tatoeba_id": 202533
-      },
-      {
         "ja": "つまり、彼が間違ってたのよ。",
         "furigana": "つまり、{彼|かれ}が{間違|まちが}ってたのよ。",
         "en": "In short, he was wrong.",
         "tatoeba_id": 11052413
+      },
+      {
+        "ja": "彼らは３日後、つまり６月１０日に出発します。",
+        "en": "They are leaving in three days, that is to say June 10th.",
+        "tatoeba_id": 98271
       }
     ]
   },
@@ -60965,10 +60985,10 @@
         "tatoeba_id": 74243
       },
       {
-        "ja": "彼女は私だけにつらく当たる。",
-        "furigana": "{彼女|かのじょ}は{私|わたし}だけにつらく{当|あ}たる。",
-        "en": "She is only hard on me.",
-        "tatoeba_id": 89654
+        "ja": "彼女は多くの辛い思いを経験してきた。",
+        "furigana": "{彼女|かのじょ}は{多|おお}くの{辛|つら}い{思|おも}いを{経験|けいけん}してきた。",
+        "en": "She has gone through many difficulties.",
+        "tatoeba_id": 88070
       }
     ]
   },
@@ -61543,10 +61563,10 @@
         "tatoeba_id": 170990
       },
       {
-        "ja": "当局は地域住民の頑強な抵抗にあった。",
-        "furigana": "{当局|とうきょく}は{地域住民|ちいきじゅうみん}の{頑強|がんきょう}な{抵抗|ていこう}にあった。",
-        "en": "The authorities met with unyielding opposition from the locals.",
-        "tatoeba_id": 7357424
+        "ja": "できることは抵抗か逃亡か二つに一つだった。",
+        "furigana": "できることは{抵抗|ていこう}か{逃亡|とうぼう}か{二|ふた}つに{一|ひと}つだった。",
+        "en": "The alternative possibilities were resistance and flight.",
+        "tatoeba_id": 202349
       }
     ]
   },
@@ -61731,15 +61751,16 @@
     ],
     "examples": [
       {
-        "ja": "アンディはけっしてデートにおくれたことはない。",
-        "en": "Andy is never late for a date.",
-        "tatoeba_id": 229595
-      },
-      {
         "ja": "私は彼女をデートに誘った。",
         "furigana": "{私|わたし}は{彼女|かのじょ}をデートに{誘|さそ}った。",
         "en": "I asked her for a date.",
         "tatoeba_id": 153206
+      },
+      {
+        "ja": "ケンとデートしていい、お母さん？",
+        "furigana": "ケンとデートしていい、お{母|かあ}さん？",
+        "en": "Can I go on a date with Ken, Mom?",
+        "tatoeba_id": 225194
       }
     ]
   },
@@ -61916,14 +61937,15 @@
     ],
     "examples": [
       {
-        "ja": "あれはどうも適切な発言ではなかった。",
-        "en": "That was not at all an appropriate remark.",
-        "tatoeba_id": 229737
-      },
-      {
         "ja": "それは討論に適切な論題ではない。",
         "en": "It's not a suitable topic for discussion.",
         "tatoeba_id": 204965
+      },
+      {
+        "ja": "彼はその仕事に適切だ。",
+        "furigana": "{彼|かれ}はその{仕事|しごと}に{適切|てきせつ}だ。",
+        "en": "He is the right man for the job.",
+        "tatoeba_id": 112841
       }
     ]
   },
@@ -62450,10 +62472,10 @@
         "tatoeba_id": 103876
       },
       {
-        "ja": "私はよく徹夜する。",
-        "furigana": "{私|わたし}はよく{徹夜|てつや}する。",
-        "en": "I often stay up all night.",
-        "tatoeba_id": 162306
+        "ja": "彼女は徹夜するのに慣れている。",
+        "furigana": "{彼女|かのじょ}は{徹夜|てつや}するのに{慣|な}れている。",
+        "en": "She is used to staying up all night.",
+        "tatoeba_id": 87796
       }
     ]
   },
@@ -63341,16 +63363,16 @@
     ],
     "examples": [
       {
-        "ja": "残念ですが、あなたの名前をどうしても覚えられない。",
-        "furigana": "{残念|ざんねん}ですが、あなたの{名前|なまえ}をどうしても{覚|おぼ}えられない。",
-        "en": "I'm sorry to say I don't remember your name.",
-        "tatoeba_id": 149573
-      },
-      {
         "ja": "私はこのテストにどうしても受からなくてはならない。",
         "furigana": "{私|わたし}はこのテストにどうしても{受|う}からなくてはならない。",
         "en": "I must pass this exam, no matter what.",
         "tatoeba_id": 160998
+      },
+      {
+        "ja": "どうしても事故は起こるものだ。",
+        "furigana": "どうしても{事故|じこ}は{起|お}こるものだ。",
+        "en": "Accidents will happen.",
+        "tatoeba_id": 201506
       }
     ]
   },
@@ -63474,9 +63496,10 @@
         "tatoeba_id": 161088
       },
       {
-        "ja": "２０歳になっていれば、投票できるのに。",
-        "en": "If I were twenty, I could vote.",
-        "tatoeba_id": 235583
+        "ja": "彼はもう成人なので投票できる。",
+        "furigana": "{彼|かれ}はもう{成人|せいじん}なので{投票|とうひょう}できる。",
+        "en": "As he is already of age, he can vote.",
+        "tatoeba_id": 110581
       }
     ]
   },
@@ -64029,16 +64052,16 @@
     ],
     "examples": [
       {
-        "ja": "彼はその家を通り過ぎました。",
-        "furigana": "{彼|かれ}はその{家|いえ}を{通|とお}り{過|す}ぎました。",
-        "en": "He walked past the house.",
-        "tatoeba_id": 113078
-      },
-      {
         "ja": "バスはバス停を通り過ぎてしまった。",
         "furigana": "バスはバス{停|てい}を{通|とお}り{過|す}ぎてしまった。",
         "en": "The bus went past the bus stop.",
         "tatoeba_id": 198122
+      },
+      {
+        "ja": "列車が私たちの側を通り過ぎた。",
+        "furigana": "{列車|れっしゃ}が{私|わたし}たちの{側|そば}を{通|とお}り{過|す}ぎた。",
+        "en": "The train passed by us.",
+        "tatoeba_id": 77573
       }
     ]
   },
@@ -64281,16 +64304,16 @@
     ],
     "examples": [
       {
-        "ja": "誤解を解いてくださってありがとう。",
-        "furigana": "{誤解|ごかい}を{解|と}いてくださってありがとう。",
-        "en": "Thank you for clearing up the misunderstanding.",
-        "tatoeba_id": 174210
-      },
-      {
         "ja": "誤解を解くためにこれを書いています。",
         "furigana": "{誤解|ごかい}を{解|と}くためにこれを{書|か}いています。",
         "en": "This is to clear up the misunderstanding.",
         "tatoeba_id": 174209
+      },
+      {
+        "ja": "彼は重責を解かれた。",
+        "furigana": "{彼|かれ}は{重責|じゅうせき}を{解|と}かれた。",
+        "en": "He was relieved of his heavy responsibility.",
+        "tatoeba_id": 104339
       }
     ]
   },
@@ -64923,10 +64946,9 @@
         "tatoeba_id": 200863
       },
       {
-        "ja": "ところで、何歳ですか。",
-        "furigana": "ところで、{何歳|なんさい}ですか。",
-        "en": "By the way, how old are you?",
-        "tatoeba_id": 200860
+        "ja": "ぶつくさ言ったところでしょうがない。",
+        "en": "Complaining won't change anything.",
+        "tatoeba_id": 2315829
       }
     ]
   },
@@ -64961,16 +64983,16 @@
     ],
     "examples": [
       {
-        "ja": "その靴は登山には向かないよ。",
-        "furigana": "その{靴|くつ}は{登山|とざん}には{向|む}かないよ。",
-        "en": "Those shoes won't do for climbing.",
-        "tatoeba_id": 211334
-      },
-      {
         "ja": "トムは登山に興味がある。",
         "furigana": "トムは{登山|とざん}に{興味|きょうみ}がある。",
         "en": "Tom is interested in mountaineering.",
         "tatoeba_id": 199851
+      },
+      {
+        "ja": "一行はその山の登山に失敗した。",
+        "furigana": "{一行|いっこう}はその{山|やま}の{登山|とざん}に{失敗|しっぱい}した。",
+        "en": "The party did not succeed in climbing the mountain.",
+        "tatoeba_id": 190626
       }
     ]
   },
@@ -65195,16 +65217,16 @@
     ],
     "examples": [
       {
-        "ja": "彼は目を閉じました。",
-        "furigana": "{彼|かれ}は{目|め}を{閉|と}じました。",
-        "en": "He closed his eyes.",
-        "tatoeba_id": 99500
-      },
-      {
         "ja": "本を閉じなさい。",
         "furigana": "{本|ほん}を{閉|と}じなさい。",
         "en": "Close your book.",
         "tatoeba_id": 81600
+      },
+      {
+        "ja": "彼は目を閉じて彼女にキスをした。",
+        "furigana": "{彼|かれ}は{目|め}を{閉|と}じて{彼女|かのじょ}にキスをした。",
+        "en": "He kissed her, with his eyes closed.",
+        "tatoeba_id": 99502
       }
     ]
   },
@@ -65487,10 +65509,10 @@
         "tatoeba_id": 168098
       },
       {
-        "ja": "ここからでも声は届くよ。",
-        "furigana": "ここからでも{声|こえ}は{届|とど}くよ。",
-        "en": "You can make yourself heard even from here.",
-        "tatoeba_id": 224786
+        "ja": "姉の髪は肩まで届きます。",
+        "furigana": "{姉|あね}の{髪|かみ}は{肩|かた}まで{届|とど}きます。",
+        "en": "My sister's hair reaches to her shoulders.",
+        "tatoeba_id": 81402
       }
     ]
   },
@@ -65720,16 +65742,16 @@
     ],
     "examples": [
       {
-        "ja": "トムは社命でボストンに飛ばされた。",
-        "furigana": "トムは{社命|しゃめい}でボストンに{飛|と}ばされた。",
-        "en": "Tom was sent by his company to Boston.",
-        "tatoeba_id": 3594899
-      },
-      {
         "ja": "私たちはその鳥を飛ばした。",
         "furigana": "{私|わたし}たちはその{鳥|とり}を{飛|と}ばした。",
         "en": "We let the bird fly.",
         "tatoeba_id": 166363
+      },
+      {
+        "ja": "すごい勢いで飛ばしてるよ。",
+        "furigana": "すごい{勢|いきお}いで{飛|と}ばしてるよ。",
+        "en": "He is going like the devil.",
+        "tatoeba_id": 214722
       }
     ]
   },
@@ -66221,15 +66243,16 @@
     ],
     "examples": [
       {
-        "ja": "ドライブするのはどうですか。",
-        "en": "How about going for a drive?",
-        "tatoeba_id": 199759
-      },
-      {
         "ja": "私は新しい高速道路をドライブして楽しかった。",
         "furigana": "{私|わたし}は{新|あたら}しい{高速道路|こうそくどうろ}をドライブして{楽|たの}しかった。",
         "en": "I enjoyed driving on the new highway.",
         "tatoeba_id": 155733
+      },
+      {
+        "ja": "湖までドライブしよう。",
+        "furigana": "{湖|みずうみ}までドライブしよう。",
+        "en": "Let's drive to the lake.",
+        "tatoeba_id": 174476
       }
     ]
   },
@@ -66449,16 +66472,15 @@
     ],
     "examples": [
       {
-        "ja": "彼女はガラスの花瓶を取り上げた。",
-        "furigana": "{彼女|かのじょ}はガラスの{花瓶|かびん}を{取|と}り{上|あ}げた。",
-        "en": "She picked up one of the glass vases.",
-        "tatoeba_id": 93024
-      },
-      {
         "ja": "そのテレビ番組は新しい問題をよく取り上げる。",
         "furigana": "そのテレビ{番組|ばんぐみ}は{新|あたら}しい{問題|もんだい}をよく{取|と}り{上|あ}げる。",
         "en": "New problems are often brought up on that TV programme.",
         "tatoeba_id": 212934
+      },
+      {
+        "ja": "全新聞がその事件を大きく取り上げた。",
+        "en": "All the papers featured the case.",
+        "tatoeba_id": 140800
       }
     ]
   },
@@ -67164,9 +67186,9 @@
         "tatoeba_id": 186517
       },
       {
-        "ja": "その考えは今日なお優勢である。",
-        "en": "The idea still prevails.",
-        "tatoeba_id": 210696
+        "ja": "彼女が恥ずかしがりやなので、なおいっそう好きです。",
+        "en": "I like her all the better for her shyness.",
+        "tatoeba_id": 95290
       }
     ]
   },
@@ -68038,10 +68060,10 @@
         "tatoeba_id": 7562249
       },
       {
-        "ja": "管理者から、謎のメッセージが届いた。",
-        "furigana": "{管理者|かんりしゃ}から、{謎|なぞ}のメッセージが{届|とど}いた。",
-        "en": "A mysterious message came from the administrator.",
-        "tatoeba_id": 11753184
+        "ja": "彼がなぜ仕事をやめたのかは謎だ。",
+        "furigana": "{彼|かれ}がなぜ{仕事|しごと}をやめたのかは{謎|なぞ}だ。",
+        "en": "It is a mystery why he quit his job.",
+        "tatoeba_id": 120756
       }
     ]
   },
@@ -68329,16 +68351,15 @@
     ],
     "examples": [
       {
-        "ja": "過ちのない者は何も作り出せない。",
-        "furigana": "{過|あやま}ちのない{者|もの}は{何|なに}も{作|つく}り{出|だ}せない。",
-        "en": "He who makes no mistakes makes nothing.",
-        "tatoeba_id": 186512
-      },
-      {
         "ja": "何も変わらない。",
         "furigana": "{何|なに}も{変|か}わらない。",
         "en": "That won't change anything.",
         "tatoeba_id": 187662
+      },
+      {
+        "ja": "だからって・・・なにもひっぱたくことないじゃないか。",
+        "en": "Even so ... she didn't have to slap me!",
+        "tatoeba_id": 75410
       }
     ]
   },
@@ -68786,10 +68807,10 @@
         "tatoeba_id": 109454
       },
       {
-        "ja": "悩んでも何の利益にもならない。",
-        "furigana": "{悩|なや}んでも{何|なん}の{利益|りえき}にもならない。",
-        "en": "There is no profit in worrying.",
-        "tatoeba_id": 121757
+        "ja": "彼は高血圧に悩んでいた。",
+        "furigana": "{彼|かれ}は{高血圧|こうけつあつ}に{悩|なや}んでいた。",
+        "en": "He suffered from high blood pressure.",
+        "tatoeba_id": 107289
       }
     ]
   },
@@ -68880,16 +68901,16 @@
     ],
     "examples": [
       {
-        "ja": "何でわたしなの？",
-        "furigana": "{何|なん}でわたしなの？",
-        "en": "Why me?",
-        "tatoeba_id": 187820
-      },
-      {
         "ja": "何で彼女はそんなことをしたのか。",
         "furigana": "{何|なん}で{彼女|かのじょ}はそんなことをしたのか。",
         "en": "What made her do so?",
         "tatoeba_id": 187813
+      },
+      {
+        "ja": "何でそれを信じる気になったの。",
+        "furigana": "{何|なん}でそれを{信|しん}じる{気|き}になったの。",
+        "en": "What led you to believe it?",
+        "tatoeba_id": 187817
       }
     ]
   },
@@ -69310,14 +69331,14 @@
     ],
     "examples": [
       {
-        "ja": "日常の運動はあなたのためになる。",
-        "en": "Moderate exercise is good for you.",
-        "tatoeba_id": 122859
-      },
-      {
         "ja": "これらの話は口語体の日常の言葉で語られる。",
         "en": "These stories are told in colloquial and everyday language.",
         "tatoeba_id": 217733
+      },
+      {
+        "ja": "日常の運動はあなたのためになる。",
+        "en": "Moderate exercise is good for you.",
+        "tatoeba_id": 122859
       }
     ]
   },
@@ -69593,10 +69614,10 @@
         "tatoeba_id": 168517
       },
       {
-        "ja": "この切符で２名入場できます。",
-        "furigana": "この{切符|きっぷ}で２{名|めい}{入場|にゅうじょう}できます。",
-        "en": "This ticket admits two persons.",
-        "tatoeba_id": 220863
+        "ja": "入場は何時からですか。",
+        "furigana": "{入場|にゅうじょう}は{何時|なんじ}からですか。",
+        "en": "What time does the club open?",
+        "tatoeba_id": 122064
       }
     ]
   },
@@ -70469,10 +70490,10 @@
         "tatoeba_id": 106643
       },
       {
-        "ja": "この頃は彼女はテニスに熱中している。",
-        "furigana": "この{頃|ころ}は{彼女|かのじょ}はテニスに{熱中|ねっちゅう}している。",
-        "en": "Nowadays she is lost in tennis.",
-        "tatoeba_id": 221903
+        "ja": "私は小説を読むのに熱中していた。",
+        "furigana": "{私|わたし}は{小説|しょうせつ}を{読|よ}むのに{熱中|ねっちゅう}していた。",
+        "en": "I was absorbed in reading a novel.",
+        "tatoeba_id": 155894
       }
     ]
   },
@@ -71284,10 +71305,9 @@
         "tatoeba_id": 149081
       },
       {
-        "ja": "車に乗せてください。",
-        "furigana": "{車|くるま}に{乗|の}せてください。",
-        "en": "Give me a lift in your car.",
-        "tatoeba_id": 178230
+        "ja": "このバスは５０人の乗客を乗せられる。",
+        "en": "This bus can carry fifty passengers.",
+        "tatoeba_id": 223347
       }
     ]
   },
@@ -71608,15 +71628,16 @@
     ],
     "examples": [
       {
-        "ja": "ノックをせずに私の部屋に入ってくるな。",
-        "en": "Don't come into my room without knocking.",
-        "tatoeba_id": 198575
-      },
-      {
         "ja": "誰かがドアをノックした。",
         "furigana": "{誰|だれ}かがドアをノックした。",
         "en": "Someone knocked on the door.",
         "tatoeba_id": 137114
+      },
+      {
+        "ja": "彼はドアをノックしようとした。",
+        "furigana": "{彼|かれ}はドアをノックしようとした。",
+        "en": "He tried to knock at the door.",
+        "tatoeba_id": 111763
       }
     ]
   },
@@ -72711,14 +72732,15 @@
     ],
     "examples": [
       {
-        "ja": "なんという馬鹿なことだろう。",
-        "en": "What a piece of folly!",
-        "tatoeba_id": 198852
-      },
-      {
         "ja": "ボルトがバカになってる。",
         "en": "The bolt is not working.",
         "tatoeba_id": 12829692
+      },
+      {
+        "ja": "私はそんなばかなことはしないことに決めた。",
+        "furigana": "{私|わたし}はそんなばかなことはしないことに{決|き}めた。",
+        "en": "I decided not to do such a foolish thing.",
+        "tatoeba_id": 159652
       }
     ]
   },
@@ -72966,16 +72988,16 @@
     ],
     "examples": [
       {
-        "ja": "その公演は万雷の拍手を受けた。",
-        "furigana": "その{公演|こうえん}は{万雷|ばんらい}の{拍手|はくしゅ}を{受|う}けた。",
-        "en": "The performance was received with applause.",
-        "tatoeba_id": 210747
-      },
-      {
         "ja": "観客はその女優に拍手を送った。",
         "furigana": "{観客|かんきゃく}はその{女優|じょゆう}に{拍手|はくしゅ}を{送|おく}った。",
         "en": "The audience applauded the actress.",
         "tatoeba_id": 183818
+      },
+      {
+        "ja": "彼は拍手かっさいを受けた。",
+        "furigana": "{彼|かれ}は{拍手|はくしゅ}かっさいを{受|う}けた。",
+        "en": "He received cheers and applause.",
+        "tatoeba_id": 101262
       }
     ]
   },
@@ -73075,16 +73097,16 @@
     ],
     "examples": [
       {
-        "ja": "そのニュースは彼の怒りを爆発させた。",
-        "furigana": "そのニュースは{彼|かれ}の{怒|いか}りを{爆発|ばくはつ}させた。",
-        "en": "The news caused him to explode with anger.",
-        "tatoeba_id": 212813
-      },
-      {
         "ja": "ガスタンクが突然爆発した。",
         "furigana": "ガスタンクが{突然|とつぜん}{爆発|ばくはつ}した。",
         "en": "The gas tank suddenly blew up.",
         "tatoeba_id": 226409
+      },
+      {
+        "ja": "彼は怒りを爆発させた。",
+        "furigana": "{彼|かれ}は{怒|いか}りを{爆発|ばくはつ}させた。",
+        "en": "He exploded with anger.",
+        "tatoeba_id": 101810
       }
     ]
   },
@@ -74140,15 +74162,16 @@
     ],
     "examples": [
       {
-        "ja": "列車は五時ちょうどに発車した。",
-        "en": "The train left at five o'clock to the minute.",
-        "tatoeba_id": 77498
-      },
-      {
         "ja": "バスは五分後に発車します。",
         "furigana": "バスは{五分|ごふん}{後|ご}に{発車|はっしゃ}します。",
         "en": "The bus leaves in five minutes.",
         "tatoeba_id": 198114
+      },
+      {
+        "ja": "列車は５時きっかりに発車した。",
+        "furigana": "{列車|れっしゃ}は５{時|じ}きっかりに{発車|はっしゃ}した。",
+        "en": "The train left at five o'clock to the minute.",
+        "tatoeba_id": 77525
       }
     ]
   },
@@ -74182,14 +74205,15 @@
     ],
     "examples": [
       {
-        "ja": "どうしてあなたは彼らを罰しているのですか。",
-        "en": "What are you punishing them for?",
-        "tatoeba_id": 201569
-      },
-      {
         "ja": "ホワイト先生は少年を試験のカンニングで罰した。",
         "en": "Mr White punished the boy for cheating on the examination.",
         "tatoeba_id": 195903
+      },
+      {
+        "ja": "生徒を罰することをなんとも思わなかった。",
+        "furigana": "{生徒|せいと}を{罰|ばっ}することをなんとも{思|おも}わなかった。",
+        "en": "I became hardened to punishing pupils.",
+        "tatoeba_id": 142717
       }
     ]
   },
@@ -74553,16 +74577,16 @@
     ],
     "examples": [
       {
-        "ja": "ここでその問題について話し合いましょう。",
-        "furigana": "ここでその{問題|もんだい}について{話|はな}し{合|あ}いましょう。",
-        "en": "Let's discuss the matter here.",
-        "tatoeba_id": 224662
-      },
-      {
         "ja": "私たちは将来の計画を話し合った。",
         "furigana": "{私|わたし}たちは{将来|しょうらい}の{計画|けいかく}を{話|はな}し{合|あ}った。",
         "en": "We discussed our plans for the future.",
         "tatoeba_id": 165627
+      },
+      {
+        "ja": "父と話し合って、転職を決意した。",
+        "furigana": "{父|ちち}と{話|はな}し{合|あ}って、{転職|てんしょく}を{決意|けつい}した。",
+        "en": "I discussed it with my father and decided to change my job.",
+        "tatoeba_id": 84827
       }
     ]
   },
@@ -74944,16 +74968,16 @@
     ],
     "examples": [
       {
-        "ja": "この単語を省きなさい。",
-        "furigana": "この{単語|たんご}を{省|はぶ}きなさい。",
-        "en": "Leave out this word.",
-        "tatoeba_id": 220635
-      },
-      {
         "ja": "この機械は多くの労力を省いてくれる。",
         "furigana": "この{機械|きかい}は{多|おお}くの{労力|ろうりょく}を{省|はぶ}いてくれる。",
         "en": "This machine saves us a lot of labor.",
         "tatoeba_id": 222461
+      },
+      {
+        "ja": "細かい所は省いて構わない。",
+        "furigana": "{細|こま}かい{所|ところ}は{省|はぶ}いて{構|かま}わない。",
+        "en": "You may leave out the details.",
+        "tatoeba_id": 170284
       }
     ]
   },
@@ -75632,10 +75656,10 @@
         "tatoeba_id": 223736
       },
       {
-        "ja": "彼らは王様の作った法律に反抗した。",
-        "furigana": "{彼|かれ}らは{王様|おうさま}の{作|つく}った{法律|ほうりつ}に{反抗|はんこう}した。",
-        "en": "They defied the laws of the king.",
-        "tatoeba_id": 97496
+        "ja": "反抗はいつの世でも金になる。",
+        "furigana": "{反抗|はんこう}はいつの{世|よ}でも{金|かね}になる。",
+        "en": "Rebellion it always sells at a profit.",
+        "tatoeba_id": 121246
       }
     ]
   },
@@ -75704,16 +75728,16 @@
     ],
     "examples": [
       {
-        "ja": "あのハンサムな男の子を見て。",
-        "furigana": "あのハンサムな{男|おとこ}の{子|こ}を{見|み}て。",
-        "en": "Look at that good-looking boy.",
-        "tatoeba_id": 231277
-      },
-      {
         "ja": "彼はハンサムな若者です。",
         "furigana": "{彼|かれ}はハンサムな{若者|わかもの}です。",
         "en": "He is a handsome young man.",
         "tatoeba_id": 111224
+      },
+      {
+        "ja": "彼女は彼をハンサムだといった。",
+        "furigana": "{彼女|かのじょ}は{彼|かれ}をハンサムだといった。",
+        "en": "She described him as handsome.",
+        "tatoeba_id": 87220
       }
     ]
   },
@@ -76015,9 +76039,10 @@
         "tatoeba_id": 166120
       },
       {
-        "ja": "あなたの答えとトムの答えと比較しなさい。",
-        "en": "Compare your answer with Tom's.",
-        "tatoeba_id": 233071
+        "ja": "書き写したものを原文と比較せよ。",
+        "furigana": "{書|か}き{写|うつ}したものを{原文|げんぶん}と{比較|ひかく}せよ。",
+        "en": "Compare the copy with the original.",
+        "tatoeba_id": 147429
       }
     ]
   },
@@ -76758,16 +76783,16 @@
     ],
     "examples": [
       {
-        "ja": "その子供は母親のコートを引っ張った。",
-        "furigana": "その{子供|こども}は{母親|ははおや}のコートを{引|ひ}っ{張|ぱ}った。",
-        "en": "The young boy pulled on his mother's coat.",
-        "tatoeba_id": 210113
-      },
-      {
         "ja": "この引用文はどこから引っ張ってきたの？",
         "furigana": "この{引用文|いんようぶん}はどこから{引|ひ}っ{張|ぱ}ってきたの？",
         "en": "Where does this quote come from?",
         "tatoeba_id": 11589792
+      },
+      {
+        "ja": "彼はロープを引っ張った。",
+        "furigana": "{彼|かれ}はロープを{引|ひ}っ{張|ぱ}った。",
+        "en": "He pulled the rope.",
+        "tatoeba_id": 110325
       }
     ]
   },
@@ -76821,16 +76846,16 @@
     ],
     "examples": [
       {
-        "ja": "その事実は否定できない。",
-        "furigana": "その{事実|じじつ}は{否定|ひてい}できない。",
-        "en": "The fact cannot be denied.",
-        "tatoeba_id": 209795
-      },
-      {
         "ja": "彼は彼女に会ったことを否定した。",
         "furigana": "{彼|かれ}は{彼女|かのじょ}に{会|あ}ったことを{否定|ひてい}した。",
         "en": "He denied having met her.",
         "tatoeba_id": 101014
+      },
+      {
+        "ja": "彼はお金を盗んだことを否定した。",
+        "furigana": "{彼|かれ}はお{金|かね}を{盗|ぬす}んだことを{否定|ひてい}した。",
+        "en": "He denied having stolen the money.",
+        "tatoeba_id": 114200
       }
     ]
   },
@@ -77113,10 +77138,10 @@
         "tatoeba_id": 158458
       },
       {
-        "ja": "メアリーは、ベランダでひとり座っていることがよくあった。",
-        "furigana": "メアリーは、ベランダでひとり{座|すわ}っていることがよくあった。",
-        "en": "Mary would often sit alone on the porch.",
-        "tatoeba_id": 194840
+        "ja": "欠席した生徒は一人もいなかった。",
+        "furigana": "{欠席|けっせき}した{生徒|せいと}は{一人|ひとり}もいなかった。",
+        "en": "No students were absent.",
+        "tatoeba_id": 175958
       }
     ]
   },
@@ -77200,16 +77225,16 @@
     ],
     "examples": [
       {
-        "ja": "彼は批判に神経過敏だ。",
-        "furigana": "{彼|かれ}は{批判|ひはん}に{神経過敏|しんけいかびん}だ。",
-        "en": "He is sensitive to criticism.",
-        "tatoeba_id": 100768
-      },
-      {
         "ja": "彼女は批判をとても気にする。",
         "furigana": "{彼女|かのじょ}は{批判|ひはん}をとても{気|き}にする。",
         "en": "She is very sensitive to criticism.",
         "tatoeba_id": 87156
+      },
+      {
+        "ja": "他人を批判するほど易しいことはない。",
+        "furigana": "{他人|たにん}を{批判|ひはん}するほど{易|やさ}しいことはない。",
+        "en": "Nothing is as easy as to criticize others.",
+        "tatoeba_id": 138469
       }
     ]
   },
@@ -77415,9 +77440,10 @@
         "tatoeba_id": 123107
       },
       {
-        "ja": "その２つの絵には微妙な違いがある。",
-        "en": "There are subtle differences between the two pictures.",
-        "tatoeba_id": 213456
+        "ja": "トムが次のオリンピックに出場できるかどうかは微妙だ。",
+        "furigana": "トムが{次|つぎ}のオリンピックに{出場|しゅつじょう}できるかどうかは{微妙|びみょう}だ。",
+        "en": "There are doubts as to whether or not Tom will be able to participate in the next Olympics.",
+        "tatoeba_id": 7169806
       }
     ]
   },
@@ -79012,10 +79038,9 @@
         "tatoeba_id": 886108
       },
       {
-        "ja": "初対面でも、不思議と信頼できる人っていますよね？",
-        "furigana": "{初対面|しょたいめん}でも、{不思議|ふしぎ}と{信頼|しんらい}できる{人|ひと}っていますよね？",
-        "en": "Some people feel strangely trustworthy even on the first meeting, don't they?",
-        "tatoeba_id": 10899579
+        "ja": "私は不思議な夢を見た。",
+        "en": "I dreamed a strange dream.",
+        "tatoeba_id": 153063
       }
     ]
   },
@@ -79298,16 +79323,16 @@
     ],
     "examples": [
       {
-        "ja": "何としても戦争は防がねばならない。",
-        "furigana": "{何|なん}としても{戦争|せんそう}は{防|ふせ}がねばならない。",
-        "en": "We must prevent war at any cost.",
-        "tatoeba_id": 187768
-      },
-      {
         "ja": "彼女は寒気を防ぐために厚いコートを着ていた。",
         "furigana": "{彼女|かのじょ}は{寒気|かんき}を{防|ふせ}ぐために{厚|あつ}いコートを{着|き}ていた。",
         "en": "She was wearing a thick coat against the chill.",
         "tatoeba_id": 90669
+      },
+      {
+        "ja": "注意深い運転は事故を防ぐ。",
+        "furigana": "{注意深|ちゅういぶか}い{運転|うんてん}は{事故|じこ}を{防|ふせ}ぐ。",
+        "en": "Careful driving prevents accidents.",
+        "tatoeba_id": 126342
       }
     ]
   },
@@ -79519,10 +79544,10 @@
         "tatoeba_id": 186710
       },
       {
-        "ja": "そのようなことが再び起こりうるだろうか。",
-        "furigana": "そのようなことが{再|ふたた}び{起|お}こりうるだろうか。",
-        "en": "Can such a thing happen again?",
-        "tatoeba_id": 212546
+        "ja": "彼は再び母に会えない運命だった。",
+        "furigana": "{彼|かれ}は{再|ふたた}び{母|はは}に{会|あ}えない{運命|うんめい}だった。",
+        "en": "He was never to see his mother again.",
+        "tatoeba_id": 106981
       }
     ]
   },
@@ -79696,9 +79721,9 @@
         "tatoeba_id": 204278
       },
       {
-        "ja": "彼は私の頭をぶった。",
-        "en": "He hit me on the head.",
-        "tatoeba_id": 105721
+        "ja": "その残酷な男は犬をムチで打った。",
+        "en": "The cruel man beat the dog with a whip.",
+        "tatoeba_id": 210431
       }
     ]
   },
@@ -80260,9 +80285,10 @@
         "tatoeba_id": 184742
       },
       {
-        "ja": "こうしたら君のプラスになる。",
-        "en": "If you do that, it will help you.",
-        "tatoeba_id": 225015
+        "ja": "そんなことをしても何のプラスにもならない。",
+        "furigana": "そんなことをしても{何|なん}のプラスにもならない。",
+        "en": "It will not add anything to the situation.",
+        "tatoeba_id": 204386
       }
     ]
   },
@@ -80719,10 +80745,9 @@
         "tatoeba_id": 101532
       },
       {
-        "ja": "商品に触れるな。",
-        "furigana": "{商品|しょうひん}に{触|ふ}れるな。",
-        "en": "Don't touch the goods.",
-        "tatoeba_id": 147116
+        "ja": "彼女は昨年初めて日本文化に触れた。",
+        "en": "She first came into contact with Japanese culture last year.",
+        "tatoeba_id": 89876
       }
     ]
   },
@@ -81721,9 +81746,10 @@
         "tatoeba_id": 155495
       },
       {
-        "ja": "その規則は絶対変更できない。",
-        "en": "The rule is utterly inflexible.",
-        "tatoeba_id": 211504
+        "ja": "彼は私に計画の変更を知らせてきた。",
+        "furigana": "{彼|かれ}は{私|わたし}に{計画|けいかく}の{変更|へんこう}を{知|し}らせてきた。",
+        "en": "He acquainted me with the change of plan.",
+        "tatoeba_id": 106084
       }
     ]
   },
@@ -82088,16 +82114,15 @@
     ],
     "examples": [
       {
-        "ja": "彼は冒険を求めて旅に出た。",
-        "furigana": "{彼|かれ}は{冒険|ぼうけん}を{求|もと}めて{旅|たび}に{出|で}た。",
-        "en": "He went traveling in search of adventure.",
-        "tatoeba_id": 96155
-      },
-      {
         "ja": "人生は冒険に満ちている。",
         "furigana": "{人生|じんせい}は{冒険|ぼうけん}に{満|み}ちている。",
         "en": "Life is full of adventure.",
         "tatoeba_id": 143974
+      },
+      {
+        "ja": "何の冒険もしないなら、何も得られない。",
+        "en": "Nothing ventured, nothing gained.",
+        "tatoeba_id": 187703
       }
     ]
   },
@@ -82794,10 +82819,10 @@
         "tatoeba_id": 184718
       },
       {
-        "ja": "どのフォルダにファイルを保存しましたか。",
-        "furigana": "どのフォルダにファイルを{保存|ほぞん}しましたか。",
-        "en": "In which folder did you save the file?",
-        "tatoeba_id": 138738
+        "ja": "それは涼しい所に保存しなさい。",
+        "furigana": "それは{涼|すず}しい{所|ところ}に{保存|ほぞん}しなさい。",
+        "en": "Keep it in a cool place.",
+        "tatoeba_id": 204793
       }
     ]
   },
@@ -83153,16 +83178,16 @@
     ],
     "examples": [
       {
-        "ja": "私は赤ちゃんを見ると微笑まずにはいられない。",
-        "furigana": "{私|わたし}は{赤|あか}ちゃんを{見|み}ると{微笑|ほほえ}まずにはいられない。",
-        "en": "I cannot help smiling at babies.",
-        "tatoeba_id": 155516
-      },
-      {
         "ja": "彼女は微笑んで私を迎えてくれた。",
         "furigana": "{彼女|かのじょ}は{微笑|ほほえ}んで{私|わたし}を{迎|むか}えてくれた。",
         "en": "She greeted me with a smile.",
         "tatoeba_id": 87104
+      },
+      {
+        "ja": "彼は立ち上がって彼女に微笑んだ。",
+        "furigana": "{彼|かれ}は{立|た}ち{上|あ}がって{彼女|かのじょ}に{微笑|ほほえ}んだ。",
+        "en": "He rose to his feet and smiled at her.",
+        "tatoeba_id": 99046
       }
     ]
   },
@@ -83704,16 +83729,15 @@
     ],
     "examples": [
       {
-        "ja": "彼はいっさいを運に任せた。",
-        "furigana": "{彼|かれ}はいっさいを{運|うん}に{任|まか}せた。",
-        "en": "He left everything to chance.",
-        "tatoeba_id": 114643
-      },
-      {
         "ja": "ご想像にお任せします。",
         "furigana": "ご{想像|そうぞう}にお{任|まか}せします。",
         "en": "I'll leave it up to your imagination.",
         "tatoeba_id": 217085
+      },
+      {
+        "ja": "私は家計を妻に任せた。",
+        "en": "I entrusted my wife with the family finances.",
+        "tatoeba_id": 158018
       }
     ]
   },
@@ -84083,16 +84107,15 @@
     ],
     "examples": [
       {
-        "ja": "私はまさに家を出ようとしていた。",
-        "furigana": "{私|わたし}はまさに{家|いえ}を{出|で}ようとしていた。",
-        "en": "I was about to leave my house.",
-        "tatoeba_id": 158897
-      },
-      {
         "ja": "太陽がまさに沈むところだった。",
         "furigana": "{太陽|たいよう}がまさに{沈|しず}むところだった。",
         "en": "The sun was about to set.",
         "tatoeba_id": 138192
+      },
+      {
+        "ja": "これがまさに私の欲しかったものです。",
+        "en": "This is just what I wanted.",
+        "tatoeba_id": 218982
       }
     ]
   },
@@ -84186,10 +84209,10 @@
         "tatoeba_id": 191591
       },
       {
-        "ja": "彼は貧しい家に生まれたので、学校教育もほとんど受けなかった。",
-        "furigana": "{彼|かれ}は{貧|まず}しい{家|いえ}に{生|う}まれたので、{学校教育|がっこうきょういく}もほとんど{受|う}けなかった。",
-        "en": "He was born so poor that he received hardly any school education.",
-        "tatoeba_id": 100519
+        "ja": "貧しい人をさげすんではならない。",
+        "furigana": "{貧|まず}しい{人|ひと}をさげすんではならない。",
+        "en": "You should not look down upon the poor.",
+        "tatoeba_id": 85192
       }
     ]
   },
@@ -84275,16 +84298,16 @@
     ],
     "examples": [
       {
-        "ja": "英語をマスターすることは難しい。",
-        "furigana": "{英語|えいご}をマスターすることは{難|むずか}しい。",
-        "en": "To master English is difficult.",
-        "tatoeba_id": 189091
-      },
-      {
         "ja": "外国語をマスターするには何年もかかる。",
         "furigana": "{外国語|がいこくご}をマスターするには{何年|なんねん}もかかる。",
         "en": "It takes years to master a foreign language.",
         "tatoeba_id": 184780
+      },
+      {
+        "ja": "英語をマスターすることは難しい。",
+        "furigana": "{英語|えいご}をマスターすることは{難|むずか}しい。",
+        "en": "To master English is difficult.",
+        "tatoeba_id": 189091
       }
     ]
   },
@@ -84552,9 +84575,9 @@
         "tatoeba_id": 94553
       },
       {
-        "ja": "そいつは真っ赤なうそだ。",
-        "en": "That's a blessed lie.",
-        "tatoeba_id": 213974
+        "ja": "真っ赤な夕焼けは明日の晴天を告げた。",
+        "en": "The deep red of the setting sun portended fine weather.",
+        "tatoeba_id": 145006
       }
     ]
   },
@@ -84861,16 +84884,15 @@
     ],
     "examples": [
       {
-        "ja": "私たちはジェーンとエレンを招くつもりだ。",
-        "furigana": "{私|わたし}たちはジェーンとエレンを{招|まね}くつもりだ。",
-        "en": "We are going to invite Jane and Ellen.",
-        "tatoeba_id": 166507
-      },
-      {
         "ja": "彼は私を家に招いた。",
         "furigana": "{彼|かれ}は{私|わたし}を{家|いえ}に{招|まね}いた。",
         "en": "He invited me to his house.",
         "tatoeba_id": 105588
+      },
+      {
+        "ja": "私の誤りは彼の怒りを招いた。",
+        "en": "My mistake incurred his anger.",
+        "tatoeba_id": 163667
       }
     ]
   },
@@ -85089,15 +85111,15 @@
     ],
     "examples": [
       {
-        "ja": "いったん約束したのであれば、守らなければならない。",
-        "furigana": "いったん{約束|やくそく}したのであれば、{守|まも}らなければならない。",
-        "en": "Once you have made a promise, you must keep it.",
-        "tatoeba_id": 228865
+        "ja": "ゴーグルは砂ぼこりから目を守ってくれる。",
+        "furigana": "ゴーグルは{砂|すな}ぼこりから{目|め}を{守|まも}ってくれる。",
+        "en": "The goggles protect your eyes from dust.",
+        "tatoeba_id": 224979
       },
       {
-        "ja": "彼は三年間チャンピオンの座を守った。",
-        "en": "He was the champion for three years.",
-        "tatoeba_id": 106695
+        "ja": "彼は今日外野を守っている。",
+        "en": "He plays in the outfield today.",
+        "tatoeba_id": 107069
       }
     ]
   },
@@ -85598,9 +85620,10 @@
         "tatoeba_id": 81134
       },
       {
-        "ja": "万一失敗してもくじけるな。",
-        "en": "Don't get discouraged if you should fail.",
-        "tatoeba_id": 81147
+        "ja": "万一の場合に備えて貯金するのは賢明だ。",
+        "furigana": "{万一|まんいち}の{場合|ばあい}に{備|そな}えて{貯金|ちょきん}するのは{賢明|けんめい}だ。",
+        "en": "It is wise to save money for a rainy day.",
+        "tatoeba_id": 81180
       }
     ]
   },
@@ -85926,16 +85949,16 @@
     ],
     "examples": [
       {
-        "ja": "その議論で私は彼に味方した。",
-        "furigana": "その{議論|ぎろん}で{私|わたし}は{彼|かれ}に{味方|みかた}した。",
-        "en": "I took his side in the argument.",
-        "tatoeba_id": 211475
-      },
-      {
         "ja": "彼女は常に弱者に味方する。",
         "furigana": "{彼女|かのじょ}は{常|つね}に{弱者|じゃくしゃ}に{味方|みかた}する。",
         "en": "She always sides with the weak.",
         "tatoeba_id": 88635
+      },
+      {
+        "ja": "私は民主主義の味方だ。",
+        "furigana": "{私|わたし}は{民主主義|みんしゅしゅぎ}の{味方|みかた}だ。",
+        "en": "I am on the side of democracy.",
+        "tatoeba_id": 152673
       }
     ]
   },
@@ -87931,16 +87954,16 @@
     ],
     "examples": [
       {
-        "ja": "彼はめったに腹を立てない。",
-        "furigana": "{彼|かれ}はめったに{腹|はら}を{立|た}てない。",
-        "en": "Seldom does he get angry.",
-        "tatoeba_id": 110648
-      },
-      {
         "ja": "今、私はめったに映画を見に行きません。",
         "furigana": "{今|いま}、{私|わたし}はめったに{映画|えいが}を{見|み}に{行|い}きません。",
         "en": "Now I seldom go to the movies.",
         "tatoeba_id": 172911
+      },
+      {
+        "ja": "当地では滅多に雪が降らない。",
+        "furigana": "{当地|とうち}では{滅多|めった}に{雪|ゆき}が{降|ふ}らない。",
+        "en": "We seldom have snow here.",
+        "tatoeba_id": 123999
       }
     ]
   },
@@ -89261,15 +89284,16 @@
     ],
     "examples": [
       {
-        "ja": "昨夜、3回も戻しちゃった。",
-        "en": "I threw up three times last night.",
-        "tatoeba_id": 11510828
-      },
-      {
         "ja": "その本を棚に戻しておきなさい。",
         "furigana": "その{本|ほん}を{棚|たな}に{戻|もど}しておきなさい。",
         "en": "Put the book back on the shelf.",
         "tatoeba_id": 206634
+      },
+      {
+        "ja": "もとの場所へ戻しておきなさい。",
+        "furigana": "もとの{場所|ばしょ}へ{戻|もど}しておきなさい。",
+        "en": "Put it back where you found it.",
+        "tatoeba_id": 193188
       }
     ]
   },
@@ -89924,16 +89948,16 @@
     ],
     "examples": [
       {
-        "ja": "その値段は約５０ドルだった。",
-        "furigana": "その{値段|ねだん}は{約|やく}５０ドルだった。",
-        "en": "The price was in the neighbourhood of 50 dollars.",
-        "tatoeba_id": 207991
-      },
-      {
         "ja": "その市は約４００万の人口がある。",
         "furigana": "その{市|し}は{約|やく}４００{万|まん}の{人口|じんこう}がある。",
         "en": "The city has a population of about four million.",
         "tatoeba_id": 210088
+      },
+      {
+        "ja": "私はそれを約１２ドルで買った。",
+        "furigana": "{私|わたし}はそれを{約|やく}１２ドルで{買|か}った。",
+        "en": "I bought it for about twelve dollars.",
+        "tatoeba_id": 159669
       }
     ]
   },
@@ -90466,9 +90490,9 @@
         "tatoeba_id": 89418
       },
       {
-        "ja": "初めの一歩が唯一の難関。",
-        "en": "The first step is the hardest.",
-        "tatoeba_id": 147531
+        "ja": "人間は火を使う唯一の動物である。",
+        "en": "Man is the only animal that uses fire.",
+        "tatoeba_id": 144304
       }
     ]
   },
@@ -90526,9 +90550,9 @@
         "tatoeba_id": 220315
       },
       {
-        "ja": "このドア、直してくれない？キーキー言うの。",
-        "en": "Can you fix this door? It's creaking.",
-        "tatoeba_id": 10900530
+        "ja": "「みんなひと休みしようぜ」とジョンは言った。",
+        "en": "John said, \"Hey guys, let's take a break.\"",
+        "tatoeba_id": 236431
       }
     ]
   },
@@ -90721,16 +90745,16 @@
     ],
     "examples": [
       {
-        "ja": "トムが優勝したんでしょう。",
-        "furigana": "トムが{優勝|ゆうしょう}したんでしょう。",
-        "en": "Tom got first prize, didn't he?",
-        "tatoeba_id": 200199
-      },
-      {
         "ja": "幸運にも彼は優勝した。",
         "furigana": "{幸運|こううん}にも{彼|かれ}は{優勝|ゆうしょう}した。",
         "en": "Luckily, he won the championship.",
         "tatoeba_id": 173670
+      },
+      {
+        "ja": "彼女はそのコンテストで優勝した。",
+        "furigana": "{彼女|かのじょ}はそのコンテストで{優勝|ゆうしょう}した。",
+        "en": "She won the contest.",
+        "tatoeba_id": 92603
       }
     ]
   },
@@ -91649,10 +91673,10 @@
         "tatoeba_id": 223173
       },
       {
-        "ja": "私にはよい友達が数人いる。",
-        "furigana": "{私|わたし}にはよい{友達|ともだち}が{数人|すうにん}いる。",
-        "en": "I have several good friends.",
-        "tatoeba_id": 164645
+        "ja": "水泳はよい運動だ。",
+        "furigana": "{水泳|すいえい}はよい{運動|うんどう}だ。",
+        "en": "Swimming is good exercise.",
+        "tatoeba_id": 143687
       }
     ]
   },
@@ -91840,16 +91864,16 @@
     ],
     "examples": [
       {
-        "ja": "ココの知能指数を調べるのは容易ではない。",
-        "furigana": "ココの{知能指数|ちのうしすう}を{調|しら}べるのは{容易|ようい}ではない。",
-        "en": "Testing Koko's IQ is not easy.",
-        "tatoeba_id": 224351
-      },
-      {
         "ja": "彼女は容易に試験にとおると思う。",
         "furigana": "{彼女|かのじょ}は{容易|ようい}に{試験|しけん}にとおると{思|おも}う。",
         "en": "I expect her to pass the examination easily.",
         "tatoeba_id": 86378
+      },
+      {
+        "ja": "彼女は容易にその問題を解決した。",
+        "furigana": "{彼女|かのじょ}は{容易|ようい}にその{問題|もんだい}を{解決|かいけつ}した。",
+        "en": "She solved the problem with ease.",
+        "tatoeba_id": 86379
       }
     ]
   },
@@ -92004,10 +92028,10 @@
         "tatoeba_id": 186753
       },
       {
-        "ja": "彼は用心するように忠告した。",
-        "furigana": "{彼|かれ}は{用心|ようじん}するように{忠告|ちゅうこく}した。",
-        "en": "He advised caution.",
-        "tatoeba_id": 99184
+        "ja": "ここでは、すりに御用心ください。",
+        "furigana": "ここでは、すりに{御|ご}{用心|ようじん}ください。",
+        "en": "Beware of pickpockets here.",
+        "tatoeba_id": 224639
       }
     ]
   },
@@ -92109,16 +92133,16 @@
     ],
     "examples": [
       {
-        "ja": "彼女は要するにおしゃべりなんだ。",
-        "furigana": "{彼女|かのじょ}は{要|よう}するにおしゃべりなんだ。",
-        "en": "She is, in brief, a chatterbox.",
-        "tatoeba_id": 86369
-      },
-      {
         "ja": "要するに彼が間違っていたのです。",
         "furigana": "{要|よう}するに{彼|かれ}が{間違|まちが}っていたのです。",
         "en": "In brief, he was wrong.",
         "tatoeba_id": 78817
+      },
+      {
+        "ja": "要するに、彼が不注意だったのだ。",
+        "furigana": "{要|よう}するに、{彼|かれ}が{不注意|ふちゅうい}だったのだ。",
+        "en": "In brief, he was careless.",
+        "tatoeba_id": 78827
       }
     ]
   },
@@ -92400,16 +92424,16 @@
     ],
     "examples": [
       {
-        "ja": "うちの予算ではそういうぜいたくはできません。",
-        "furigana": "うちの{予算|よさん}ではそういうぜいたくはできません。",
-        "en": "Our budget won't allow that luxury.",
-        "tatoeba_id": 228152
-      },
-      {
         "ja": "委員会は予算を承認した。",
         "furigana": "{委員会|いいんかい}は{予算|よさん}を{承認|しょうにん}した。",
         "en": "The committee approved the budget.",
         "tatoeba_id": 191079
+      },
+      {
+        "ja": "欲しいのはやまやまだが予算がない。",
+        "furigana": "{欲|ほ}しいのはやまやまだが{予算|よさん}がない。",
+        "en": "We'd really like one, but we just don't have the money.",
+        "tatoeba_id": 10252173
       }
     ]
   },
@@ -92452,15 +92476,16 @@
     ],
     "examples": [
       {
-        "ja": "テニスをするのはよしましょう。",
-        "en": "Let's not play tennis.",
-        "tatoeba_id": 202166
-      },
-      {
         "ja": "そんな難しい質問はよしてくれよ。",
         "furigana": "そんな{難|むずか}しい{質問|しつもん}はよしてくれよ。",
         "en": "Don't ask me such a hard question.",
         "tatoeba_id": 204058
+      },
+      {
+        "ja": "物を有るがままにみようよしなさい。",
+        "furigana": "{物|もの}を{有|あ}るがままにみようよしなさい。",
+        "en": "Try to see things as they really are.",
+        "tatoeba_id": 83822
       }
     ]
   },
@@ -93359,10 +93384,10 @@
         "tatoeba_id": 212035
       },
       {
-        "ja": "あなたの仕事は楽じゃないわよ。",
-        "furigana": "あなたの{仕事|しごと}は{楽|らく}じゃないわよ。",
-        "en": "I'm afraid the job I've got for you won't be easy.",
-        "tatoeba_id": 233263
+        "ja": "その薬ですぐ楽になった。",
+        "furigana": "その{薬|くすり}ですぐ{楽|らく}になった。",
+        "en": "The medicine gave instant relief.",
+        "tatoeba_id": 206318
       }
     ]
   },
@@ -93786,10 +93811,10 @@
         "tatoeba_id": 152381
       },
       {
-        "ja": "私は自分の力で留学するつもりだ。",
-        "furigana": "{私|わたし}は{自分|じぶん}の{力|ちから}で{留学|りゅうがく}するつもりだ。",
-        "en": "I will study abroad on my own.",
-        "tatoeba_id": 156198
+        "ja": "私は両親と留学のことを相談した。",
+        "furigana": "{私|わたし}は{両親|りょうしん}と{留学|りゅうがく}のことを{相談|そうだん}した。",
+        "en": "I talked with my parents about my studying abroad.",
+        "tatoeba_id": 152328
       }
     ]
   },
@@ -93958,10 +93983,10 @@
         "tatoeba_id": 217679
       },
       {
-        "ja": "両替したいんですが。",
-        "furigana": "{両替|りょうがえ}したいんですが。",
-        "en": "I'd like to change some money.",
-        "tatoeba_id": 77982
+        "ja": "ペソを両替して欲しいんですけど。",
+        "furigana": "ペソを{両替|りょうがえ}して{欲|ほ}しいんですけど。",
+        "en": "I'd like to change these pesos, please.",
+        "tatoeba_id": 196811
       }
     ]
   },
@@ -95562,16 +95587,16 @@
     ],
     "examples": [
       {
-        "ja": "しかし我々は彼なしで続行した。",
-        "furigana": "しかし{我々|われわれ}は{彼|かれ}なしで{続行|ぞっこう}した。",
-        "en": "But we carried on without him.",
-        "tatoeba_id": 216245
-      },
-      {
         "ja": "我々は戦争に反対だ。",
         "furigana": "{我々|われわれ}は{戦争|せんそう}に{反対|はんたい}だ。",
         "en": "We are against war.",
         "tatoeba_id": 185718
+      },
+      {
+        "ja": "われわれは約束を守るべきである。",
+        "furigana": "われわれは{約束|やくそく}を{守|まも}るべきである。",
+        "en": "We should keep our promise.",
+        "tatoeba_id": 191588
       }
     ]
   },
